@@ -29,7 +29,62 @@ DNN reinforcement-learning policy. The model is
 **No campaign win or demonstrated fast-win strategy has been achieved.**
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
-## Latest Mechanism: Enum-Free Validation Works, Selection Gates Still Fail
+## Current Experiments: Grounded Comparisons And Native JSON
+
+The actual policy city remains at tick 16,800: population 114, fed residents 57,
+farm workers 10 and treasury 6,263. No new policy action or campaign win follows
+from these frozen-input studies.
+
+A smaller two-root ToolOutput canary required the model to quote a differing
+native field at a declared horizon. Qwen's first answer quoted population
+correctly; its second swapped the two rows' values and was rejected. The cohort
+stopped after two requests/responses, leaving stability unassessed:
+`runs/planner-input-probes/2026-11-29/20261129T101047.634029Z_grounded-pair_e80cfda8/`.
+
+An independently specified Phi-4-mini profile used the same facts and contract.
+Its first response exhausted the 256-token cap with prose and no tool call;
+it stopped after one request/response, without salvage. Source, native facts,
+model identity and observed resource placement independently verify this failed
+output gate:
+`runs/planner-input-probes/2026-11-29/20261129T102232.216288Z_phi-grounded-pair_dc8655d0/`.
+The installed model is `phi4-mini:3.8b-q4_K_M`, digest
+`78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753`.
+Its tool support and size are documented by [Ollama](https://ollama.com/library/phi4-mini);
+those capabilities do not establish reliable answers on this task.
+
+The next separately committed canary uses Pydantic AI NativeOutput and quotes
+keyed by candidate ID. The actual outgoing schema is checked completely, and
+the host still rejects incorrect facts, malformed values and duplicate IDs.
+Qwen and Phi are separate bounded cohorts, each stopping on its first failure.
+Passing these two-root components would permit later full-domain work, never
+authorize a native action directly. See the
+[protocol](superpowers/plans/2026-11-29-native-keyed-comparison.md).
+
+## Native Win Budget And Capability Audit
+
+The old 40,000-tick administrative limit cannot reach Tarraco's peace goal from
+the frozen state. Peace is 2, the goal is 30, annual updates are 9,600 ticks apart,
+and an annual gain is at most 5. Only three updates remain under that limit:
+even an optimistic ceiling is 17. At least six further annual updates are
+necessary, giving an optimistic earliest tick of 67,200; actual gains and
+penalties can delay it. This is a lower bound, not a predicted victory.
+
+A replay of the existing prefix under administrative max_ticks=200000 preserved
+all 16,800 parsed primitive trace rows, full native base state, six diagnostics
+and map hashes. No future policy ticks were executed:
+`runs/tarraco/2026-11-29/20261129T103243.078437Z_native-higher-cap-prefix_f57da443/`.
+Future whole-win protocols need this longer administrative budget while keeping
+their separately declared decision and forecast bounds. Native victory rules
+and engine defaults remain unchanged.
+
+The source audit also distinguishes missing capabilities from proven blockers.
+Pottery/trade are not established prerequisites for the current prosperity and
+culture targets. Planner service anchors currently use only the first four
+wells; coverage may need a generic extension. Neither observation establishes
+that the current action vocabulary can win. See the
+[native horizon proof](superpowers/plans/2026-11-29-native-win-horizon.md).
+
+## Previous Mechanism: Enum-Free Validation Works, Selection Gates Still Fail
 
 The provider-facing ToolOutput schema now has only a string candidate_id property
 in the experimental mode, with exactly that required key and no extra properties.

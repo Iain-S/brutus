@@ -4,6 +4,16 @@
 require the scripted controller to win first. This is an initial planner interface,
 not a demonstrated LLM solution to Tarraco.
 
+Current frozen-input experiments test Pydantic AI NativeOutput with candidate-ID
+keyed native quotes; they are ignored research helpers, not an option in the
+standard command below. Earlier grounded ToolOutput probes stopped on a wrong
+quote (Qwen) and output exhaustion (Phi). The actual policy city remains at
+tick 16,800. See [current evidence](../../docs/PLANNER_RESULTS.md) and the
+[new comparison protocol](../../docs/superpowers/plans/2026-11-29-native-keyed-comparison.md).
+The previous 40,000-tick episode limit cannot reach the native peace goal from
+that city; future whole-win experiments require a separately declared longer
+administrative budget. A larger limit alone does not demonstrate a viable policy.
+
 The compact local request preserves the explicit objective: win in minimum
 simulation ticks. Treasury is relevant to feasibility, not a replacement
 optimization target. The candidate vocabulary now includes basic education and

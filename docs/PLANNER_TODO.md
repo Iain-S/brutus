@@ -13,6 +13,24 @@ frozen-order source: `56519054`; compound-model source:
 `03089798`; preview foundation: `3ce633ac`.
 See [results and evidence](PLANNER_RESULTS.md) before interpreting progress.
 
+## Active Continuation
+
+- [x] Test grounded two-root ToolOutput comparisons. Qwen stops at an incorrect
+  row-bound quote after two calls; Phi stops at output exhaustion after one.
+  Preserve both failures and leave stability unassessed.
+- [x] Prove the previous 40,000-tick limit cannot reach the peace goal. Verify
+  the unchanged 16,800-tick prefix under administrative max_ticks=200000 with
+  native state, six diagnostics, map hashes and parsed trace equality.
+- [x] Specify and validate NativeOutput with candidate-ID keyed quotes, exact
+  complete outbound schemas, strict native factual validation and independent
+  source/wire/resource auditing. Resolve fresh review findings before inference.
+- [ ] Run and independently audit the two separately bounded model cohorts.
+  A passed pair component still requires a full-domain selection protocol that
+  includes every legal root before any native delivery can be authorized.
+- [ ] Continue toward repeated native progress and a win under an adequate
+  administrative time budget. Reassess generic placement coverage if native
+  evidence exposes a limitation; do not invent a required goods/build sequence.
+
 ## Completed Checkpoint: Native Compound Previews
 
 The native two-step interface and engineering controls are implemented. The
