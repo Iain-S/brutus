@@ -85,3 +85,12 @@ classifies the incorrect native quote:
 `runs/planner-input-probes/2026-11-29/20261129T102105.177422Z_phi-grounded-pair_eac364c6/`.
 Compilation and temporary-environment pip check pass. Common pair SDK validation
 is unchanged from the prior four-valid/ten-rejected fixture. No Phi generation yet.
+
+Actual cohort stopped after its first request/response:
+`runs/planner-input-probes/2026-11-29/20261129T102232.216288Z_phi-grounded-pair_dc8655d0/`.
+Phi produced prose, no tool call, and exhausted the 256-token output cap
+(prompt 2,002 tokens, 105.9 seconds, finish_reason=length). No answer was accepted
+or salvaged. Independent model/source/resource evidence verifies the failed
+output gate; pair stability remains unassessed. Placement showed context 8,192
+and 2,912,444,416 bytes in VRAM out of 4,094,235,648 model bytes; this is an
+observation after the call, not a peak-memory measurement. No native action ran.
