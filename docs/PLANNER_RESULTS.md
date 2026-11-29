@@ -67,6 +67,16 @@ Its factual gate failed and stability remains unassessed. Qwen's component pass
 permits later full-domain work and never authorizes a native action directly. See the
 [protocol](superpowers/plans/2026-11-29-native-keyed-comparison.md).
 
+The next complete-menu study retained all 45 roots and 3,105 native values.
+Its first reply was schema-valid and within context/deadline limits, but quoted
+connect_farmland's 800-tick population as 114 instead of 138. It stopped after
+one request/response, leaving selection stability unassessed:
+`runs/planner-input-probes/2026-11-29/20261129T110444.738010Z_native-full-qwen_fd5477ec/`.
+The separately specified follow-up asks for comparison coordinates; the host
+supplies exact native quantities. It tests a different trust boundary, without
+claiming the model understands numerical tradeoffs. See the
+[host-resolved protocol](superpowers/plans/2026-11-29-host-resolved-comparisons.md).
+
 ## Native Win Budget And Capability Audit
 
 The old 40,000-tick administrative limit cannot reach Tarraco's peace goal from

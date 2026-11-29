@@ -27,8 +27,11 @@ See [results and evidence](PLANNER_RESULTS.md) before interpreting progress.
 - [x] Run and independently audit the two separately bounded model cohorts.
   Qwen passes all six native-quote/order/repeat gates; Phi stops at an incorrect
   native quote after one complete schema-valid reply.
-- [ ] Test Qwen over the complete 45-root domain with native quotes and separate
-  row/enum/repeat controls. A passed component still requires a separately bound
+- [x] Test Qwen over the complete 45-root domain with native quotes. It stops
+  after one schema-valid reply quoting current population as a future value.
+- [ ] Test host-resolved comparison coordinates with all 45 roots and separate
+  row/enum/repeat controls. This removes model numerical assertions and does not
+  establish numerical understanding. A pass still needs a separate bound
   delivery protocol before any native action can be authorized.
 - [ ] Continue toward repeated native progress and a win under an adequate
   administrative time budget. Reassess generic placement coverage if native

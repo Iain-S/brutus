@@ -60,3 +60,14 @@ correct shared-value citation as nondiscriminating_witness:
 `runs/planner-input-probes/2026-11-29/20261129T110341.190937Z_native-full-qwen_3afab244/`.
 Both are mocks and cannot establish headroom or a real profile pass. No actual
 full-menu generation has run at this checkpoint.
+
+Actual study stopped after its first request/response:
+`runs/planner-input-probes/2026-11-29/20261129T110444.738010Z_native-full-qwen_fd5477ec/`.
+The JSON was complete and schema-valid, with prompt 6,921 tokens and completion
+88 tokens, inside headroom/deadline limits (102.0 seconds including startup).
+The model chose expand_housing and correctly quoted its 800-tick population as
+142, but quoted connect_farmland as 114 instead of the native 138. The 114 is
+the current population, suggesting confusion between current state and forecast
+inheritance; that causal explanation is an inference. Independent model/source/
+resource auditing verifies incorrect_native_witness. No response repair, retries,
+further conditions or native actions ran; stability remains unassessed.
