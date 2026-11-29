@@ -61,7 +61,7 @@ Preserve all old sources, actual16800-tick city, BRUTUS.md and staged models.
   citations, failure stop, exact repeat bytes and full pair fact equality.
 - [x] Independent decoder/source/model/wire audit and fresh read-only review;
   fix findings and commit protocol before inference.
-- [ ] Run bounded canary, independently audit, and report component limits.
+- [x] Run bounded canary, independently audit, and report component limits.
   Continue authorized development based on results, without promoting this into
   a native policy decision or stopping merely because a checkpoint completes.
 
@@ -113,3 +113,30 @@ Wrong-source-pin setup fixture retains zero calls and no component claim:
 `runs/planner-input-probes/2026-11-29/20261129T100919.136941Z_grounded-pair_1beb5dca/`.
 Compilation and temporary-environment pip check pass. No native authorization
 exists even for a successful component; full-menu selection remains future work.
+
+## Qwen actual result
+
+Protocol commit: `aeea8886`. Actual archive:
+`runs/planner-input-probes/2026-11-29/20261129T101047.634029Z_grounded-pair_e80cfda8/`.
+Stop after two requests/two responses, one accepted witness. First comparison
+chooses granary district2 while correctly citing population142 versus wait148 at
+4800 ticks. Valid facts are not proof of a good preference. Second comparison
+chooses expand_housing and quotes186/148, but reversed input rows are wait/housing,
+so native values require148/186. Strict typed grounding rejects the swapped
+association with no retry or repair. Independent audit verifies the evidence and
+classifies incorrect_native_witness. No repeated controls run, so consistency
+and component_passed remain unassessed/null. No native action is authorized.
+Prompts2246/2255 and completions63/59 fit unchanged limits; workers34.2/28.1seconds.
+Source/model identity and alias cleanup pass. The pair task is smaller but its
+ordinal first/second association is still a demonstrated failure mode. Preserve
+this failed record; a keyed-ID witness would be a separate interface experiment.
+
+Phi acquisition completes without server upgrade or generation. API tag digest:
+`78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753`.
+Local metadata archive:
+`runs/model-profile-acquisition/20261129T101110.427733Z/`.
+The shell reports exit1 while its captured CLI log says success; installed API
+digest/capabilities verify completion. Model metadata has no explicit parameters
+field; preserve that raw observation and treat only its override map as empty,
+not as proof that the runtime has no defaults. A new pinned profile protocol is
+required before generation. Continue authorized work after this checkpoint.
