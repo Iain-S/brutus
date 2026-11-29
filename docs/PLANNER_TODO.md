@@ -24,9 +24,12 @@ See [results and evidence](PLANNER_RESULTS.md) before interpreting progress.
 - [x] Specify and validate NativeOutput with candidate-ID keyed quotes, exact
   complete outbound schemas, strict native factual validation and independent
   source/wire/resource auditing. Resolve fresh review findings before inference.
-- [ ] Run and independently audit the two separately bounded model cohorts.
-  A passed pair component still requires a full-domain selection protocol that
-  includes every legal root before any native delivery can be authorized.
+- [x] Run and independently audit the two separately bounded model cohorts.
+  Qwen passes all six native-quote/order/repeat gates; Phi stops at an incorrect
+  native quote after one complete schema-valid reply.
+- [ ] Test Qwen over the complete 45-root domain with native quotes and separate
+  row/enum/repeat controls. A passed component still requires a separately bound
+  delivery protocol before any native action can be authorized.
 - [ ] Continue toward repeated native progress and a win under an adequate
   administrative time budget. Reassess generic placement coverage if native
   evidence exposes a limitation; do not invent a required goods/build sequence.

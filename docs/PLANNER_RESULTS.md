@@ -56,8 +56,15 @@ The next separately committed canary uses Pydantic AI NativeOutput and quotes
 keyed by candidate ID. The actual outgoing schema is checked completely, and
 the host still rejects incorrect facts, malformed values and duplicate IDs.
 Qwen and Phi are separate bounded cohorts, each stopping on its first failure.
-Passing these two-root components would permit later full-domain work, never
-authorize a native action directly. See the
+Qwen passed all six calls: every quote was native-exact, both row orders agreed
+and exact request repeats chose the same candidates. Independent model, source,
+wire and resource auditing passes:
+`runs/planner-input-probes/2026-11-29/20261129T105321.680056Z_native-keyed-qwen_01ddc4bb/`.
+Phi's first reply was complete schema-valid JSON, but quoted wait's market-food
+units as 628 instead of the native 728; it stopped after one request/response:
+`runs/planner-input-probes/2026-11-29/20261129T105704.112828Z_native-keyed-phi_27aec44d/`.
+Its factual gate failed and stability remains unassessed. Qwen's component pass
+permits later full-domain work and never authorizes a native action directly. See the
 [protocol](superpowers/plans/2026-11-29-native-keyed-comparison.md).
 
 ## Native Win Budget And Capability Audit

@@ -100,3 +100,19 @@ fact checks (mock success never qualifies as a real model profile pass):
 `runs/planner-input-probes/2026-11-29/20261129T105212.703401Z_native-keyed-qwen_837b5c9e/`
 and `runs/planner-input-probes/2026-11-29/20261129T105218.575143Z_native-keyed-phi_563f34bb/`.
 No real inference has run for this interface at this checkpoint.
+
+Real result: Qwen passed all six calls, with correct native quotes, both row
+orders and exact request repeats choosing wait over the extra granary and
+housing over wait. Independent model/source/resource audit passes:
+`runs/planner-input-probes/2026-11-29/20261129T105321.680056Z_native-keyed-qwen_01ddc4bb/`.
+Prompt usage was 1,971 or 1,984 tokens, well inside the unchanged allowance.
+The identical first request produced different valid fields on repeat but the
+same choice; choice consistency is the declared gate, not byte-identical output.
+
+Phi stopped at its first complete schema-valid JSON response: it quoted 628
+market-food units for wait at 1,600 ticks, where the native value is 728. The
+independent audit classifies an incorrect native witness; component stability
+is unassessed and profile_canary_passed=false:
+`runs/planner-input-probes/2026-11-29/20261129T105704.112828Z_native-keyed-phi_27aec44d/`.
+One request/response, prompt 1,799 tokens, completion 95 tokens, 59.8 seconds
+including worker startup. Neither cohort executed a game action.

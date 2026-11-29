@@ -6,8 +6,10 @@ not a demonstrated LLM solution to Tarraco.
 
 Current frozen-input experiments test Pydantic AI NativeOutput with candidate-ID
 keyed native quotes; they are ignored research helpers, not an option in the
-standard command below. Earlier grounded ToolOutput probes stopped on a wrong
-quote (Qwen) and output exhaustion (Phi). The actual policy city remains at
+standard command below. Qwen passed all six native-quote pair checks; Phi's
+complete JSON still quoted an incorrect value and was rejected. Earlier grounded
+ToolOutput probes stopped on a wrong quote (Qwen) and output exhaustion (Phi).
+The actual policy city remains at
 tick 16,800. See [current evidence](../../docs/PLANNER_RESULTS.md) and the
 [new comparison protocol](../../docs/superpowers/plans/2026-11-29-native-keyed-comparison.md).
 The previous 40,000-tick episode limit cannot reach the native peace goal from
