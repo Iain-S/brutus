@@ -34,10 +34,13 @@ See [results and evidence](PLANNER_RESULTS.md) before interpreting progress.
 - [x] Regenerate all 45 native forecasts under the longer administrative limit.
   Exact roots, 270 full checkpoints and 216,000 counterfactual action records
   match, with full base restoration. No new policy ticks.
-- [ ] Test staged complete-domain selection using small groups and explicit
-  absolute native facts. A fixed bracket includes all roots; model choices
-  alone advance them. Require correct quotes and row/repeat agreement at every
-  node. A pass still needs a separate bound native-delivery protocol.
+- [x] Test staged complete-domain selection. Two exact native witnesses at the
+  first node choose different roots with reversed rows; stop after two calls.
+  No stable-selector pass or native action follows.
+- [ ] Measure two separately specified short native rollouts of the explicitly
+  order-sensitive policy. Keep complete-domain schema, native legality, state
+  binding, forecast and independent replay gates. Report each arm separately;
+  this does not establish numerical understanding or presentation stability.
 - [ ] Continue toward repeated native progress and a win under an adequate
   administrative time budget. Reassess generic placement coverage if native
   evidence exposes a limitation; do not invent a required goods/build sequence.

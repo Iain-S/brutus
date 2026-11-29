@@ -79,3 +79,12 @@ native facts, source closure, schema/binding and propagation checks:
 Fresh review verifies both fixes and reports no remaining material findings.
 Mocks establish neither actual headroom nor a real model profile pass. No
 actual staged inference has run at this checkpoint.
+
+Actual bracket stopped at the first node after two valid replies:
+`runs/planner-input-probes/2026-11-29/20261129T112338.597430Z_staged-menu_3d16bf65/`.
+A chose actor colony district 2, quoting native fed-resident values 71 and 69;
+B chose theater district 1, quoting native values 78 and 75. Both witnesses are
+exact. The choices disagree, so the third A and all later nodes were not run.
+Independent source/model/resource/factual auditing passes; bracket_complete=false
+and no native action is authorized. This is a stability failure, distinct from
+the prior incorrect-fact failures.

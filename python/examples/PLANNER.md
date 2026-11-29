@@ -13,8 +13,9 @@ The actual policy city remains at
 tick 16,800. See [current evidence](../../docs/PLANNER_RESULTS.md) and the
 [new comparison protocol](../../docs/superpowers/plans/2026-11-29-native-keyed-comparison.md).
 Both complete-menu sparse-input follow-ups stopped at semantic evidence gates.
-The current isolated study uses a fixed complete bracket of small comparisons
-with explicit absolute forecasts; it never executes actions itself.
+The staged comparison study then stopped on two correct witnesses selecting
+different roots with reversed rows. The next isolated native protocol measures
+two order-sensitive rollouts separately; it does not promote a stable selector.
 The previous 40,000-tick episode limit cannot reach the native peace goal from
 that city; future whole-win experiments require a separately declared longer
 administrative budget. A larger limit alone does not demonstrate a viable policy.

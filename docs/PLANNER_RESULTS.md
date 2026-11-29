@@ -87,6 +87,17 @@ groups. A fixed hash bracket includes every legal root; only model choices
 advance roots. It has row/repeat controls, no human score or prescribed sequence,
 and does not establish independence from the bracket or provider enum order.
 
+That staged study stopped at its first node after two correct native witnesses
+selected different roots: actor colony district 2 with original rows, theater
+district 1 with reversed rows. The third request and remaining bracket were
+not run. Independent model/source/resource auditing verifies the disagreement:
+`runs/planner-input-probes/2026-11-29/20261129T112338.597430Z_staged-menu_3d16bf65/`.
+The next [native rollout protocol](superpowers/plans/2026-11-29-native-order-rollouts.md)
+explicitly measures an order-sensitive stochastic policy in two isolated arms.
+It makes no numerical or stability claim, keeps complete-domain strict action
+schema/legality/binding/replay gates, and evaluates delivered native outcomes.
+It does not reclassify any previous failed selector or reuse a failed reply.
+
 ## Native Win Budget And Capability Audit
 
 The old 40,000-tick administrative limit cannot reach Tarraco's peace goal from
