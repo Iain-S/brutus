@@ -77,6 +77,16 @@ supplies exact native quantities. It tests a different trust boundary, without
 claiming the model understands numerical tradeoffs. See the
 [host-resolved protocol](superpowers/plans/2026-11-29-host-resolved-comparisons.md).
 
+That follow-up also stopped at its first reply: it selected food_stocks for
+housing versus granary district 0 at 800 ticks, where both native values are
+100. Its schema passed and its semantic comparison gate failed:
+`runs/planner-input-probes/2026-11-29/20261129T111135.093964Z_native-coordinates-qwen_eb8a0a62/`.
+The next [staged protocol](superpowers/plans/2026-11-29-staged-complete-selection.md)
+returns to explicit absolute native values and correct keyed quotes in small
+groups. A fixed hash bracket includes every legal root; only model choices
+advance roots. It has row/repeat controls, no human score or prescribed sequence,
+and does not establish independence from the bracket or provider enum order.
+
 ## Native Win Budget And Capability Audit
 
 The old 40,000-tick administrative limit cannot reach Tarraco's peace goal from
@@ -93,6 +103,17 @@ and map hashes. No future policy ticks were executed:
 Future whole-win protocols need this longer administrative budget while keeping
 their separately declared decision and forecast bounds. Native victory rules
 and engine defaults remain unchanged.
+
+A further native proof regenerated the entire legal menu under that larger
+limit: all 45 ordered roots, 270 complete checkpoint states and 216,000 parsed
+counterfactual primitive records matched the original forecasts exactly. Full
+base restoration, maps and six diagnostics passed. The original validator's
+root-order comparison was strengthened after review, with an independent offline
+supplement preserving both validator versions and immutable raw evidence:
+`runs/tarraco/2026-11-29/20261129T111434.893529Z_long-cap-all-native-forecasts_a365cbf5/`
+and `runs/long-cap-forecast-audit-20261129/audit.json`.
+All 762 archived source hashes and the pinned DLL verify. This establishes
+forecast invariance at one frozen state, not a long-horizon win or policy gain.
 
 The source audit also distinguishes missing capabilities from proven blockers.
 Pottery/trade are not established prerequisites for the current prosperity and

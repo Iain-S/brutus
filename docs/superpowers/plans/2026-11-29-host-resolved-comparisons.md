@@ -62,3 +62,12 @@ nondiscriminating_coordinate:
 Fresh read-only review reports no material findings. It confirms identical full
 native inputs, strict schema rejection of old quotes/extra constraints and
 explicit numerical-understanding limits. No actual coordinate generation yet.
+
+Actual cohort stopped after one request/response:
+`runs/planner-input-probes/2026-11-29/20261129T111135.093964Z_native-coordinates-qwen_eb8a0a62/`.
+The schema-valid reply chose expand_housing and cited food_stocks versus
+add_granary_district_0 at 800 ticks. Both native values are 100, so the
+distinguishing-coordinate gate correctly rejected it. Independent model/source/
+resource evidence verifies nondiscriminating_coordinate. Prompt 6,910 tokens,
+completion 49 tokens and 73.3 seconds including startup satisfy the unchanged
+budgets. No retries, further conditions or native actions; stability unassessed.

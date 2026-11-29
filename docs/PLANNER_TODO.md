@@ -29,10 +29,15 @@ See [results and evidence](PLANNER_RESULTS.md) before interpreting progress.
   native quote after one complete schema-valid reply.
 - [x] Test Qwen over the complete 45-root domain with native quotes. It stops
   after one schema-valid reply quoting current population as a future value.
-- [ ] Test host-resolved comparison coordinates with all 45 roots and separate
-  row/enum/repeat controls. This removes model numerical assertions and does not
-  establish numerical understanding. A pass still needs a separate bound
-  delivery protocol before any native action can be authorized.
+- [x] Test host-resolved comparison coordinates with all 45 roots. The first
+  schema-valid reply selected equal native values and was rejected; no action.
+- [x] Regenerate all 45 native forecasts under the longer administrative limit.
+  Exact roots, 270 full checkpoints and 216,000 counterfactual action records
+  match, with full base restoration. No new policy ticks.
+- [ ] Test staged complete-domain selection using small groups and explicit
+  absolute native facts. A fixed bracket includes all roots; model choices
+  alone advance them. Require correct quotes and row/repeat agreement at every
+  node. A pass still needs a separate bound native-delivery protocol.
 - [ ] Continue toward repeated native progress and a win under an adequate
   administrative time budget. Reassess generic placement coverage if native
   evidence exposes a limitation; do not invent a required goods/build sequence.
