@@ -790,3 +790,15 @@ while retaining strict Literal validation of all 45 IDs in the host, plus the
 existing raw duplicate-key and extra-field gates. All 45 legal cases pass and
 seven invalid cases reject. Actual Pydantic AI wire behavior and model selection
 remain untested for that mechanism; it is not a new planner command/dependency.
+
+The separate enum-free ToolOutput experiment now verifies actual SDK wire and
+Pydantic AI parsing: all 45 legal IDs pass and eight invalid/unsafe mocked replies
+reject, retaining strict Literal and raw host guards. Six real .7 calls retain
+all frozen facts, with provider-enum controls bracketing enum-free A/B/B/A rows.
+Both controls reproduce and all replies are legal, but choices disagree and the
+exact reversed-row repeat changes granary district 1 to district 2. Independent
+evidence audit passes while consistency/repeat gates fail; no native action or
+new actual save occurs. Prompt usage falls from 7218 to 6933 tokens when the enum
+is absent. Backend non-reproduction is not diagnosed, and no policy improvement
+is established. See
+`docs/superpowers/plans/2026-11-29-enum-free-tooloutput.md` and results.

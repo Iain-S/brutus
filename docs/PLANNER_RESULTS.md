@@ -1,6 +1,7 @@
 # Campaign Planner Results
 
-Updated: 2026-11-28. Latest native delivery: 2026-11-27; model experiment: 2026-11-28.
+Updated: 2026-11-29. Latest native delivery: 2026-11-27; model experiment: 2026-11-29.
+Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
 Compact-menu protocol: `da32101e`;
@@ -28,7 +29,75 @@ DNN reinforcement-learning policy. The model is
 **No campaign win or demonstrated fast-win strategy has been achieved.**
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
-## Latest Profile Comparison: Temperature Zero Does Not Restore Stability
+## Latest Mechanism: Enum-Free Validation Works, Selection Gates Still Fail
+
+The provider-facing ToolOutput schema now has only a string candidate_id property
+in the experimental mode, with exactly that required key and no extra properties.
+The host retains the **same strict dynamic Literal domain of all 45 legal IDs**,
+raw duplicate-key rejection, exact type/key checks and no retries. Every root,
+forecast field, macro attribute and instruction remains in the frozen input.
+The .7 sampling profile and all other serving limits stay fixed.
+
+Actual SDK/Pydantic AI mocks prove all **45 legal IDs accepted and eight invalid
+or unsafe cases rejected**, each after one synthetic request. They inspect the
+emitted HTTP schema, unlike the earlier BaseModel-only feasibility check. Both
+provider modes are separately validated; only the enum is removed. This changes
+a provider constraint while retaining the host's accepted output set.
+
+The subsequent six-call real study produces:
+
+| Index | Provider enum | Rows | Legal selection |
+|---|---|---|---|
+| 0 | Present control | Original | `add_granary_district_2` |
+| 1 | Absent | Original | `expand_housing` |
+| 2 | Absent | Reversed | `add_granary_district_1` |
+| 3 | Absent, exact repeat | Reversed | `add_granary_district_2` |
+| 4 | Absent, exact repeat | Original | `expand_housing` |
+| 5 | Present control | Reversed | `expand_housing` |
+
+Both controls reproduce prior choices. The original-row enum-free repeat
+reproduces, but the reversed-row repeat does **not**. Its request bytes are
+identical, including seed and settings, with distinct dispatch metadata outside
+the request. The four enum-free answers disagree, so both consistency and repeat
+gates fail: **native_delivery_authorized=false**, selected_candidate=null.
+No majority, preferred answer or response repair is substituted.
+
+All **six requests/six responses** pass typed/raw schema, legal-domain, binding,
+deadline and headroom checks. Enum-free prompt usage is **6933 tokens**, down
+from **7218** for controls (285 fewer, 3.95%); all remain below unchanged 7808.
+Completion counts are 27/23/27/27/23/23. Independent audit recovers all 3105 native
+forecast values per table and full metadata, verifies internal host-domain order,
+only the declared schema/row interventions, exact repeated request bytes, source
+hashes, model identity and alias cleanup. Both control and enum-free requests
+use the same temperature .7 and seed 20261122.
+
+This is a failed selection-consistency experiment with verified evidence, not
+a demonstrated benefit from omitting the enum. Smaller prompt size is part of
+the intervention; the backend cause of the changed repeated answer is not
+diagnosed. One state/seed and two row orders cannot establish general reliability
+or a causal library effect. A fixed seed and identical requests do not establish
+determinism in this observed run.
+
+No native environment/action, actual save or new native replay is created; the
+conditional 800-tick helper is never invoked. The actual city stays at 16800 ticks,
+population 114, food coverage 57, farm workers 10 and treasury 6263. Counterfactual
+six-month endpoints for the selected roots and wait are in the review artifact;
+they are not delivered outcomes, a ranking or a prescribed sequence.
+
+Real source/wire/evidence archive, independent audit and `review-mechanism.json`/CSV:
+`runs/planner-input-probes/2026-11-29/20261129T090055.895558Z_enum-free_4b386c63/`.
+SDK full-domain validation archive:
+`runs/enum-free-sdk-validation/20261129T085833.822801Z/`.
+Five focused tests, positive six-call/rejected-first-call mock audits and
+temporary-environment pip check pass. Review's native source-coverage finding is
+fixed by archiving/checking all 11 Gym package modules, then re-reviewed before
+inference. No production code or dependency changes. See
+[protocol and ledger](superpowers/plans/2026-11-29-enum-free-tooloutput.md).
+The selector reliability gate remains open; neither lower temperature nor enum
+removal has cleared it on these facts. Next work needs a different capability or
+comparison mechanism, not promotion of a chosen answer from these failed gates.
+
+## Previous Profile Comparison: Temperature Zero Does Not Restore Stability
 
 A new bounded study changes the instruct model's sampling temperature from .7
 to 0 on the same complete 45-root native facts, weights, seed, system text and

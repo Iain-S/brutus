@@ -73,8 +73,8 @@ deliver_enum_free_choice.py and review helper. Production code stays unchanged.
 - [x] Red/green schema-mode and delivery-gate tests; SDK-built full-domain wire
   and parsing mocks, positive six-call and rejected-first-call independent audits.
 - [x] Fresh read-only review; resolve findings and commit before inference.
-- [ ] Six-call study and independent audit; deliver/replay only if every gate passes.
-- [ ] Results/TODO/example docs, own-path commit/push and upstream/status verification.
+- [x] Six-call study and independent audit; deliver/replay only if every gate passes.
+- [x] Results/TODO/example docs, own-path commit/push and upstream/status verification.
 
 ## Ledger
 
@@ -110,3 +110,31 @@ mock independently audits one request/response and no further conditions:
 `runs/planner-input-probes/2026-11-29/20261129T085944.292992Z_enum-free_753acf35/`.
 Compilation and temporary-environment pip check pass. Old sources/intermediate
 mocks stay unchanged; no real inference has run yet.
+
+## Actual outcome
+
+Protocol committed before inference: `a4b6d236`.
+Real archive:
+`runs/planner-input-probes/2026-11-29/20261129T090055.895558Z_enum-free_4b386c63/`.
+Six requests/six complete responses, all legal and valid, zero retries.
+Sequence: control granary district 2; free A expand housing; free B granary
+district 1; free B repeat granary district 2; free A repeat expand housing;
+control B expand housing. Both controls match the pinned prior results. The
+A repeat reproduces and B does not despite exact request bytes and fixed seed.
+repeats_reproduced=false, unique_choice=null, gate_ready=false and independent
+native_delivery_authorized=false. No native helper, environment/action/save or
+new replay is invoked. Actual city and prior failed records remain unchanged.
+
+All four enum-free requests use 6933 prompt tokens; both controls use 7218.
+Completions 27/23/27/27/23/23 and every worker completes within 75 seconds of 170.
+Independent audit verifies actual schema mode, strict host-domain binding, all
+3105 native values and metadata per request, non-schema/non-row equality,
+byte-exact repeats, complete source hashes, unchanged model identity and alias
+cleanup. Review JSON/CSV includes the already-replayed counterfactual forecasts;
+none becomes a delivered policy result or a weighted ranking.
+
+This mechanism is usable for valid host-constrained output on these calls but
+does not solve selection consistency. One changed exact repeat is not a diagnosed
+backend cause or a general causal effect of enum removal. Both lower-temperature
+and enum-free mechanisms have now failed this state's consistency gate; scope
+a different capability/comparison mechanism before more inference or delivery.

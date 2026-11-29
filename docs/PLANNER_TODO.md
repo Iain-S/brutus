@@ -1,6 +1,7 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-11-28. Temperature-profile protocol: `b5100ee5`;
+Updated: 2026-11-29. Enum-free mechanism protocol: `a4b6d236`;
+temperature-profile protocol: `b5100ee5`;
 candidate-only protocol: `b537c37c`;
 row/enum diagnostic protocol: `36251323`;
 compact-menu protocol: `da32101e`;
@@ -125,12 +126,25 @@ general model diagnosis or improved campaign play. See results for the full tabl
   strict 45-ID Literal host validator and duplicate-key/extra-field gates. All 45
   legal IDs pass and seven invalid cases reject. No actual SDK wire, model
   selection or native outcome is claimed from this Pydantic-only check.
-- [ ] Test the enum-free output mechanism separately: first inspect actual
+- [x] Test the enum-free output mechanism separately: first inspect actual
   emitted Pydantic AI tool schemas and prove all invalid-ID/type/key cases still
   reject without retry or execution. Then compare balanced presentations and
   baseline controls on the complete frozen facts. Keep every legal root and all
   native fields; never weaken final acceptance to obtain a preferred answer.
   Any native delivery needs its own predeclared complete evidence/stability gate.
+  Actual SDK mocks accept all 45 legal IDs and reject eight invalid/unsafe cases
+  without retry. Six real calls pass schema/domain/headroom checks; controls
+  reproduce, but enum-free choices disagree and the exact reversed-row repeat
+  changes granary district 1 to district 2. Independent audit passes, both
+  execution gates fail, and no native action occurs. Enum-free prompts use 6933
+  tokens versus controls' 7218. This does not establish strategic improvement or
+  a backend cause for non-reproduction.
+- [ ] Choose a different selector-capability or comparison mechanism
+  for the same native facts. Lower temperature and enum removal have both failed
+  the predeclared consistency gate. Preserve strict validation and report failures;
+  do not select an attractive answer, add a majority fallback, or extend the
+  unchanged controller. Larger models or staged grounded comparisons remain
+  options to scope and validate, not established solutions.
 - [x] Measure complete existing root-menu forecasts at monthly horizons from
   the verified 6400-tick base. All 20 legal macros plus their idle continuations
   are covered (wait is one of the 20), through 9600 ticks each. Every rollback
