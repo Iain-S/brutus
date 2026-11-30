@@ -65,3 +65,20 @@ over the budget; then prototype reversible dictionary/ID compression and
 round-trip tests. Any change to the model-facing candidate identifier or JSON
 schema needs its own reviewed protocol and mock audit before a new inference.
 The one-call successor budget is exhausted; do not replay its response.
+
+Offline codec result (2026-11-30): a positional encoding prototype was tested
+against the exact archived 55-root user payload. It replaces repeated native
+field keys in the base, wait forecasts and root series with one ordered field
+legend and positional values. Decode produced exact equality with the archived
+compact table, retaining all root IDs and forecast values. The user payload
+fell from 19,771 to 17,009 UTF-8 bytes (2,762 bytes saved); the full request
+body is not itself re-tokenized here, so this does not establish that the
+7,808-token guard will pass. Three focused offline codec checks passed,
+including round-trip, invalid-index rejection and reduced serialized size.
+
+This is a candidate encoding for a separate successor protocol, not an
+authorization to call the model. Before any new inference, document how the
+model should interpret the positional field legend, test complete-menu
+round-tripping and malformed payload rejection, and review a mock-only run
+through the current request-binding, resource, delivery and replay gates. The
+rejected `connect_farmland` response remains unaccepted and unexecuted.
