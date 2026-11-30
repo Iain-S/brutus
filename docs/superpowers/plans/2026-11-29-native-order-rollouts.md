@@ -100,3 +100,16 @@ real model calls. Focused controls passed for exact primitive matching,
 order-only payload changes, stale request binding, certified receipt/input
 pinning, and stale/missing/extra replay pins. They validate harness mechanics;
 they are not model policy outcomes or a winning policy.
+
+Real arm record (2026-11-30): A completed all three real calls and delivered
+2,400 verified ticks. The model selected `expand_housing` three times; at tick
+19,200 the independent replay/audit verified population 228, food for 62,
+treasury 5,621, culture 0, prosperity 4, and favor 46. Victory was false.
+Selection stability and policy improvement remain unestablished. B received a
+schema-valid `adjust_wages_up` response but stopped before delivery: Ollama's
+post-call placement observation named A's still-loaded alias, not B's alias,
+so the required resource identity gate failed. B delivered zero ticks; its
+16,800-tick baseline independently replayed with diagnostics and map verified.
+Do not retry or execute that response. The current static arm auditor also
+fails with `KeyError: 'selected_candidate'` on this accepted-but-blocked case;
+that is an auditor reporting gap, not evidence that the action was delivered.
