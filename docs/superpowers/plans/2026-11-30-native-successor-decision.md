@@ -46,3 +46,22 @@ gate saw A's still-loaded alias. That run remains failed and has zero delivered
 ticks. Wait for existing placements to unload, create a fresh run alias, and
 require the same exact resource gate. If it fails again, preserve the partial
 run and stop; do not repeat the call.
+
+Continuation outcome (2026-11-30): the run used a fresh alias after confirming
+no old placement or alias remained. Resource identity passed and Ollama
+returned complete JSON with a schema-typed `connect_farmland` value. The
+response was rejected before delivery because Ollama reported 8,192 prompt
+tokens, above the 7,808 safety limit; the request body was 25,409 bytes. The
+worker marked it unaccepted (`Unsafe usage`), delivered zero ticks, and no
+action was executed or retried. This value is retained only as an unexecuted
+response observation. Independent replay verified the unchanged tick-19,200
+endpoint, trace, six diagnostics and map; the failure audit verified the
+rejection and zero-delivery state.
+
+The next useful step is an offline, lossless prompt-size reduction study at
+this high-population state. Preserve all 55 candidates, native facts, macros
+and forecasts. Measure exactly which serialized components push prompt usage
+over the budget; then prototype reversible dictionary/ID compression and
+round-trip tests. Any change to the model-facing candidate identifier or JSON
+schema needs its own reviewed protocol and mock audit before a new inference.
+The one-call successor budget is exhausted; do not replay its response.
