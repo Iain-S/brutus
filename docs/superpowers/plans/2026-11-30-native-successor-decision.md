@@ -1,0 +1,48 @@
+# One bounded continuation from verified arm A
+
+> **For agentic workers:** Use superpowers:executing-plans.
+
+**Goal:** Continue the verified real A campaign lineage from tick 19,200 with one
+fresh native-grounded model decision. This is a new continuation from A's
+completed run, not a retry or a repair of B. It does not claim a win or policy
+improvement.
+
+The source is the independently replayed native-order A run at tick 19,200,
+population 228, fed 62, treasury 5,621, culture 0, prosperity 4, peace 4 and
+favor 46. Reconstruct its full actual trace from the original mission and
+require exact equality with A's full final native state before preparing a
+decision. Use original rules, campaign rank 3 and administrative cap 200,000.
+
+Decision 9 has the fresh complete legal domain and six-month native forecasts.
+Keep every legal root, verify snapshot rollback and independently replay all
+forecast branches. The current certified case has 55 roots. Reversing menu and
+schema enum order provides a deliberate presentation perturbation after A's
+three original-order choices. The response remains exactly one dynamic-schema
+`candidate_id`; no rationale, numeric witness, host ranking, filtering, repair,
+retry, majority choice or fallback is allowed.
+
+Allow one HTTP/API attempt and at most 800 delivered native ticks. Retain the
+same Qwen profile, serving settings, strict wire/output/binding checks, fresh
+process fingerprint, full-source hashes, identity checks, and before/after
+resource checks. Use a unique alias for this run after confirming no prior
+order-study aliases or model placements remain. A missing/mismatched active
+placement stops delivery. In particular, the undelivered B `adjust_wages_up`
+response is never reused. Compare each actual native result and full 800-tick
+checkpoint exactly with the chosen fresh forecast; then independently replay
+the entire 19,200-tick source plus delivered successor trace and audit final
+diagnostics, maps, victory state and costs.
+
+Preparation evidence (2026-11-30): A's full 19,200 action trace reconstructed
+exactly to its verified endpoint. All 55 successor-root forecast replays
+passed. From the new base, one 800-tick forecast raises culture by 25 with
+`add_theater_district_0` or `add_theater_district_2`; `add_library_district_2`
+raises culture by 20. None reaches victory in one forecast. The remaining
+victory targets are population 2,500, culture 45, prosperity 25, peace 30 and
+favor 70. These are observations for the model's full context, not a host
+selection or a prescribed action.
+
+The earlier B run stopped after a schema-valid response because the resource
+gate saw A's still-loaded alias. That run remains failed and has zero delivered
+ticks. Wait for existing placements to unload, create a fresh run alias, and
+require the same exact resource gate. If it fails again, preserve the partial
+run and stop; do not repeat the call.
