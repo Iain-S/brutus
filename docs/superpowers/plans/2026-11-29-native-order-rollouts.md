@@ -24,7 +24,7 @@ starts from the original history regardless of A's result; it is not a retry or
 fallback for any A decision. Preserve separate saves/traces/manifests and never
 combine choices or select a winning arm automatically.
 
-Before every call regenerate the complete native legal domain and six-month
+Before every call regenerate the complete native legal domain and obtain six-month
 forecasts, verify snapshot rollback and independent branch replay, retain every
 root/field/macro attribute and prove lossless compact encoding. Arm A uses the
 original row and enum order; B reverses both. Domains must remain within the
@@ -63,8 +63,40 @@ rollout is not a win, a robust selector, a cross-seed performance estimate or a
 demonstrated strategy improvement. Continue on evidence toward the original
 goal until interrupted or progress cannot be made.
 
-Pre-inference native harness validation may run one isolated mock decision with
-the fixed first-enum fixture, zero real model calls and at most 800 delivered
-native ticks. Its manifest/save must explicitly say mock/model_policy=false;
-it is a harness branch, never the model's actual campaign lineage or an arm
-result. Independently replay this fixture before starting either real arm.
+Pre-inference native harness validation may run two isolated complementary
+mock decisions, one per order arm, with zero real model calls and at most 800
+delivered native ticks each (1,600 total). A uses the first enum and B the
+reversed enum. Their manifests/saves must explicitly say mock/model_policy=false;
+they are harness branches, never the model's actual campaign lineage or arm
+results. Independently replay each fixture before starting either real arm.
+
+An initial-state forecast cache is permitted only at the first decision. It
+must include a completed independent native replay under the same 200000 cap,
+all original input hashes, raw replay journals, 270 full states, maps and source/
+DLL closure. Check these current artifacts directly, then require the fresh
+actual prefix, full live base and freshly regenerated complete ordered actions
+to match. Copy only certified forecast inputs/receipt, never old calls, choices
+or host fingerprints. Bind a fresh request and process fingerprint. Later
+successors must regenerate and independently replay forecasts. This avoids
+repeating verified native simulation at an identical state; it permits no stale
+state or failed-response reuse.
+
+Before dispatch, bind the cache to the exact bytes and digest of its certified
+forecast replay receipt, then check every receipt-declared input hash both in
+the source cache and in the copied/current decision case. Recheck those pins
+immediately before dispatch. Apply the same receipt and input-pin gate to
+freshly generated cases. This makes the pre-dispatch use check direct rather
+than relying only on a later offline audit.
+
+Harness validation record (2026-11-30): the original A mock launch failed
+before a request because it used the native Python interpreter without the SDK;
+it delivered zero policy ticks and remains a failed harness attempt. The fixed
+SDK-worker A fixture chose `expand_housing`, delivered 800 exact native ticks,
+and independently passed final replay and audit (tick 17,600, population 142,
+treasury 6,067). The complementary B fixture chose `wait`, delivered 800 exact
+native ticks, and independently passed final replay and audit (tick 17,600,
+population 138, treasury 6,241). Both are mock/model_policy=false with zero
+real model calls. Focused controls passed for exact primitive matching,
+order-only payload changes, stale request binding, certified receipt/input
+pinning, and stale/missing/extra replay pins. They validate harness mechanics;
+they are not model policy outcomes or a winning policy.
