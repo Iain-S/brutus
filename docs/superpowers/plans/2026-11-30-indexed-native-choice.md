@@ -2,7 +2,7 @@
 
 > **For agentic workers:** Use superpowers:executing-plans. Steps use checkbox syntax.
 
-**Goal:** Validate an indexed PydanticAI root choice over a lossless compact native menu, then use it for one fresh decision-11 request and at most 800 audited native ticks.
+**Goal:** Validate an indexed PydanticAI root choice over a lossless compact native menu, then use fresh, audited decisions to advance the native Tarraco campaign toward victory.
 
 **Architecture:** Encode root entries and macros positionally while retaining each root ID and every native forecast. Replace the string-ID output enum with a strict integer `Literal` enum and map the accepted index to the certified root order on the host. Keep old `candidate_id` behavior selectable for prior-run audit compatibility.
 
@@ -12,7 +12,7 @@
 
 ## Global Constraints
 
-- Use a new decision ID and newly replayed forecast evidence; do not reuse decision 10's response.
+- Use a new decision ID and newly replayed forecast evidence for each real request; never retry, reuse a response, or deliver an output rejected by a gate.
 - Keep all 55 roots, native facts, macro values, and forecast outcomes lossless.
 - Preserve no-retry behavior, the 7,808-token cap, identity checks, and the 800-tick native delivery cap.
 - Preserve prior protocol compatibility and unrelated staged/unstaged work.
@@ -76,7 +76,7 @@
 - [x] Extend audit to reconstruct the expected v3 request, validate the index response and map, then run established forecast checks on the decoded table.
 - [x] Run focused controls; legacy candidate-ID transport/default controls remain green.
 
-### Task 4: Fresh decision-11 case, mock, and real request
+### Task 4: Fresh indexed cases, mocks, and real requests
 
 **Files:**
 - Modify: `runs/prepare_a_continuation.py`
@@ -84,15 +84,19 @@
 
 - [x] Prepare decision ID 11 from the verified A tick-19,200 endpoint; certify all 55 fresh forecasts.
 - [x] Run a decision-11 index-mode mock, independently replay and audit it.
-- [ ] Verify model placement/aliases are clear and make exactly one real index-mode request.
-- [ ] Reject any invalid/unsafe output before delivery; otherwise deliver at most 800 ticks and compare every primitive and checkpoint.
-- [ ] Independently replay and audit the complete trace, diagnostics, maps, resources, and victory state.
+- [x] Make exactly one real decision-11 request. It returned `candidate_index: 1` / `send_generous_gift`, but usage was 7,812 prompt tokens (limit 7,808), so the gate rejected it before delivery. Independent native replay and audit verified zero delivered ticks; the response was not reused.
+- [x] Shorten only redundant indexed system-prompt prose; preserve every native fact and wire semantic.
+- [x] Prepare decision ID 12 from the same independently verified A endpoint with a newly generated and independently replayed set of 55 forecasts.
+- [x] Run a decision-12 indexed mock and independently replay and audit its bounded 800-tick trace.
+- [x] Verify model placement/aliases and make exactly one real decision-12 request. PydanticAI returned `candidate_index: 1`, accepted at 7,697 prompt tokens / 7 completion tokens.
+- [x] Deliver at most 800 ticks and independently replay and audit the complete decision-12 trace, request binding, forecast evidence, resource identity, and victory state.
+- [ ] Extend the runner to prepare a fresh decision from an accepted successor endpoint, then continue with new IDs and independently certified forecasts.
 
 ### Task 5: Record and push
 
-- [ ] Record exact decision, case, run, replay, audit, token usage, candidate index/ID mapping, and outcome.
-- [ ] Run focused tests, `git diff --check`, and protect unrelated user changes.
-- [ ] Commit and push only the authorized source/docs paths.
+- [x] Record exact decisions, cases, runs, replays, audits, token usage, candidate index/ID mapping, and outcomes.
+- [x] Run focused controls, `git diff --check`, and preserve unrelated user changes.
+- [x] Commit and push only the authorized docs paths.
 
 ## Decision-11 preparation and mock gate
 
@@ -112,3 +116,54 @@ Independent audit passed: `evidence_independently_verified: true`,
 `native_replay_verified: true`, `model_evidence_verified: false`,
 `model_policy: false`. This is harness-only evidence, not model choice or
 campaign progress.
+
+## Decision-11 real request
+
+Fresh case: `runs/tarraco/2026-11-30/prepare-indexed-decision-11/case-00`,
+55 roots with independently replayed forecasts and inventory SHA-256
+`e7ef03b9baddf008f72df28d0867fd986ecc9e5c10c3913a53a53ea00720d0e0`.
+
+Run: `runs/tarraco/2026-11-30/20261130T231803.460325Z_native-order-successor_d81cde90`.
+Ollama returned `candidate_index: 1` (`send_generous_gift`) with 7,812 prompt
+tokens and 7 completion tokens. The 7,808-token gate rejected it before
+delivery. Summary: zero new-policy ticks, zero completed decisions, state
+remained at the source tick-19,200 endpoint (population 228, favor 46,
+treasury 5,621), no victory. Independent replay:
+`runs/tarraco/2026-11-30/20261130T232335.078273Z_native-successor-replay_94bbbf16`.
+Independent audit verified evidence and replay, resource identity, and zero
+delivery. The rejected answer was not reused.
+
+## Decision-12 indexed continuation probe
+
+The index system prompt was reduced from 1,413 to 874 characters without
+changing the lossless payload, root order, schema, or data. The decision-12
+request is 15,480 bytes, 539 bytes smaller than decision 11; its user payload
+remained 13,376 bytes. The shortened prompt retains field and macro legends,
+mask semantics, forecast inheritance, absolute forecast horizons, root-index
+mapping, native victory objective, and treasury caveat.
+
+Fresh case: `runs/tarraco/2026-11-30/prepare-indexed-decision-12/case-00`,
+55 roots, 4,800 forecast ticks per root, all rollbacks true, independently
+verified at the source tick-19,200 endpoint. Inventory SHA-256
+`49d78082cb45c1236473b28262c65aff084c802d94f82c969121e2deefbd4619`.
+
+Mock run:
+`runs/tarraco/2026-11-30/20261130T233507.373442Z_native-order-successor-harness_60e0e6de`.
+The fixture selected index 0 (`wait`), delivered 800 ticks, and ended at tick
+20,000 with population 252, treasury 5,585, culture 0, prosperity 4, favor 46;
+no victory. Independent replay:
+`runs/tarraco/2026-11-30/20261130T233657.458390Z_native-successor-replay_59b5296e`.
+Independent audit passed; model evidence is false because this was a mock.
+
+Real run:
+`runs/tarraco/2026-11-30/20261130T233821.677581Z_native-order-successor_cc473575`.
+Ollama returned exactly `{"candidate_index":1}` (7,697 prompt tokens,
+7 completion tokens). The host mapped it to `send_generous_gift` in the exact
+55-root order and delivered 800 ticks. The run ended at tick 20,000 with
+population 252, culture 0, prosperity 4, favor 51, treasury 5,585; no victory.
+Independent replay:
+`runs/tarraco/2026-11-30/20261130T234102.889790Z_native-successor-replay_9c887e11`.
+Independent audit passed with `evidence_independently_verified: true`,
+`model_evidence_verified: true`, `native_replay_verified: true`, resource
+identity verified, and zero protocol failures. Decision 12 is one accepted
+root and an 800-tick measured outcome, not a completed campaign policy.
