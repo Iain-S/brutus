@@ -199,3 +199,45 @@ evidence for review rather than a host-side action filter. Decision 17 selected
 a different economic root after the gift choices. Continue with decision 18
 from the tick-24,000 audited endpoint and inspect whether the fresh forecasts
 support a city-development action.
+
+
+## Chained decisions 18-26 and wait-delta encoding
+
+Decisions 18-23 continued from the independently audited native endpoints. The
+7,808-token prompt gate rejected three responses before delivery (20, 21, 23);
+these responses were independently audited and never reused. Decisions 18, 19,
+and 22 each delivered exactly 800 ticks. Decision 24 was a mock-only harness
+check. Decision 25 introduced the lossless `wait_delta_v1` forecast-series
+encoding: each forecast value is represented as a delta from the corresponding
+wait outcome at that horizon, and the host decodes it back to the original
+absolute forecast table before candidate resolution. All root IDs, macro
+attributes, fields, and numeric facts remain represented. The model system
+prompt explicitly explains the delta semantics.
+
+The corrected decision-25 case was prepared from decision 23's tick-26,400
+rejected endpoint. A first preparation mistakenly used decision 21's tick-
+25,600 endpoint and was discarded before model inference. The corrected case
+had 54 roots and a complete, independently verified forecast receipt. Its mock
+harness passed; the serialized request was 16,584 bytes versus 17,001 bytes in
+the prior absolute-series history mock. The real request used 7,477 prompt and
+8 completion tokens. Qwen returned index 53, mapped to `expand_housing` in the
+fresh reversed root order. After 800 ticks, at tick 27,200, population was 267,
+favor 54, treasury 4,769; no victory. Independent replay and audit passed,
+including model evidence, resource identity, and native replay verification.
+Run/replay: `20261201T033933.756801Z_native-order-successor_e9dd2635` /
+`20261201T034224.670096Z_native-successor-replay_bc0d9477`.
+
+Decision 26 was prepared from the audited decision-25 endpoint with 53 roots
+and a complete independently verified forecast receipt. The mock request was
+16,027 bytes. The real response used 7,166 prompt and 7 completion tokens and
+selected `send_modest_gift` (index 1). At tick 28,000, population was 268,
+favor 54, treasury 4,730; no victory. Independent replay and audit passed,
+with no protocol failure. Run/replay:
+`20261201T035559.657140Z_native-order-successor_f7ec908b` /
+`20261201T035823.834671Z_native-successor-replay_a883bf7e`.
+
+The two wait-delta choices differed (`expand_housing`, then
+`send_modest_gift`) and fit under the usage gate. This is an encouraging
+schema-and-context result, not evidence of policy quality or campaign victory;
+selection stability and whole-policy improvement remain unestablished. Continue
+from the tick-28,000 audited endpoint with a fresh decision and forecast case.

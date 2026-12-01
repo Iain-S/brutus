@@ -88,3 +88,22 @@ mock-only full delivery and independent replay. Audit must validate the
 positional table against the certified native case and report mock labels
 accurately. Only then perform decision 11; actual usage and independent native
 replay decide whether the request can be accepted and executed.
+
+
+## Wait-delta forecast-series extension
+
+After several absolute-series requests remained close to the context ceiling,
+the wire format gained a lossless `wait_delta_v1` variant. A series row is
+`[field_index, dh1, dh2, dh3]`; at horizon `h`, add `dh` to the matching
+`wait_outcomes[h][field_index]` to recover the absolute forecast. Null continues
+to mean inherit the wait value. The decoder validates numeric operands, removes
+the encoding marker, and delegates to the prior codec's canonical decoder.
+The audited host round-trips the complete table before it binds the root index
+to the fresh native legal domain. No roots, native metrics, or macro attributes
+are dropped or ranked.
+
+Decisions 25 and 26 demonstrated accepted real requests at 7,477 and 7,166
+prompt tokens respectively, both below the 7,808-token gate, with strict
+integer-enum output and independent native replay. These two observations show
+feasibility for those cases only; they do not establish stable selection or
+campaign improvement.
