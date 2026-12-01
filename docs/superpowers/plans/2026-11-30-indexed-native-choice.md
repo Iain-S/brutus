@@ -239,5 +239,56 @@ with no protocol failure. Run/replay:
 The two wait-delta choices differed (`expand_housing`, then
 `send_modest_gift`) and fit under the usage gate. This is an encouraging
 schema-and-context result, not evidence of policy quality or campaign victory;
-selection stability and whole-policy improvement remain unestablished. Continue
-from the tick-28,000 audited endpoint with a fresh decision and forecast case.
+selection stability and whole-policy improvement remain unestablished.
+
+## Chained decisions 27–47
+
+The same wait-delta/indexed-choice procedure continued with a fresh forecast,
+mock validation, one model call, 800 delivered ticks, independent replay, and
+audit for each accepted decision. Decisions 27–47 did not win the campaign.
+The table records the audited choices and endpoint values; population varied
+substantially and prosperity reached zero at decision 39.
+
+| Decision | Tick | Selected root | Population | Favor | Treasury |
+| --- | ---: | --- | ---: | ---: | ---: |
+| 27 | 28,800 | `adjust_wages_down` | 284 | 52 | 4,694 |
+| 28 | 29,600 | `add_forum_district_3` | 254 | 52 | 4,576 |
+| 29 | 30,400 | `add_actor_colony_district_0` | 254 | 52 | 4,490 |
+| 30 | 31,200 | `connect_farmland` | 237 | 52 | 4,201 |
+| 31 | 32,000 | `send_modest_gift` | 239 | 49 | 4,171 |
+| 32 | 32,800 | `send_modest_gift` | 219 | 49 | 4,142 |
+| 33 | 33,600 | `adjust_wages_down` | 225 | 49 | 4,115 |
+| 34 | 34,400 | `add_forum_district_3` | 218 | 49 | 4,007 |
+| 35 | 35,200 | `add_forum_district_1` | 220 | 49 | 3,902 |
+| 36 | 36,000 | `add_forum_district_1` | 226 | 49 | 3,798 |
+| 37 | 36,800 | `add_actor_colony_district_0` | 230 | 49 | 3,714 |
+| 38 | 37,600 | `expand_housing` | 236 | 49 | 3,487 |
+| 39 | 38,400 | `send_modest_gift` | 265 | 47 | 3,456 |
+| 40 | 39,200 | `send_modest_gift` | 255 | 47 | 3,423 |
+| 41 | 40,000 | `send_modest_gift` | 258 | 47 | 3,393 |
+| 42 | 40,800 | `add_wheat_farm` | 258 | 47 | 3,312 |
+| 43 | 41,600 | `landscape_district_3` | 230 | 47 | 3,233 |
+| 44 | 42,400 | `connect_farmland` | 236 | 47 | 2,864 |
+| 45 | 43,200 | `expand_housing` | 236 | 47 | 2,662 |
+| 46 | 44,000 | `expand_housing` | 260 | 47 | 2,442 |
+| 47 | 44,800 | `send_modest_gift` | 300 | 47 | 2,409 |
+
+Decision 46 used 57 candidate roots; its request was 18,103 bytes and its
+indexed answer selected `expand_housing`. Decision 47 used 52 roots; its
+request was 15,606 bytes and its answer selected `send_modest_gift`. Both
+passed independent evidence, model-evidence, resource-identity, and native
+replay audits. Runs and replays:
+
+- 46: `20261201T101914.748526Z_native-order-successor_09c8b437` /
+  `20261201T102233.468754Z_native-successor-replay_a73fb5ad`
+- 47: `20261201T104116.194817Z_native-order-successor_8bb543ab` /
+  `20261201T104415.353835Z_native-successor-replay_77c6a355`
+
+Decision 48's 54-root forecast completed with no replay errors and the mock
+schema check passed (15,290-byte request). Its one real API call timed out
+without a response (`api_calls: 1`, `api_responses: 0`), so no action was
+accepted or delivered. Per the one-call/no-retry constraint, keep decision 47
+as the latest valid endpoint; decision 48 is unresolved. Do not interpret the
+timeout as a campaign action or victory. A subsequent continuation must first
+resolve whether the serving endpoint can answer a fresh request without
+replaying this decision's request.
