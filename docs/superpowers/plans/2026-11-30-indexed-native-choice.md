@@ -342,7 +342,44 @@ all 55 roots with zero errors. No model call occurred until that rebuilt receipt
 passed validation. Treat the polling/file-sharing link as a likely cause, not
 a proven one; do not read the receipt while its replay process is writing it.
 
-The chain currently has no victory. Treasury and favor have continued to fall
-while population has stayed near 300. Continue from the latest audited tick
-51,200 endpoint, and consider experiments that target missing victory goals
-explicitly while preserving native legal-root and replay checks.
+## Decisions 57â€“60 and counterbalanced order experiment
+
+Decisions 57 and 58 continued the same native presentation from decision 56
+and both selected `protect_farm_17_prefecture`, the final displayed root in
+arm B. Decision 58 is the tick-52,800 endpoint used for the controlled order
+experiment. The 56-root forecast replay completed with all rollback checks
+passing. A rotated-order mock run passed independent replay and audit before
+the real call.
+
+Decision 59 presented the same 56 legal roots after a deterministic left
+rotation by 28 positions. The strict indexed response selected index 39,
+`add_temple_district_3`; the former final-position root was no longer at the
+end. The action delivered 800 ticks, with no protocol failure, and both the
+model evidence and native replay audited successfully. Final metrics were
+population 299, culture 25, prosperity 0, favor 40, treasury 1,683, and no
+victory. This single observation is consistent with positional sensitivity in
+the earlier repeated choices, but it does not establish selection stability or
+whole-policy improvement.
+
+Decision 60 continued from decision 59 with the same 56-root half rotation.
+The model selected `adjust_tax_up` at rotated index 34, and the action was
+accepted for 800 ticks. Model evidence, resource identity, and independent
+native replay all verified. The endpoint remains short of victory: population
+299, culture 25, prosperity 0, favor 40, treasury 1,654. Two rotated-order
+choices have now landed away from the old final slot and selected different
+roots; this weakens the simple last-slot explanation but is still a small
+sample.
+
+- Decision 57: `20261201T152452.355902Z_native-order-successor_e1b131e7` /
+  `20261201T152837.116936Z_native-successor-replay_ad6b1e9d`
+- Decision 58: `20261201T155551.877911Z_native-order-successor_ccc3bc08` /
+  `20261201T155927.873959Z_native-successor-replay_d8878cf9`
+- Decision 59: `20261201T164139.192708Z_native-order-successor_fd5046e8` /
+  `20261201T164514.728377Z_native-successor-replay_6b1b100b`
+- Decision 60: `20261201T171213.618397Z_native-order-successor_e728119f` /
+  `20261201T171551.831075Z_native-successor-replay_912510e8`
+
+The current audited endpoint is decision 60 at tick 54,400. Continue from
+that state, retain the rotated presentation for a few observations to test
+whether choices follow semantic roots or list positions, and target missing
+victory goals while preserving the legal-root, one-call, and replay gates.

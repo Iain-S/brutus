@@ -79,6 +79,22 @@ find the fresh native branch.
 - If any response/schema/usage/resource/binding gate fails, deliver zero ticks
   and never retry or reuse its response.
 
+## Follow-up experiment: rotate candidate presentation
+
+Decisions 55–58 selected `protect_farm_17_prefecture`, which occupied the final
+slot in each reversed (arm B) indexed menu. To test for a last-slot preference,
+allow one fresh successor run to rotate the exact arm-B root list left by
+`floor(root_count / 2)`. Keep the root set, forecasts, recent history, strict
+`candidate_index` schema, one-call limit, 800-tick cap, native dispatch, and
+independent replay unchanged. Store the presentation mode in run metadata and
+have the independent successor auditor recompute the expected rotation from
+the certified roots. The experiment is observational; it does not establish
+policy quality by itself.
+
+The default remains the existing reversed order. Enable rotation only for the
+explicit counterbalance experiment. Reject rotation in `candidate_id` mode so
+the tested behavior remains the strict indexed output path.
+
 ## Validation and evidence
 
 Test exact round-trip against the archived 55-root decision-10 table,
