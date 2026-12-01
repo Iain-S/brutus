@@ -51,8 +51,35 @@
 - [x] **Step 5: Run focused tests, prepare a fresh native forecast case, run mock validation, then make one real call and require independent replay plus successor audit.**
 - [x] **Step 6: Record the selection and outcome as an order-bias observation; do not claim policy improvement from one run.**
 
-**Result:** Six focused ordering tests pass and all three modified Python
+**Result:** Seven focused ordering tests pass and all three modified Python
 modules compile. Decision 59's rotated index 39 resolved to
 `add_temple_district_3` among 56 roots; independent evidence, model evidence,
 resource identity, and native replay all verified. The result motivates a
 short sequence of continued rotated-order observations, not a policy claim.
+
+### Follow-up: disambiguate root identity from rotated position
+
+Decisions 59-66 show repeated roots at fixed positions in the half rotation.
+Since that permutation cannot separate root preference from position, an
+explicit one-position left rotation mode was added to the helper, runner, and
+auditor. Its focused test failed before implementation and now passes. The
+mock decision 67 run passed independent replay and audit.
+
+Real decision 67 selected the final displayed item, `wait`, at index 55 after
+the rotation moved `protect_farm_17_prefecture` to index 54. Decision 68, with
+the same one-position rotation, chose `send_modest_gift` at index 1 while
+`wait` remained at index 55. Both real runs passed evidence, resource, and
+replay audits. This does not support a deterministic last-slot rule; continue
+with variable offsets if a stronger estimate is needed.
+
+The helper, runner, and auditor also support `rotate_decision`, whose left
+offset is `decision_id % root_count`. Its focused test failed before
+implementation; eight ordering tests and compile checks passed after the
+change. Decision 69 used offset 13, selected `landscape_district_2` at index
+15, and passed model-evidence, resource-identity, and native-replay audits.
+
+The same decision exposed the campaign blocker: none of 56 certified 4,800-
+tick forecasts won, with maximum population 190, culture 25, prosperity 0,
+peace 23, and favor 41. Housing, farm, and farmland-connection roots were
+unavailable due to current map geometry. Future campaign work needs a broader
+recovery action catalogue or a viable restart state.

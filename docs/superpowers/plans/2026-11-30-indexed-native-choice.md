@@ -438,6 +438,60 @@ rotation. It is not evidence of improved campaign policy.
 - Decision 65: `20261201T194547.394229Z_native-order-successor_75cc7ddf` /
   `20261201T194927.563578Z_native-successor-replay_af7d4745`
 
-Latest audited endpoint: decision 65 at tick 58,400. Continue with another
-fresh rotated-order decision and reassess whether to stop this failing campaign
-policy for a targeted economy intervention.
+At that point the latest audited endpoint was decision 65 at tick 58,400.
+Decisions 66-68 continued the order experiments.
+
+Decision 66 returned to the half rotation and selected
+`add_temple_district_3` at index 39, repeating the root and index seen at 59,
+61, and 62. Decision 67 used the new one-position rotation and selected
+`wait` at index 55, the final displayed slot; this shifted the former final
+root `protect_farm_17_prefecture` to index 54. Decision 68 repeated the same
+one-position rotation but selected `send_modest_gift` at index 1 while `wait`
+remained last. All three decisions passed model-evidence, resource-identity,
+and independent replay audits, with 800 ticks delivered. The one-position
+results do not repeat a fixed last-slot choice, so order effects are plausible
+but not deterministic. Across the fixed half rotation, repeated indices still
+confound root preference and positional preference.
+
+Decision 68 is the latest audited endpoint at tick 60,800: population 222,
+culture 25, prosperity 0, favor 38, treasury 1,268. The campaign has not won
+and its economic and population measures keep falling.
+
+- Decision 66: `20261201T201730.072315Z_native-order-successor_dd303d52` /
+  `20261201T202111.196664Z_native-successor-replay_c46e1e08`
+- Decision 67: `20261201T205049.682332Z_native-order-successor_62bf1681` /
+  `20261201T205429.392389Z_native-successor-replay_0c696313`
+- Decision 68: `20261201T212308.065875Z_native-order-successor_94e1ddcc` /
+  `20261201T212659.326994Z_native-successor-replay_71771e8d`
+
+Further position testing can use a fresh variable offset across decisions.
+Separately, the native campaign policy needs an economy-focused intervention;
+continuing the current sequence is not producing victory progress.
+
+## Decision 69 and current action-set limit
+
+Decision 69 used the deterministic rotation `offset = decision_id % 56 = 13`
+and selected `landscape_district_2` at index 15. The variable offset was
+recomputed by the independent auditor; model evidence, resource identity, and
+native replay all verified, with 800 ticks delivered. The endpoint was
+population 205, culture 0, prosperity 0, peace 23, favor 38, treasury 1,191;
+there was no victory.
+
+The campaign requirements are population 2,500, culture 45, prosperity 25,
+peace 30, and favor 70. The decision-69 context could not produce
+`expand_housing` (no connected clear strip), `add_wheat_farm` (no connected
+footprint), or `connect_farmland` (no valid bridge). The Gym action enum has
+no demolition action. Across all 56 legal roots, every certified 4,800-tick
+forecast remained non-winning; maxima were population 190, culture 25,
+prosperity 0, peace 23, and favor 41. All forecast populations fell to
+185-190. This evidence shows the current action set cannot make meaningful
+victory progress from this endpoint; further blind choices would only spend
+simulation time while the city declines.
+
+- Decision 69: `20261201T215910.223157Z_native-order-successor_6443b21b` /
+  `20261201T220245.932792Z_native-successor-replay_4a4f8741`
+
+The next useful work is to expand the grounded action catalogue so it can
+recover housing and food production on a crowded map, or restart from a state
+where those roots are feasible. Do not resume native campaign choices until
+fresh legal roots include a plausible route toward the five victory criteria.
