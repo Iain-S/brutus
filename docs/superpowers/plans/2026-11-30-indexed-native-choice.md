@@ -292,3 +292,57 @@ as the latest valid endpoint; decision 48 is unresolved. Do not interpret the
 timeout as a campaign action or victory. A subsequent continuation must first
 resolve whether the serving endpoint can answer a fresh request without
 replaying this decision's request.
+
+## Recovery branch and decisions 49–56
+
+A separate local Ollama schema health probe against the configured Qwen 4B
+model returned valid JSON in 7.9 seconds. Decision 49 was then run as a fresh
+branch from decision 47's audited tick-44,800 endpoint; decision 48 remains
+unresolved and was not used as a source. Because 49 starts from the same
+audited state as 47, its repeated `send_modest_gift` selection is a branch
+observation, not an independent test of policy stability. Decisions 50–56
+continue sequentially from this branch. Each accepted decision passed fresh
+forecast replay, mock validation, one indexed model call, 800-tick delivery,
+independent replay, and successor audit. None won Tarraco.
+
+| Decision | Tick | Selected root | Population | Favor | Treasury |
+| --- | ---: | --- | ---: | ---: | ---: |
+| 49 | 45,600 | `send_modest_gift` | 271 | 47 | 2,376 |
+| 50 | 46,400 | `adjust_wages_down` | 297 | 47 | 2,346 |
+| 51 | 47,200 | `add_forum_district_3` | 299 | 47 | 2,241 |
+| 52 | 48,000 | `add_wheat_farm` | 299 | 45 | 2,165 |
+| 53 | 48,800 | `add_market_district_3` | 299 | 45 | 2,094 |
+| 54 | 49,600 | `add_theater_district_0` | 299 | 45 | 2,011 |
+| 55 | 50,400 | `protect_farm_17_prefecture` | 301 | 45 | 1,950 |
+| 56 | 51,200 | `protect_farm_17_prefecture` | 301 | 40 | 1,889 |
+
+Runs and independent replays:
+
+- 49: `20261201T113901.468241Z_native-order-successor_1cb7e8a7` /
+  `20261201T114203.245058Z_native-successor-replay_774eab7a`
+- 50: `20261201T120157.212016Z_native-order-successor_09c5116a` /
+  `20261201T120504.375610Z_native-successor-replay_a9f403e5`
+- 51: `20261201T122455.924060Z_native-order-successor_a6bd5e75` /
+  `20261201T122827.744657Z_native-successor-replay_9e45d006`
+- 52: `20261201T124941.809586Z_native-order-successor_c23d3721` /
+  `20261201T125258.108360Z_native-successor-replay_6cf7f4c9`
+- 53: `20261201T131446.994299Z_native-order-successor_f71bedce` /
+  `20261201T131819.219936Z_native-successor-replay_90520134`
+- 54: `20261201T134015.457045Z_native-order-successor_c2e255d4` /
+  `20261201T134346.379825Z_native-successor-replay_831453f8`
+- 55: `20261201T140546.330437Z_native-order-successor_d40afd21` /
+  `20261201T141013.611456Z_native-successor-replay_64a9ca74`
+- 56: `20261201T145632.702794Z_native-order-successor_bf549290` /
+  `20261201T150006.317296Z_native-successor-replay_431d4b03`
+
+The first decision-56 forecast replay completed 53 branches before failing to
+replace its receipt with a Windows `PermissionError` during live progress
+polling. A clean full replay, monitored through its process handle, verified
+all 55 roots with zero errors. No model call occurred until that rebuilt receipt
+passed validation. Treat the polling/file-sharing link as a likely cause, not
+a proven one; do not read the receipt while its replay process is writing it.
+
+The chain currently has no victory. Treasury and favor have continued to fall
+while population has stayed near 300. Continue from the latest audited tick
+51,200 endpoint, and consider experiments that target missing victory goals
+explicitly while preserving native legal-root and replay checks.
