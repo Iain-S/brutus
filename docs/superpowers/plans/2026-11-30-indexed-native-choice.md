@@ -342,7 +342,7 @@ all 55 roots with zero errors. No model call occurred until that rebuilt receipt
 passed validation. Treat the polling/file-sharing link as a likely cause, not
 a proven one; do not read the receipt while its replay process is writing it.
 
-## Decisions 57â€“60 and counterbalanced order experiment
+## Decisions 57â€“65 and counterbalanced order experiment
 
 Decisions 57 and 58 continued the same native presentation from decision 56
 and both selected `protect_farm_17_prefecture`, the final displayed root in
@@ -379,7 +379,65 @@ sample.
 - Decision 60: `20261201T171213.618397Z_native-order-successor_e728119f` /
   `20261201T171551.831075Z_native-successor-replay_912510e8`
 
-The current audited endpoint is decision 60 at tick 54,400. Continue from
-that state, retain the rotated presentation for a few observations to test
-whether choices follow semantic roots or list positions, and target missing
-victory goals while preserving the legal-root, one-call, and replay gates.
+At that point, the audited endpoint was decision 60 at tick 54,400. The next
+three decisions tested continued rotation and a return to the baseline order.
+
+Decisions 61 and 62 continued the half-rotated 56-root menu and again selected
+`add_temple_district_3` at index 39. Decision 60 had selected
+`adjust_tax_up` at index 34. Decision 63 restored the baseline native order;
+the model selected `protect_farm_17_prefecture` at index 55, the final slot.
+All three real decisions passed model-evidence, resource-identity, and
+independent native replay audits, with 800 ticks delivered apiece. This
+baseline-versus-rotation pattern strengthens the positional-bias hypothesis:
+the same final-slot root returned under baseline order, while rotated runs
+selected different roots. The three repeated temple choices at index 39 also
+show that root semantics and other menu-position effects remain possible.
+This small sample does not establish a causal bias estimate or policy gain.
+
+The latest audited endpoint, decision 63 at tick 56,800, has population 249,
+culture 25, prosperity 0, favor 37, and treasury 1,438. Tarraco has not won;
+population and resources continue to worsen under this selection policy.
+
+- Decision 61: `20261201T174313.244030Z_native-order-successor_76a752f0` /
+  `20261201T174659.364832Z_native-successor-replay_713d7bb8`
+- Decision 62: `20261201T181302.528177Z_native-order-successor_ff8db6c6` /
+  `20261201T181637.146303Z_native-successor-replay_05a2c22d`
+- Decision 63: `20261201T184313.993715Z_native-order-successor_6d452369` /
+  `20261201T184647.366296Z_native-successor-replay_794f7874`
+
+Continue with a fresh rotated-order observation to increase the counterbalance
+sample. Consider ending the current policy chain and diagnosing its economy if
+the next action also deepens the food, population, or treasury decline.
+
+Decision 64 returned to the half-rotated menu and again selected
+`adjust_tax_up` at index 34, matching decision 60. It passed the full evidence,
+resource, and replay audits and delivered 800 ticks. Population and treasury
+continued to fall (decision 64 ended at population 249 and treasury 1,412),
+with no victory. Thus all four rotated-order choices after decision 58 have
+avoided the final slot; the native-order control selected that slot. This is
+now a repeated positional pattern worth retaining as a model-behavior finding,
+but the exact candidate position and native strategy quality remain unresolved.
+
+- Decision 64: `20261201T191432.721094Z_native-order-successor_1d11faa9` /
+  `20261201T191808.875841Z_native-successor-replay_fc86b142`
+
+Latest audited endpoint: decision 64 at tick 57,600. Continue with one more
+rotated choice, while considering a change of campaign objective or stopping
+the current policy if the city continues its decline.
+
+Decision 65 again selected `adjust_tax_up` at rotated index 34, matching
+decisions 60 and 64. Its model evidence, resource identity, and native replay
+all verified, with 800 ticks delivered. Final metrics were population 249,
+culture 25, prosperity 0, favor 35, and treasury 1,390. This is the fifth
+rotated-order selection since decision 58 to avoid the final slot, and the
+third to repeat the same root at index 34. The native-order control at decision
+63 selected the final-slot root. This strengthens the position-sensitivity
+finding while showing a different repeated preference at index 34 under the
+rotation. It is not evidence of improved campaign policy.
+
+- Decision 65: `20261201T194547.394229Z_native-order-successor_75cc7ddf` /
+  `20261201T194927.563578Z_native-successor-replay_af7d4745`
+
+Latest audited endpoint: decision 65 at tick 58,400. Continue with another
+fresh rotated-order decision and reassess whether to stop this failing campaign
+policy for a targeted economy intervention.
