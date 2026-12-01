@@ -43,8 +43,9 @@ decision-11 inference.
 3. **Ask for free-form root strings and validate after generation.** This
    weakens schema enforcement and is rejected.
 
-The standing instruction to continue authorizes this separate protocol and
-one decision-11 attempt after the mock gate.
+The standing instruction to continue authorizes successive fresh indexed
+decisions. Each decision uses a new ID, newly generated and independently
+replayed forecasts, one model call, and no reuse of a rejected response.
 
 ## Wire format
 

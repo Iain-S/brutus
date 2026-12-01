@@ -90,7 +90,8 @@
 - [x] Run a decision-12 indexed mock and independently replay and audit its bounded 800-tick trace.
 - [x] Verify model placement/aliases and make exactly one real decision-12 request. PydanticAI returned `candidate_index: 1`, accepted at 7,697 prompt tokens / 7 completion tokens.
 - [x] Deliver at most 800 ticks and independently replay and audit the complete decision-12 trace, request binding, forecast evidence, resource identity, and victory state.
-- [ ] Extend the runner to prepare a fresh decision from an accepted successor endpoint, then continue with new IDs and independently certified forecasts.
+- [x] Extend preparation, runner, replay, and audit to accept any independently audited source endpoint, verify its complete action prefix, and preserve global tick numbering.
+- [x] Chain decisions 13–17 from accepted successor endpoints using new IDs and fresh, independently certified forecasts.
 
 ### Task 5: Record and push
 
@@ -167,3 +168,34 @@ Independent audit passed with `evidence_independently_verified: true`,
 `model_evidence_verified: true`, `native_replay_verified: true`, resource
 identity verified, and zero protocol failures. Decision 12 is one accepted
 root and an 800-tick measured outcome, not a completed campaign policy.
+
+## Chained decisions 13–17
+
+The continuation path now derives source ticks from the independently audited
+source manifest, checks the complete source trace and native endpoint, and
+keeps global checkpoint numbering. It accepts the original audited A source
+or a successor run with a passed independent successor audit. A mock run
+confirmed this behavior before decision 13 was sent to the model.
+
+Every decision below had a newly prepared and independently replayed forecast
+case, one real indexed PydanticAI request within the 7,808-prompt-token cap,
+800 delivered ticks, an independently verified native replay, and a passing
+independent successor audit with resource identity verified. None won the
+campaign.
+
+| Decision | Roots | Selected root | Usage (prompt/completion) | Global endpoint | Population | Favor | Treasury | Run / replay |
+| --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| 13 | 56 | `send_generous_gift` (index 1) | 7,548 / 7 | 20,800 | 272 | 54 | 5,549 | `20261201T000211.402072Z_native-order-successor_091e0107` / `20261201T000442.082084Z_native-successor-replay_008ad450` |
+| 14 | 55 | `send_modest_gift` (index 1) | 7,459 / 7 | 21,600 | 278 | 54 | 5,513 | `20261201T001915.471090Z_native-order-successor_99382c0a` / `20261201T002204.045816Z_native-successor-replay_7604e486` |
+| 15 | 54 | `add_granary_district_3` (index 12) | 7,386 / 8 | 22,400 | 276 | 54 | 5,373 | `20261201T003521.079350Z_native-order-successor_8c3b35e6` / `20261201T003750.094420Z_native-successor-replay_db2780a1` |
+| 16 | 55 | `send_modest_gift` (index 1) | 7,059 / 7 | 23,200 | 276 | 54 | 5,335 | `20261201T005123.342962Z_native-order-successor_bb33e26b` / `20261201T005355.536893Z_native-successor-replay_97a89c27` |
+| 17 | 54 | `adjust_wages_down` (index 1) | 7,178 / 7 | 24,000 | 269 | 54 | 5,299 | `20261201T010750.262247Z_native-order-successor_faf85c79` / `20261201T011031.602682Z_native-successor-replay_a90b2186` |
+
+The sequence provides an early quality signal: gifts raised favor from 46 to
+51 and then 54, but the two later modest gifts did not increase it further;
+the granary and wage decisions changed population/economy without a victory.
+The model still chooses from the complete legal domain, so this history is
+evidence for review rather than a host-side action filter. Decision 17 selected
+a different economic root after the gift choices. Continue with decision 18
+from the tick-24,000 audited endpoint and inspect whether the fresh forecasts
+support a city-development action.
