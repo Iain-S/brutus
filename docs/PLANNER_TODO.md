@@ -58,16 +58,17 @@ See [results and evidence](PLANNER_RESULTS.md) before interpreting progress.
   successor audit pass; population rises 307 to 311 after 800 ticks, with no
   food/fountain or victory-rating gain. One state does not establish stability
   or policy improvement.
-- [x] Continue the compact fork for D81 and D82. Both full successor forecast
-  menus, model calls, source audits and delivered native replays passed; prompt
-  usage was 7,339 and 7,447 tokens. D81's wages choice added food access for
-  28 residents and raised max house level to 2 while population fell by 8.
-  D82's doctor choice raised population by 8 and savings by 8, but food access
-  stayed 28, fountain access stayed zero, health fell by 2, and victory ratings
-  did not advance. Selection stability and campaign improvement remain
-  unestablished.
+- [x] Continue the compact fork through D83. D81–D83 full successor forecast
+  menus, model calls, source audits and native replays passed at 7,339, 7,447
+  and 7,696 prompt tokens. D81 added food access for 28 residents and raised
+  max house level to 2 while population fell by 8. D82 raised population and
+  savings by 8, with no added food access and health down 2. D83 raised
+  population by 8 and food access by 8, with culture/prosperity unchanged and
+  treasury down to 128. This is one path; selection stability and policy
+  improvement remain unestablished. Monitor headroom as context usage nears
+  the 7,808-token limit.
 - [ ] Prepare and independently replay the full successor forecast menu from
-  D82. Continue only within the unchanged schema, legality, budget, headroom
+  D83. Continue only within the unchanged schema, legality, budget, headroom
   and native replay gates; track food/fountain access, staffing, housing,
   health, all victory goals and finances as separate outcomes. Do not add a
   score or prescribed action sequence.

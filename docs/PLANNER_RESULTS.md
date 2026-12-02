@@ -1443,12 +1443,23 @@ passed:
 `runs/tarraco/2026-12-02/20261202T061537.563494Z_native-order-successor_c27bd0be/`;
 replay: `runs/tarraco/2026-12-02/20261202T061945.181404Z_native-successor-replay_f053a8d4/`.
 
-The compact view has now fit the unchanged headroom gate for three calls, and
-all three choices differ (granary, wages, doctor). Two deliveries changed
-food-access coverage, but it did not grow from 28 at D81 to D82. No stable
-selection pattern, sustained food supply, or campaign improvement is
-established. Inspect service, staffing, housing and finance changes on each
-full successor before extending any selected action.
+Decision 83 passed full independent forecast replay for 54 roots. The compact
+prompt used 7,696 tokens and selected `add_school_district_2`. Its audited
+800-tick delivery raised population from 311 to 319 and food access from 28 to
+36 residents. Culture remained 40, prosperity 0, favor 38, and fountain access
+0; health fell to 30, the treasury to 128, and personal savings rose to 49.
+The request, source closure, model evidence and tick-72,800 native checkpoint
+all passed the successor audit and replay:
+`runs/tarraco/2026-12-02/20261202T064605.342862Z_native-order-successor_442fb8cb/`;
+replay: `runs/tarraco/2026-12-02/20261202T065028.007582Z_native-successor-replay_dd18c3c2/`.
+
+Across the four compact-view calls from the D80 frozen state onward, prompt
+usage rose from 7,185 to 7,696 tokens and all four choices differed. Two
+deliveries increased food access, from 0 to 28 at D81 and then to 36 at D83;
+D82 held at 28. The four audited deliveries net population 307 to 319, while
+culture and prosperity did not change. This is one path and four choices, not
+a stability or policy-improvement result. Continue tracking service, staffing,
+housing and finance, and preserve safe prompt headroom.
 
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
