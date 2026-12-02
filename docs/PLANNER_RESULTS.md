@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D93 at tick 80,800: population 449, culture 40,
-prosperity 4, favor 34, food access 126, and fountain access 52.
+latest audited native state is D94 at tick 81,600: population 449, culture 40,
+prosperity 4, favor 37, food access 126, and fountain access 52.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -1592,10 +1592,23 @@ not a win or stable-policy finding:
 run: `runs/tarraco/2026-12-02/20261202T124238.738711Z_native-order-successor_8745fd16/`;
 replay: `runs/tarraco/2026-12-02/20261202T124714.888825Z_native-successor-replay_bc4c92fe/`.
 
+Decision 94 prepared and independently replayed all 56 legal roots from tick
+80,800 (population 449). The compact-v3 indexed request used 7,225 prompt
+tokens and returned a schema-valid candidate index. `send_generous_gift` passed
+native delivery, independent replay and audit. Favor rose 34 to 37 while
+population stayed 449, food access 126 and fountain access 52. Culture held at
+40 and prosperity at 4. Treasury fell 4,060 to 4,024, savings fell 94 to 29,
+and food stocks fell 1,900 to 900. This is delivered favor progress with
+substantial personal-savings and food-stock costs, not a win or stable-policy
+finding:
+`runs/tarraco/2026-12-02/prepare-indexed-decision-94-compact-v3/case-00/`;
+run: `runs/tarraco/2026-12-02/20261202T131740.498698Z_native-order-successor_1ad28acb/`;
+replay: `runs/tarraco/2026-12-02/20261202T132216.602881Z_native-successor-replay_5388fe0b/`.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
-immediate victory-metric gain. At D93 the campaign is un-won, with population
-449 against 2,500, culture 40 against 45, prosperity 4 against 25, favor 34
+immediate victory-metric gain. At D94 the campaign is un-won, with population
+449 against 2,500, culture 40 against 45, prosperity 4 against 25, favor 37
 against 70, food access for 126 residents and fountain access for 52. Keep the
 legal domain, strict output
 checks and replay gates intact; do not claim a weighted policy improvement.
