@@ -320,7 +320,13 @@ general model diagnosis or improved campaign play. See results for the full tabl
   replayed. The request used 6,815 tokens; `adjust_tax_down` passed output,
   native delivery, replay, and audit gates. Population fell by 16, treasury by
   30, and favor by 5; food access held. This did not advance a victory metric.
-- [ ] Continue from the audited D85 state only after the complete D86 native
+- [x] Continue D86 after all 54 legal-root forecasts independently verified.
+  The v3 request used 6,936 tokens; `add_market_district_3` passed native
+  delivery, independent replay, and audit. Population rose by 26, while food
+  access held. Treasury rose by 5,927 and food stocks fell by 1,400; the
+  selected 800-tick forecast matched actual exactly. Longer food-coverage
+  values are forecasts, not delivered results.
+- [ ] Continue from the audited D86 state only after the complete D87 native
   forecast menu independently verifies. Preserve v3's complete domain,
   strict 7808-token gate, source pins, and replay/audit requirements; track
   the observed 185-token minimum v3 headroom and all service/finance tradeoffs.

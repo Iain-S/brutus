@@ -1492,10 +1492,24 @@ victory-metric gain and no established policy improvement:
 run: `runs/tarraco/2026-12-02/20261202T081719.435046Z_native-order-successor_32c0dedf/`;
 replay: `runs/tarraco/2026-12-02/20261202T082145.317542Z_native-successor-replay_b2dbc1e6/`.
 
+Decision 86 also passed full independent replay for 54 roots. Its v3 prompt
+used 6,936 tokens and selected `add_market_district_3`. The audited 800-tick
+delivery raised population 293 to 319 and savings 65 to 73. Food access held
+at 36, fountain access at 0, culture at 40, prosperity at 0 and favor at 33.
+Treasury rose from 12 to 5,939 while food stocks fell from 2,700 to 1,300;
+the selected branch's 800-tick native forecast predicted that exact endpoint,
+and replay/audit confirmed it. The longer branch forecast projects food access
+at 71 residents by 1,600 ticks and 113 by 4,800 ticks; these remain forecasts,
+not delivered service. This is population and forecasted service progress with
+a large cash/stock swing, not victory or proven policy improvement:
+`runs/tarraco/2026-12-02/prepare-indexed-decision-86-compact-v3/case-00/`;
+run: `runs/tarraco/2026-12-02/20261202T084712.039298Z_native-order-successor_08e004b4/`;
+replay: `runs/tarraco/2026-12-02/20261202T085143.883395Z_native-successor-replay_809fe24c/`.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
-immediate victory-metric gain. At D85 the campaign is un-won, with population
-293 against 2,500, culture 40 against 45, prosperity 0 against 25, food access
+immediate victory-metric gain. At D86 the campaign is un-won, with population
+319 against 2,500, culture 40 against 45, prosperity 0 against 25, food access
 for 36 residents and no fountain access. Keep the legal domain, strict output
 checks and replay gates intact; do not claim a weighted policy improvement.
 
