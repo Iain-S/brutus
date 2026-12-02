@@ -1506,11 +1506,23 @@ a large cash/stock swing, not victory or proven policy improvement:
 run: `runs/tarraco/2026-12-02/20261202T084712.039298Z_native-order-successor_08e004b4/`;
 replay: `runs/tarraco/2026-12-02/20261202T085143.883395Z_native-successor-replay_809fe24c/`.
 
+Decision 87 covered 55 legal roots, all independently forecast-replayed, and
+used 6,914 prompt tokens. The model selected `adjust_tax_down`; its audited
+800-tick delivery raised population 319 to 329 and food access 36 to 71.
+Food stocks fell 1,300 to 600, treasury 5,939 to 5,910, and savings rose 73
+to 81. Fountain access stayed 0, culture 40, prosperity 0 and favor 33.
+Replay and the independent audit passed. This is delivered food-service and
+population progress with a stock drawdown, not a victory or causal policy
+finding:
+`runs/tarraco/2026-12-02/prepare-indexed-decision-87-compact-v3/case-00/`;
+run: `runs/tarraco/2026-12-02/20261202T092046.080299Z_native-order-successor_60219b83/`;
+replay: `runs/tarraco/2026-12-02/20261202T092509.535601Z_native-successor-replay_0de78cc7/`.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
-immediate victory-metric gain. At D86 the campaign is un-won, with population
-319 against 2,500, culture 40 against 45, prosperity 0 against 25, food access
-for 36 residents and no fountain access. Keep the legal domain, strict output
+immediate victory-metric gain. At D87 the campaign is un-won, with population
+329 against 2,500, culture 40 against 45, prosperity 0 against 25, food access
+for 71 residents and no fountain access. Keep the legal domain, strict output
 checks and replay gates intact; do not claim a weighted policy improvement.
 
 Decision 84 preparation independently replayed all 54 legal roots from the
