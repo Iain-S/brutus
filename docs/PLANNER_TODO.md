@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-02. Goal-delta prompt view and D101 native successor audit
+Updated: 2026-12-02. Goal-delta prompt view and D102 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -407,10 +407,16 @@ general model diagnosis or improved campaign play. See results for the full tabl
   access held; covered population rose by 39. Health fell by 2, treasury by 98,
   and food stocks by 1,000, while savings rose by 8. The campaign remains
   un-won; this is one audited path, not evidence of stable policy improvement.
-- [ ] Continue from the audited D101 state only after the complete D102 native
+- [x] Continue from the audited D101 state after all 55 D102 legal-root
+  forecasts independently verified. The v3 request used 6,875 prompt tokens;
+  `landscape_district_3` passed native delivery, independent replay, and audit.
+  Population, ratings, and service counts held, while covered population fell
+  by 23. Treasury fell by 86; food stocks and savings rose. The campaign
+  remains un-won; this is one audited path, not stable-policy evidence.
+- [ ] Continue from the audited D102 state only after the complete D103 native
   forecast menu independently verifies. Preserve v3's complete domain, strict
-  7808-token gate, source pins, and replay/audit requirements; track service
-  coverage, health, and treasury/food-stock costs.
+  7808-token gate, source pins, and replay/audit requirements; track covered
+  population, treasury, and service/food tradeoffs.
 
 ## Campaign Completion And Optimization
 

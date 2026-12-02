@@ -27,7 +27,7 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D101 at tick 87,200: population 427, culture 60,
+latest audited native state is D102 at tick 88,000: population 427, culture 60,
 prosperity 2, favor 35, health 48, food access 126, and fountain access 60.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
@@ -1692,9 +1692,22 @@ coverage gain came with health and resource costs; the campaign remains un-won:
 run: `runs/tarraco/2026-12-02/20261202T184137.582574Z_native-order-successor_71ef6d41/`;
 replay: `runs/tarraco/2026-12-02/20261202T184617.586913Z_native-successor-replay_355dca93/`.
 
+Decision 102 prepared and independently replayed all 55 legal roots from tick
+87,200 (population 427). The compact-v3 indexed request used 6,875 prompt
+tokens and returned schema-valid candidate index 25. `landscape_district_3`
+passed native delivery, independent replay and audit. Population, culture,
+prosperity, favor, health, food access and fountain access held. Covered
+population fell 291 to 268, while treasury fell 3,415 to 3,329. Food stocks
+rose 1,600 to 1,800 and personal savings rose 85 to 93. This landscape choice
+reduced covered population despite stable headline metrics; the campaign
+remains un-won:
+`runs/tarraco/2026-12-02/prepare-indexed-decision-102-compact-v3/case-00/`;
+run: `runs/tarraco/2026-12-02/20261202T191906.685115Z_native-order-successor_8d4108ef/`;
+replay: `runs/tarraco/2026-12-02/20261202T192348.011665Z_native-successor-replay_fc2e21f1/`.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
-immediate victory-metric gain. At D101 the campaign is un-won, with population
+immediate victory-metric gain. At D102 the campaign is un-won, with population
 427 against 2,500, culture 60 (target 45), prosperity 2 against 25, favor 35
 against 70, food access for 126 residents and fountain access for 60. Keep the
 legal domain, strict output checks and replay gates intact; do not claim a
