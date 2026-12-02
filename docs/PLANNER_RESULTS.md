@@ -1468,6 +1468,16 @@ immediate victory-metric gain. At D82 the campaign is un-won, with population
 for 28 residents and no fountain access. Keep the legal domain, strict output
 checks and replay gates intact; do not claim a weighted policy improvement.
 
+Decision 84 preparation independently replayed all 54 legal roots from the
+D83 checkpoint at tick 72,800 (population 319). Every 4,800-tick branch
+verified, with no replay errors, and rollback checks passed. The model call
+was then blocked by automatic approval review because the compact prompt would
+send private local game/run data to an unspecified external model destination.
+No decision or campaign action was produced. The verified preparation is at
+`runs/tarraco/2026-12-02/prepare-indexed-decision-84-compact-service/case-00/`;
+the compact decision remains pending explicit authorization of its model
+destination.
+
 The failed initial decision-70 runner attempts were rejected before model
 dispatch: one lacked the pinned model environment, and one omitted the source
 run matching its prepared case. The successful audited run used the ignored

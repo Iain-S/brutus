@@ -306,6 +306,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   prompt or budget needs a separately scoped experiment.
 - [ ] Require demonstrable delivered multi-goal progress before promoting the
   compound policy or extending it unchanged toward a whole-campaign attempt.
+- [ ] Resume the prepared D84 compact decision only after the external model
+  destination is explicitly authorized. Its 54 legal-root forecasts and
+  4,800-tick independent replays already verify from tick 72,800; no model
+  request or action was made because automatic approval review blocked export
+  of private local run data to an unspecified destination.
 
 ## Campaign Completion And Optimization
 
