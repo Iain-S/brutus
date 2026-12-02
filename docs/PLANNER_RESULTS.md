@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D95 at tick 82,400: population 449, culture 40,
-prosperity 4, favor 37, health 44, food access 126, and fountain access 52.
+latest audited native state is D96 at tick 83,200: population 449, culture 40,
+prosperity 4, favor 37, health 46, food access 126, and fountain access 52.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -1617,9 +1617,21 @@ treasury cost, not a win or stable-policy finding:
 run: `runs/tarraco/2026-12-02/20261202T135258.448237Z_native-order-successor_af4328d4/`;
 replay: `runs/tarraco/2026-12-02/20261202T135736.091071Z_native-successor-replay_6343a92b/`.
 
+Decision 96 prepared and independently replayed all 55 legal roots from tick
+82,400 (population 449). The compact-v3 indexed request used 7,174 prompt
+tokens and returned a schema-valid candidate index. `add_library_district_2`
+passed native delivery, independent replay and audit. Health rose 44 to 46;
+population stayed 449, food access 126, fountain access 52, favor 37, culture
+40 and prosperity 4. Treasury fell 3,955 to 3,837, food stocks rose 2,100 to
+2,200, and savings rose 37 to 45. This is delivered health progress with a
+treasury cost, not a win or stable-policy finding:
+`runs/tarraco/2026-12-02/prepare-indexed-decision-96-compact-v3/case-00/`;
+run: `runs/tarraco/2026-12-02/20261202T142825.557964Z_native-order-successor_d2c37080/`;
+replay: `runs/tarraco/2026-12-02/20261202T143249.797200Z_native-successor-replay_1956bcb8/`.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
-immediate victory-metric gain. At D95 the campaign is un-won, with population
+immediate victory-metric gain. At D96 the campaign is un-won, with population
 449 against 2,500, culture 40 against 45, prosperity 4 against 25, favor 37
 against 70, food access for 126 residents and fountain access for 52. Keep the
 legal domain, strict output
