@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D100 at tick 86,400: population 427, culture 60,
-prosperity 2, favor 35, health 50, food access 126, and fountain access 60.
+latest audited native state is D101 at tick 87,200: population 427, culture 60,
+prosperity 2, favor 35, health 48, food access 126, and fountain access 60.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -1680,13 +1680,25 @@ treasury costs; the campaign remains un-won:
 run: `runs/tarraco/2026-12-02/20261202T180518.073888Z_native-order-successor_bd156b60/`;
 replay: `runs/tarraco/2026-12-02/20261202T181004.261391Z_native-successor-replay_091de986/`.
 
+Decision 101 prepared and independently replayed all 55 legal roots from tick
+86,400 (population 427). The compact-v3 indexed request used 6,813 prompt
+tokens and returned schema-valid candidate index 48. `add_actor_colony_district_0`
+passed native delivery, independent replay and audit. Population, culture,
+prosperity, favor, food access and fountain access held; health fell 50 to 48.
+Covered population rose 252 to 291, while treasury fell 3,513 to 3,415 and food
+stocks fell 2,600 to 1,600. Personal savings rose 77 to 85. This service
+coverage gain came with health and resource costs; the campaign remains un-won:
+`runs/tarraco/2026-12-02/prepare-indexed-decision-101-compact-v3/case-00/`;
+run: `runs/tarraco/2026-12-02/20261202T184137.582574Z_native-order-successor_71ef6d41/`;
+replay: `runs/tarraco/2026-12-02/20261202T184617.586913Z_native-successor-replay_355dca93/`.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
-immediate victory-metric gain. At D100 the campaign is un-won, with population
+immediate victory-metric gain. At D101 the campaign is un-won, with population
 427 against 2,500, culture 60 (target 45), prosperity 2 against 25, favor 35
-against 70, food access for 126 residents and fountain access for 52. Keep the
-legal domain, strict output
-checks and replay gates intact; do not claim a weighted policy improvement.
+against 70, food access for 126 residents and fountain access for 60. Keep the
+legal domain, strict output checks and replay gates intact; do not claim a
+weighted policy improvement.
 
 Decision 84 preparation independently replayed all 54 legal roots from the
 D83 checkpoint at tick 72,800 (population 319). Every 4,800-tick branch
