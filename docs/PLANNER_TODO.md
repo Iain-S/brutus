@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-02. Goal-delta prompt view and D99 native successor audit
+Updated: 2026-12-02. Goal-delta prompt view and D100 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -394,7 +394,13 @@ general model diagnosis or improved campaign play. See results for the full tabl
   and population fell by 4. Health rose by 2 and stocks rose, while treasury
   fell. Culture and services held. This remains one audited path, not a win or
   stable-policy result.
-- [ ] Continue from the audited D99 state only after the complete D100 native
+- [x] Continue D100 after all 56 legal roots independently replayed. The v3
+  request used 6,928 prompt tokens; `landscape_district_1` passed native
+  delivery, independent replay, and audit. Population rose by 12, farm workers
+  recovered from 14 to 20, and fountain access rose by 8. Culture held above
+  target, while prosperity, favor, and health fell. This remains one audited
+  path, not a win or stable-policy result.
+- [ ] Continue from the audited D100 state only after the complete D101 native
   forecast menu independently verifies. Preserve v3's complete domain,
   strict 7808-token gate, source pins, and replay/audit requirements; track
   the observed 185-token minimum v3 headroom and all service/finance tradeoffs.
