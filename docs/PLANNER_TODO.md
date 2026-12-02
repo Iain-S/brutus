@@ -335,7 +335,12 @@ general model diagnosis or improved campaign play. See results for the full tabl
   replay, and audit. Population rose by 14, food access by 21, and prosperity
   by 4. Favor and treasury fell; fountain access remained zero. This is a
   delivered native outcome, not evidence of policy causality or a win.
-- [ ] Continue from the audited D88 state only after the complete D89 native
+- [x] Continue D89 with all 56 legal roots independently replayed. The v3
+  request used 7,100 tokens; `expand_housing` passed native delivery, replay,
+  and audit. Population rose by 43, food access by 2, and prosperity held at 4.
+  Treasury fell and blocked houses rose; report this tradeoff without claiming
+  a win or stable policy.
+- [ ] Continue from the audited D89 state only after the complete D90 native
   forecast menu independently verifies. Preserve v3's complete domain,
   strict 7808-token gate, source pins, and replay/audit requirements; track
   the observed 185-token minimum v3 headroom and all service/finance tradeoffs.

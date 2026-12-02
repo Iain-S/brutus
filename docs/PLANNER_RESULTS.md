@@ -1530,11 +1530,22 @@ policy, or a win:
 run: `runs/tarraco/2026-12-02/20261202T095326.336642Z_native-order-successor_e42b7e0c/`;
 replay: `runs/tarraco/2026-12-02/20261202T095754.241583Z_native-successor-replay_61f49e8b/`.
 
+Decision 89 covered 56 legal roots, passed their independent 4,800-tick
+forecast replay, and used 7,100 prompt tokens. The selected `expand_housing`
+passed native delivery, replay and audit. Population rose 343 to 386; food
+access rose 92 to 94; prosperity held at 4. Fountain access stayed 0. Treasury
+fell 4,522 to 4,431, and blocked houses rose 52 to 57; savings rose 89 to 97.
+This is a verified population increase with little service change and a larger
+blocked-house count, not a win or stable-policy finding:
+`runs/tarraco/2026-12-02/prepare-indexed-decision-89-compact-v3/case-00/`;
+run: `runs/tarraco/2026-12-02/20261202T102629.465222Z_native-order-successor_cce77773/`;
+replay: `runs/tarraco/2026-12-02/20261202T103058.249512Z_native-successor-replay_da38cec1/`.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
-immediate victory-metric gain. At D88 the campaign is un-won, with population
-343 against 2,500, culture 40 against 45, prosperity 4 against 25, food access
-for 92 residents and no fountain access. Keep the legal domain, strict output
+immediate victory-metric gain. At D89 the campaign is un-won, with population
+386 against 2,500, culture 40 against 45, prosperity 4 against 25, food access
+for 94 residents and no fountain access. Keep the legal domain, strict output
 checks and replay gates intact; do not claim a weighted policy improvement.
 
 Decision 84 preparation independently replayed all 54 legal roots from the
