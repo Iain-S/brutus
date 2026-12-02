@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D90 at tick 78,400: population 427, culture 40,
-prosperity 4, food access 122, and no fountain access.
+latest audited native state is D91 at tick 79,200: population 465, culture 40,
+prosperity 4, food access 126, and no fountain access.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -1555,11 +1555,23 @@ or stable-policy finding:
 run: `runs/tarraco/2026-12-02/20261202T110008.291713Z_native-order-successor_992c8c78/`;
 replay: `runs/tarraco/2026-12-02/20261202T110507.321774Z_native-successor-replay_dfd64413/`.
 
+Decision 91 prepared and independently replayed all 56 legal roots from tick
+78,400 (population 427). The compact-v3 indexed request used 7,130 prompt
+tokens and returned a schema-valid candidate index. `expand_housing` passed
+native delivery, independent replay and audit. Population rose 427 to 465 and
+food access 122 to 126; prosperity held at 4 and culture at 40. Fountain
+access remained 0, treasury fell 4,331 to 4,229, and savings rose 105 to 113.
+This is modest food-service progress with a treasury cost, not a win or
+stable-policy finding:
+`runs/tarraco/2026-12-02/prepare-indexed-decision-91-compact-v3/case-00/`;
+run: `runs/tarraco/2026-12-02/20261202T113505.065370Z_native-order-successor_8af6263d/`;
+replay: `runs/tarraco/2026-12-02/20261202T113930.393094Z_native-successor-replay_bdb12817/`.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
-immediate victory-metric gain. At D90 the campaign is un-won, with population
-427 against 2,500, culture 40 against 45, prosperity 4 against 25, food access
-for 122 residents and no fountain access. Keep the legal domain, strict output
+immediate victory-metric gain. At D91 the campaign is un-won, with population
+465 against 2,500, culture 40 against 45, prosperity 4 against 25, food access
+for 126 residents and no fountain access. Keep the legal domain, strict output
 checks and replay gates intact; do not claim a weighted policy improvement.
 
 Decision 84 preparation independently replayed all 54 legal roots from the
