@@ -1422,14 +1422,40 @@ remain unestablished:
 `runs/tarraco/2026-12-02/20261202T051725.731646Z_native-order-successor_ca4a53f5/`;
 replay: `runs/tarraco/2026-12-02/20261202T052127.653580Z_native-successor-replay_ce7f17c5/`.
 
+Decision 81 continued from the compact fork after independently replaying all
+54 legal-root forecasts. The compact prompt used 7,339 tokens and selected
+`adjust_wages_up`. Its audited 800-tick delivery traded eight residents
+(311 to 303) for food access to 28 residents (up from zero), a maximum house
+level increase from 1 to 2, and personal savings from 25 to 33. Culture stayed
+40, prosperity 0 and fountain access 0. This is a delivered service change
+alongside a population loss; it does not establish that the prompt caused the
+outcome or that the choice will reproduce:
+`runs/tarraco/2026-12-02/20261202T054709.441614Z_native-order-successor_c0bd8d07/`;
+replay: `runs/tarraco/2026-12-02/20261202T055122.526182Z_native-successor-replay_600af2ee/`.
+
+Decision 82 again passed full independent forecast replay for 54 roots. At
+7,447 prompt tokens, the compact view selected `add_doctor_district_2`. Its
+audited 800-tick delivery raised population from 303 to 311 and savings from
+33 to 41. Food access stayed at 28 residents, fountain access stayed zero,
+culture stayed 40 and prosperity stayed 0; health fell from 34 to 32 and the
+treasury ended at 208. The successor audit and delivered native checkpoint
+passed:
+`runs/tarraco/2026-12-02/20261202T061537.563494Z_native-order-successor_c27bd0be/`;
+replay: `runs/tarraco/2026-12-02/20261202T061945.181404Z_native-successor-replay_f053a8d4/`.
+
+The compact view has now fit the unchanged headroom gate for three calls, and
+all three choices differ (granary, wages, doctor). Two deliveries changed
+food-access coverage, but it did not grow from 28 at D81 to D82. No stable
+selection pattern, sustained food supply, or campaign improvement is
+established. Inspect service, staffing, housing and finance changes on each
+full successor before extending any selected action.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
-four delivered population gains, but D80 shows it can still select a locally
-grounded root with no immediate victory-metric gain. The campaign remains
-un-won. At D80, population 307 is far below 2,500, prosperity is 0 against 25,
-and food and fountain service coverage are both zero. Improve the next
-selection experiment around actionable service and housing constraints, while
-retaining all legal roots, host-computed facts, strict output checks and replay
-gates. Do not claim a weighted policy improvement from these observations.
+four delivered population gains, but it can still select roots with no
+immediate victory-metric gain. At D82 the campaign is un-won, with population
+311 against 2,500, culture 40 against 45, prosperity 0 against 25, food access
+for 28 residents and no fountain access. Keep the legal domain, strict output
+checks and replay gates intact; do not claim a weighted policy improvement.
 
 The failed initial decision-70 runner attempts were rejected before model
 dispatch: one lacked the pinned model environment, and one omitted the source
