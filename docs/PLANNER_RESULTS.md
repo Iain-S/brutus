@@ -1518,11 +1518,23 @@ finding:
 run: `runs/tarraco/2026-12-02/20261202T092046.080299Z_native-order-successor_60219b83/`;
 replay: `runs/tarraco/2026-12-02/20261202T092509.535601Z_native-successor-replay_0de78cc7/`.
 
+Decision 88 passed full independent forecasts for 55 roots and used 6,861
+prompt tokens. `expand_housing` passed delivery, replay and audit. Population
+rose 329 to 343, food access 71 to 92, and native prosperity 0 to 4. Culture
+stayed 40; fountain access stayed 0. Favor fell 33 to 31 and treasury fell
+5,910 to 4,522, while savings rose 81 to 89. This is the first verified
+delivered prosperity gain in this compact-v3 branch, alongside population and
+food-service progress. It does not establish a causal prompt effect, a stable
+policy, or a win:
+`runs/tarraco/2026-12-02/prepare-indexed-decision-88-compact-v3/case-00/`;
+run: `runs/tarraco/2026-12-02/20261202T095326.336642Z_native-order-successor_e42b7e0c/`;
+replay: `runs/tarraco/2026-12-02/20261202T095754.241583Z_native-successor-replay_61f49e8b/`.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
-immediate victory-metric gain. At D87 the campaign is un-won, with population
-329 against 2,500, culture 40 against 45, prosperity 0 against 25, food access
-for 71 residents and no fountain access. Keep the legal domain, strict output
+immediate victory-metric gain. At D88 the campaign is un-won, with population
+343 against 2,500, culture 40 against 45, prosperity 4 against 25, food access
+for 92 residents and no fountain access. Keep the legal domain, strict output
 checks and replay gates intact; do not claim a weighted policy improvement.
 
 Decision 84 preparation independently replayed all 54 legal roots from the
