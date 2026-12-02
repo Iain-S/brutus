@@ -1461,22 +1461,41 @@ culture and prosperity did not change. This is one path and four choices, not
 a stability or policy-improvement result. Continue tracking service, staffing,
 housing and finance, and preserve safe prompt headroom.
 
+Decision 84 exposed that the compact v2 prompt had outgrown its unchanged
+headroom gate: its complete, schema-valid indexed reply used 7,970 prompt
+tokens against the 7,808 limit, so no action ran. Versioned compact v3 removes
+the repeated root ID from each appended diagnostic row while retaining the
+unchanged complete legal-root menu, IDs, order and forecast payload. On the
+same D84 state it reduced measured prompt use to 7,623 tokens (185 below the
+gate) and again selected `expand_housing`. The one-step native delivery and
+independent replay/audit passed. Population fell 319 to 309; food access held
+at 36, fountain access at 0, culture at 40 and prosperity at 0. Savings rose
+49 to 57, while treasury fell 128 to 42. This is an audited tradeoff, not
+victory-metric progress or evidence of a better policy:
+`runs/tarraco/2026-12-02/20261202T072028.506555Z_native-order-successor_b278da90/`
+(v2 rejected prompt); v3 run:
+`runs/tarraco/2026-12-02/20261202T073127.517934Z_native-order-successor_43ed244a/`;
+independent replay:
+`runs/tarraco/2026-12-02/20261202T073954.308390Z_native-successor-replay_8383a118/`.
+All 54 legal-root forecasts were independently checked before D84. V3 focused
+view tests and the prior D83 v2 audit also pass.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
-immediate victory-metric gain. At D82 the campaign is un-won, with population
-311 against 2,500, culture 40 against 45, prosperity 0 against 25, food access
-for 28 residents and no fountain access. Keep the legal domain, strict output
+immediate victory-metric gain. At D84 the campaign is un-won, with population
+309 against 2,500, culture 40 against 45, prosperity 0 against 25, food access
+for 36 residents and no fountain access. Keep the legal domain, strict output
 checks and replay gates intact; do not claim a weighted policy improvement.
 
 Decision 84 preparation independently replayed all 54 legal roots from the
 D83 checkpoint at tick 72,800 (population 319). Every 4,800-tick branch
-verified, with no replay errors, and rollback checks passed. The model call
-was then blocked by automatic approval review because the compact prompt would
-send private local game/run data to an unspecified external model destination.
-No decision or campaign action was produced. The verified preparation is at
+verified, with no replay errors, and rollback checks passed. The first model
+invocation was blocked while its destination was unspecified. Source tracing
+then confirmed the pinned client uses local Ollama at 127.0.0.1:11434 with
+proxy environment routing disabled; the v2 and v3 outcomes are recorded above.
+The verified preparation is at
 `runs/tarraco/2026-12-02/prepare-indexed-decision-84-compact-service/case-00/`;
-the compact decision remains pending explicit authorization of its model
-destination.
+its first v2 request remains preserved as a rejected over-headroom response.
 
 The failed initial decision-70 runner attempts were rejected before model
 dispatch: one lacked the pinned model environment, and one omitted the source

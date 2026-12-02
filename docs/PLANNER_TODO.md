@@ -306,11 +306,20 @@ general model diagnosis or improved campaign play. See results for the full tabl
   prompt or budget needs a separately scoped experiment.
 - [ ] Require demonstrable delivered multi-goal progress before promoting the
   compound policy or extending it unchanged toward a whole-campaign attempt.
-- [ ] Resume the prepared D84 compact decision only after the external model
-  destination is explicitly authorized. Its 54 legal-root forecasts and
-  4,800-tick independent replays already verify from tick 72,800; no model
-  request or action was made because automatic approval review blocked export
-  of private local run data to an unspecified destination.
+- [x] Resume D84 after verifying the pinned runner sends inference only to local
+  Ollama at 127.0.0.1:11434 with proxy environment routing disabled. The v2
+  response passed schema validation but exceeded the unchanged prompt gate
+  (7970 > 7808) and delivered no action. Versioned v3 drops repeated root IDs
+  only from the appended summary; all legal roots and original forecasts stay
+  intact. Its real prompt used 7623 tokens, selected `expand_housing`, and
+  passed native delivery, independent replay, and audit. This single delivery
+  reduced population and treasury, held food access, and did not improve a
+  victory metric. Five focused v2/v3 view tests pass; the D83 v2 audit still
+  passes under the updated auditor. Do not infer strategy or policy improvement.
+- [ ] Continue from the audited D84 state only after the complete D85 native
+  forecast menu independently verifies. Preserve v3's complete domain,
+  strict 7808-token gate, source pins, and replay/audit requirements; track
+  the observed 185-token headroom and all service/finance tradeoffs.
 
 ## Campaign Completion And Optimization
 
