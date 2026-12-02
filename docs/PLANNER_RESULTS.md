@@ -1480,10 +1480,22 @@ independent replay:
 All 54 legal-root forecasts were independently checked before D84. V3 focused
 view tests and the prior D83 v2 audit also pass.
 
+Decision 85 passed the same complete 54-root forecast replay. The compact v3
+request used 6,815 tokens (993 below the unchanged 7,808 limit) and selected
+`adjust_tax_down`. Its 800-tick delivery passed independent native replay and
+audit. Population fell 309 to 293; food access held at 36, fountain access at
+0, culture at 40, prosperity at 0 and max house level at 2. Favor fell 38 to
+33 and treasury 42 to 12; savings rose 57 to 65, health 32 to 34 and covered
+population fell 214 to 130. This is another delivered tradeoff, with no
+victory-metric gain and no established policy improvement:
+`runs/tarraco/2026-12-02/prepare-indexed-decision-85-compact-v3/case-00/`;
+run: `runs/tarraco/2026-12-02/20261202T081719.435046Z_native-order-successor_32c0dedf/`;
+replay: `runs/tarraco/2026-12-02/20261202T082145.317542Z_native-successor-replay_b2dbc1e6/`.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
-immediate victory-metric gain. At D84 the campaign is un-won, with population
-309 against 2,500, culture 40 against 45, prosperity 0 against 25, food access
+immediate victory-metric gain. At D85 the campaign is un-won, with population
+293 against 2,500, culture 40 against 45, prosperity 0 against 25, food access
 for 36 residents and no fountain access. Keep the legal domain, strict output
 checks and replay gates intact; do not claim a weighted policy improvement.
 

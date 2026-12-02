@@ -316,10 +316,14 @@ general model diagnosis or improved campaign play. See results for the full tabl
   reduced population and treasury, held food access, and did not improve a
   victory metric. Five focused v2/v3 view tests pass; the D83 v2 audit still
   passes under the updated auditor. Do not infer strategy or policy improvement.
-- [ ] Continue from the audited D84 state only after the complete D85 native
+- [x] Continue D85 with v3 after all 54 legal-root forecasts independently
+  replayed. The request used 6,815 tokens; `adjust_tax_down` passed output,
+  native delivery, replay, and audit gates. Population fell by 16, treasury by
+  30, and favor by 5; food access held. This did not advance a victory metric.
+- [ ] Continue from the audited D85 state only after the complete D86 native
   forecast menu independently verifies. Preserve v3's complete domain,
   strict 7808-token gate, source pins, and replay/audit requirements; track
-  the observed 185-token headroom and all service/finance tradeoffs.
+  the observed 185-token minimum v3 headroom and all service/finance tradeoffs.
 
 ## Campaign Completion And Optimization
 
