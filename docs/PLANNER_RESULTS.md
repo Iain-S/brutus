@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D104 at tick 89,600: population 427, culture 60,
-prosperity 2, favor 30, health 50, food access 140, and fountain access 60.
+latest audited native state is D105 at tick 90,400: population 422, culture 60,
+prosperity 2, favor 27, health 52, food access 140, and fountain access 60.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -1731,10 +1731,23 @@ remains un-won:
 run: `runs/tarraco/2026-12-02/20261202T203322.087426Z_native-order-successor_5a94f275/`;
 replay: `runs/tarraco/2026-12-02/20261202T203810.256458Z_native-successor-replay_38c62882/`.
 
+Decision 105 prepared and independently replayed all 55 legal roots from tick
+89,600 (population 427). The compact-v3 indexed request used 7,008 prompt
+tokens and returned schema-valid candidate index 30. `add_granary_district_2`
+passed native delivery, independent replay and audit. Health rose 50 to 52 and
+food stocks rose 2,100 to 2,200; food access held at 140. Population fell 427
+to 422, farm workers fell 20 to 14, and covered population fell 318 to 247.
+Favor fell 30 to 27 and treasury fell 3,262 to 3,119; savings rose 109 to 117.
+The health and stock gains came with staffing, coverage, population and finance
+losses; the campaign remains un-won:
+`runs/tarraco/2026-12-02/prepare-indexed-decision-105-compact-v3/case-00/`;
+run: `runs/tarraco/2026-12-02/20261202T210850.106142Z_native-order-successor_eb16fbbf/`;
+replay: `runs/tarraco/2026-12-02/20261202T211328.521359Z_native-successor-replay_255ee28e/`.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
-immediate victory-metric gain. At D104 the campaign is un-won, with population
-427 against 2,500, culture 60 (target 45), prosperity 2 against 25, favor 30
+immediate victory-metric gain. At D105 the campaign is un-won, with population
+422 against 2,500, culture 60 (target 45), prosperity 2 against 25, favor 27
 against 70, food access for 140 residents and fountain access for 60. Keep the
 legal domain, strict output checks and replay gates intact; do not claim a
 weighted policy improvement.
