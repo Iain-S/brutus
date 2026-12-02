@@ -145,6 +145,64 @@ def connect_if_needed(make_farm, make_bridge):
     raise RuntimeError("Farmland is already reachable; a new bridge is not required")
 
 
+def compact_housing_plan(env, mission, radius, max_homes=6):
+    """Find a bounded set of homes beside existing entry-connected roads.
+
+    Planning uses a native snapshot and steps each candidate action so later
+    homes use the updated map. The snapshot is restored before actions are
+    returned; normal candidate preview remains the authoritative gate.
+    """
+    if type(max_homes) is not int or not 1 <= max_homes <= 6:
+        raise ValueError("Compact housing home limit must be from 1 through 6")
+    actions = []
+    homes = 0
+    with env.snapshot() as snapshot:
+        try:
+            while homes < max_homes:
+                terrain, buildings, width, height = env.get_map_data()
+                terrain = exclude_hazard(terrain, mission["earthquake"], radius)
+                try:
+                    plan = building_plan(terrain, buildings, width, height, mission["entry"],
+                                         A.BUILD_HOUSING, 1)
+                except RuntimeError as error:
+                    if homes:
+                        break
+                    raise RuntimeError("No connected housing site") from error
+                if len(actions) + len(plan) > 128:
+                    if homes:
+                        break
+                    raise RuntimeError("No bounded connected housing plan")
+
+                placed_home = False
+                for action in plan:
+                    _, _, terminated, truncated, info = env.step_at(*action)
+                    if terminated or truncated:
+                        raise RuntimeError("Compact housing preview ended before placement completed")
+                    if not info["message"].startswith("Built "):
+                        raise RuntimeError("Compact housing preview: " + info["message"])
+                    actions.append(action)
+                    placed_home |= action[0] == A.BUILD_HOUSING
+                if not placed_home:
+                    raise RuntimeError("Compact housing plan placed no home")
+                homes += 1
+        finally:
+            snapshot.restore()
+    if not homes:
+        raise RuntimeError("No connected housing site")
+    return actions
+
+
+def housing_expansion_plan(env, terrain, buildings, width, height, entry, mission, radius):
+    """Prefer the full starter block, falling back only when it cannot fit."""
+    try:
+        return starter_plan(terrain, buildings, width, height, entry)
+    except RuntimeError as starter_error:
+        try:
+            return compact_housing_plan(env, mission, radius)
+        except RuntimeError as compact_error:
+            raise RuntimeError(f"{starter_error}; compact fallback: {compact_error}") from compact_error
+
+
 def food_supply_plan(env, mission, radius):
     """Compose a food district against successive map states, then roll it back."""
     actions = []
@@ -195,7 +253,8 @@ def proposals(env, mission, radius):
     terrain, buildings, width, height = env.get_map_data()
     terrain = exclude_hazard(terrain, mission["earthquake"], radius)
     entry = mission["entry"]
-    yield "expand_housing", lambda: starter_plan(terrain, buildings, width, height, entry)
+    yield "expand_housing", lambda: housing_expansion_plan(
+        env, terrain, buildings, width, height, entry, mission, radius)
     make_farm = lambda: building_plan(terrain, buildings, width, height, entry, A.BUILD_WHEAT_FARM, 3, True)
     yield "connect_farmland", lambda: connect_if_needed(make_farm, lambda: bridge_plan(env, entry, mission["earthquake"], radius))
     yield "add_wheat_farm", make_farm

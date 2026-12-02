@@ -12,6 +12,29 @@ from julius_gym.planner import Candidate, command_choice, validate_choice, execu
 
 
 class PlannerTests(unittest.TestCase):
+    def test_expand_housing_keeps_full_starter_plan_when_available(self):
+        from julius_gym.planner import housing_expansion_plan
+        expected = [(5, 2, 3)]
+        env = object()
+        with patch("julius_gym.planner.starter_plan", return_value=expected) as starter, \
+                patch("julius_gym.planner.compact_housing_plan") as compact:
+            actual = housing_expansion_plan(env, None, None, 10, 10, (0, 0), {}, 14)
+        self.assertIs(actual, expected)
+        starter.assert_called_once()
+        compact.assert_not_called()
+
+    def test_expand_housing_uses_compact_fallback_only_after_starter_failure(self):
+        from julius_gym.planner import housing_expansion_plan
+        expected = [(5, 2, 3)]
+        env = object()
+        mission = {"entry": (0, 0)}
+        with patch("julius_gym.planner.starter_plan", side_effect=RuntimeError("no strip")) as starter, \
+                patch("julius_gym.planner.compact_housing_plan", return_value=expected) as compact:
+            actual = housing_expansion_plan(env, None, None, 10, 10, (0, 0), mission, 14)
+        self.assertIs(actual, expected)
+        starter.assert_called_once()
+        compact.assert_called_once_with(env, mission, 14)
+
     def test_culture_candidates_use_existing_peaceful_actions(self):
         from types import SimpleNamespace
         from julius_gym.planner import proposals

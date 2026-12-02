@@ -1,10 +1,12 @@
 """Geometry regressions for placement rules that success messages cannot catch."""
 
 import unittest
+from contextlib import contextmanager
 import numpy as np
 
 from julius_gym.baseline import ROAD, building_plan, connected_roads, exclude_hazard, starter_plan
 from julius_gym.env import ActionType
+from julius_gym.planner import compact_housing_plan
 
 
 class PlacementTests(unittest.TestCase):
@@ -75,6 +77,70 @@ class PlacementTests(unittest.TestCase):
         roads = connected_roads(self.terrain, 30, 30, self.entry)
         self.assertNotIn((4, 4), roads)
         self.assertIn((20, 15), roads)
+
+    def test_compact_housing_uses_distinct_connected_sites_and_restores_snapshot(self):
+        class Env:
+            def __init__(self):
+                self.terrain = np.zeros((30, 30), dtype=np.uint16)
+                self.terrain[15, :21] = ROAD
+                self.buildings = np.zeros_like(self.terrain)
+
+            def get_map_data(self):
+                return self.terrain, self.buildings, 30, 30
+
+            @contextmanager
+            def snapshot(self):
+                terrain, buildings = self.terrain.copy(), self.buildings.copy()
+                class Snapshot:
+                    def restore(inner_self):
+                        self.terrain[:] = terrain
+                        self.buildings[:] = buildings
+                try:
+                    yield Snapshot()
+                finally:
+                    pass
+
+            def step_at(self, action, x, y):
+                if action == ActionType.BUILD_ROAD:
+                    self.terrain[y, x] |= ROAD
+                elif action == ActionType.BUILD_HOUSING:
+                    if self.buildings[y, x]:
+                        return {}, 0, False, False, {"message": "Blocked"}
+                    self.buildings[y, x] = ActionType.BUILD_HOUSING
+                else:
+                    raise AssertionError(f"Unexpected action {action}")
+                return {}, 0, False, False, {"message": "Built housing"}
+
+        env = Env()
+        terrain_before, buildings_before = env.terrain.copy(), env.buildings.copy()
+        actions = compact_housing_plan(env, {"entry": (0, 15), "earthquake": {}}, 0)
+        homes = [(x, y) for action, x, y in actions if action == ActionType.BUILD_HOUSING]
+        self.assertEqual(len(homes), 6)
+        self.assertEqual(len(set(homes)), 6)
+        self.assertTrue(all(1 <= x < 29 and 1 <= y < 29 for x, y in homes))
+        self.assertTrue(np.array_equal(env.terrain, terrain_before))
+        self.assertTrue(np.array_equal(env.buildings, buildings_before))
+
+    def test_compact_housing_fails_when_no_connected_home_fits(self):
+        class Env:
+            def get_map_data(self):
+                terrain = np.full((10, 10), 2, dtype=np.uint16)
+                terrain[5, :8] = ROAD
+                buildings = np.ones_like(terrain)
+                return terrain, buildings, 10, 10
+
+            @contextmanager
+            def snapshot(self):
+                class Snapshot:
+                    def restore(self):
+                        pass
+                yield Snapshot()
+
+            def step_at(self, *action):
+                raise AssertionError("No placement should reach the engine")
+
+        with self.assertRaisesRegex(RuntimeError, "No connected housing site"):
+            compact_housing_plan(Env(), {"entry": (0, 5), "earthquake": {}}, 0)
 
 
 if __name__ == "__main__":

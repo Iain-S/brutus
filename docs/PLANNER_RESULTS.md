@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-11-29. Latest native delivery: 2026-11-27; model experiment: 2026-11-29.
+Updated: 2026-12-02. Latest native delivery: 2026-12-01; model experiment: 2026-12-01.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -1265,6 +1265,56 @@ Evidence:
 Detailed protocol, audits, limits, and source validation are recorded in
 [the completed experiment plan](superpowers/plans/2026-11-19-full-domain-selection.md).
 The full-domain helpers have not been promoted into the live command.
+
+## Crowded-Map Housing Recovery And Campaign Continuation: 2026-12-01
+
+The audited Tarraco campaign continued from decision 69 (61,600 ticks). A
+bounded fallback now keeps `expand_housing` available when the original wide
+starter strip cannot fit: it places up to six one-tile homes beside roads
+connected to the mission entry, using native previews inside a restoring
+snapshot. The existing starter block remains preferred. Focused tests cover
+geometry, fallback selection and explicit snapshot restoration; 25 focused
+planner tests pass. Implementation design and task plan:
+[design](superpowers/specs/2026-12-01-compact-housing-recovery-design.md),
+[plan](superpowers/plans/2026-12-01-compact-housing-recovery.md).
+
+Fresh decision-70 forecasts independently verified all 57 roots and 4,800
+future ticks. The new housing root built six homes and forecast population 215
+from 205, ahead of the next candidate at 191; no root won. One indexed Qwen
+choice selected `add_temple_district_3`. Its 800-tick delivery passed the
+independent model and native replay audit, ending at tick 62,400 with
+population 205, culture 0, prosperity 0, favor 38 and treasury 1,116:
+`runs/tarraco/2026-12-01/20261201T225603.794980Z_native-order-successor_038242c7/`.
+
+Decision 71's independently replayed forecasts showed that the housing
+advantage did not persist: population remained 205, while peace reached 28
+and favor fell to 36. Theater branches reached culture 25. The one indexed
+model choice selected `add_forum_district_3`; its audited 800-tick delivery
+ended at tick 63,200 with population 205, culture 0, prosperity 0, favor 38,
+treasury 1,021 and covered population 110. Only 9 residents had food and none
+had fountain access:
+`runs/tarraco/2026-12-01/20261201T232958.774675Z_native-order-successor_135e16a6/`.
+
+At decision 72, all 57 roots again passed independent native forecast replay.
+No branch won; the best population forecast was 193, the compact-housing
+branch reached 189, and theater branches reached culture 25 while peace
+reached 28. The planner reported no accessible farmland or valid bridge, no
+bounded water-supply plan, and no connected clear strip for farm-worker
+housing. Housing diagnostics recorded 14 homes failing next-level goods and
+service requirements. With population already falling and no viable 4,800-tick
+branch, no further model call was made. The campaign remains un-won at 63,200
+ticks. The next productive work is to extend grounded recovery actions for
+food, water and housing services, or restart from a less constrained state;
+this fallback alone does not establish a winning strategy.
+
+The failed initial decision-70 runner attempts were rejected before model
+dispatch: one lacked the pinned model environment, and one omitted the source
+run matching its prepared case. The successful audited run used the ignored
+`runs/pydantic-tooloutput-env` and explicitly paired decision 69 with the
+decision-70 prepared case. Neither failed attempt advanced the campaign.
+The local mock harness also accepted a deterministic indexed response against
+the same prepared package; its run is marked `mock: true` and is not model
+evidence: `runs/tarraco/2026-12-02/20261202T000040.554002Z_native-order-successor-harness_d62e0f95/`.
 
 ## Verification And Limits
 
