@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-02. Goal-delta prompt view and D91 native successor audit
+Updated: 2026-12-02. Goal-delta prompt view and D92 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -350,7 +350,13 @@ general model diagnosis or improved campaign play. See results for the full tabl
   independent replay, and audit. Population rose by 38 and food access by 4;
   prosperity and culture held. Treasury fell and fountain access remained
   zero. This remains one audited path, not a win or stable-policy result.
-- [ ] Continue from the audited D91 state only after the complete D92 native
+- [x] Continue D92 after all 56 legal roots independently replayed. The v3
+  request used 7,174 prompt tokens; `establish_water_supply_district_2` passed
+  native delivery, independent replay, and audit. Fountain access rose from 0
+  to 52 residents, while population and treasury fell. Food access held. This
+  is first delivered fountain coverage in this branch, not a win or stable
+  policy result.
+- [ ] Continue from the audited D92 state only after the complete D93 native
   forecast menu independently verifies. Preserve v3's complete domain,
   strict 7808-token gate, source pins, and replay/audit requirements; track
   the observed 185-token minimum v3 headroom and all service/finance tradeoffs.
