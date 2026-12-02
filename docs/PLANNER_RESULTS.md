@@ -1329,13 +1329,59 @@ prosperity 0, favor 38 and treasury 877. No win or further progress resulted:
 `runs/tarraco/2026-12-02/20261202T005125.955873Z_native-order-successor_8dc95b7d/`.
 
 Across the two no-hint selections, theater was chosen twice despite the
-forecasted market food-access gain. This does not establish policy-wide
-selection bias, but it makes the next useful planner improvement concrete:
-surface grounded objective deltas, especially service coverage and population,
-as host-computed comparisons in the selection contract, then verify that
-against the full legal domain before making another native choice. Existing
-housing, food, water and farm-worker constraints remain unresolved; the
-campaign is un-won at 64,800 ticks.
+forecasted market food-access gain. This motivated a presentation-only,
+host-computed goal-delta view. For each of the five victory goals, it displays
+the candidate's unweighted 4,800-tick forecast delta against wait. The full
+legal domain, original forecast facts, ordering and indexed output schema stay
+unchanged; the view does not score, sort or filter roots. A focused local test
+checks the deltas and preserves the user prompt and candidate order. The
+helper, wrapper, test and replay integration are ignored under `runs/`; the
+archived run source closure and successor audit pin the exact implementation.
+
+On the same frozen decision-73 state and candidate order, the compact prompt
+selected theater district 2, while the expanded goal-delta prompt selected
+school district 1. The latter's independently replayed 800-tick delivery
+raised culture from 25 to 40, with population unchanged at 189. Prompt input
+grew from 4,837 to 6,309 tokens. This is a single-state presentation contrast,
+not a general causal or reliability result:
+`runs/tarraco/2026-12-02/20261202T011135.423761Z_native-order-successor_d5d8f36c/`.
+
+Decisions 74–79 continued with the same goal-delta view and no recent-root
+hint. The model selected housing expansion at D74, D75, D77 and D79; audited
+native deliveries increased population by 30, 30, 20 and 28 respectively,
+ending D79 at 307. At D76 it selected a market district: population did not
+change, favor fell from 38 to 36, and residents with food remained zero. At
+D78 it selected a lavish gift: population rose from 269 to 279 and favor from
+36 to 41, while personal savings fell to 9. Every listed delivery passed its
+independent native replay and successor audit. The repeated housing gains are
+real on these observed states, but do not establish sustained growth or a
+winning policy. Run archives, in decision order:
+
+- D74: `runs/tarraco/2026-12-02/20261202T014251.529709Z_native-order-successor_9cedbb0f/`
+- D75: `runs/tarraco/2026-12-02/20261202T021118.572504Z_native-order-successor_b9e5613b/`
+- D76: `runs/tarraco/2026-12-02/20261202T023847.538032Z_native-order-successor_233abc3a/`
+- D77: `runs/tarraco/2026-12-02/20261202T030612.796360Z_native-order-successor_967fec9a/`
+- D78: `runs/tarraco/2026-12-02/20261202T033554.095522Z_native-order-successor_6390d617/`
+- D79: `runs/tarraco/2026-12-02/20261202T040434.592984Z_native-order-successor_68236aec/`
+
+D80's 53 legal roots and 4,800-tick forecasts passed independent replay before
+selection. The model selected `protect_farm_40_prefecture`. Its audited 800-tick
+delivery ended at tick 70,400 with population 307, culture 40, prosperity 0,
+favor 38, personal savings 25, and no residents with food or fountain access.
+Model evidence, resource placement, source closure and native replay all
+independently verified. This is a completed native action,
+but it made no victory-metric progress in the delivered interval:
+`runs/tarraco/2026-12-02/20261202T043317.142907Z_native-order-successor_aef5262d/`;
+replay: `runs/tarraco/2026-12-02/20261202T043721.649456Z_native-successor-replay_c1c66c09/`.
+
+The goal-delta view coincided with useful culture progress at D73's fork and
+four delivered population gains, but D80 shows it can still select a locally
+grounded root with no immediate victory-metric gain. The campaign remains
+un-won. At D80, population 307 is far below 2,500, prosperity is 0 against 25,
+and food and fountain service coverage are both zero. Improve the next
+selection experiment around actionable service and housing constraints, while
+retaining all legal roots, host-computed facts, strict output checks and replay
+gates. Do not claim a weighted policy improvement from these observations.
 
 The failed initial decision-70 runner attempts were rejected before model
 dispatch: one lacked the pinned model environment, and one omitted the source

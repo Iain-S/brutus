@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-02. Recent-root hint ablation and native successor protocol
+Updated: 2026-12-02. Goal-delta prompt view and D80 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -26,12 +26,27 @@ See [results and evidence](PLANNER_RESULTS.md) before interpreting progress.
   market candidate improving population (193 vs 189 for wait) and food access
   (21 residents vs 0). Native replay and independent audit passed; there was
   no further objective progress at tick 64,800.
-- [ ] Improve the selection view with host-computed, unweighted deltas for the
-  five native victory goals against wait, retaining every legal root, every
-  original forecast field, candidate order and the indexed output schema.
-  Measure prompt headroom and audit the derived deltas against native forecast
-  receipts before any model call. Compare against the current compressed view
-  on an identical frozen state; do not preselect, rank or filter candidates.
+- [x] Add a presentation-only selection view with host-computed, unweighted
+  deltas for the five native victory goals against wait, retaining every legal
+  root, every original forecast field, candidate order and the indexed output schema.
+  Verify the derived values and exact prompt reconstruction before dispatch.
+  On one identical frozen state, prompt usage rose from 4,837 to 6,309 tokens;
+  the choice changed from theater to school, with culture subsequently rising
+  from 25 to 40. This is a one-state presentation contrast, not general
+  reliability evidence.
+- [x] Continue goal-view deliveries through D80 under the established schema,
+  legality, budget, forecast and independent replay gates. D74, D75, D77 and
+  D79 each selected housing expansion and raised population by 30, 30, 20 and
+  28. D76's market and D80's farm-protection actions produced no immediate
+  food-service or victory-metric progress; D78's gift raised favor to 41 while
+  reducing savings to 9. The D80 replay and successor audit passed. These
+  outcomes do not establish a winning or consistently improving policy.
+- [ ] Inspect native forecast receipts and campaign constraints to identify
+  viable food/fountain service and housing-evolution actions from the D80
+  successor state. Then formulate a separately audited selection view that
+  exposes actionable coverage and constraint deltas while preserving every
+  legal root and existing strict acceptance gates. Do not add a composite
+  score or prescribe an action sequence.
 - [ ] Continue actual native deliveries only when their selected root passes
   the existing schema, legality, budget, forecast and independent replay gates;
   keep the campaign objective as the completion criterion.
