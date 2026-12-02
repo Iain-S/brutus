@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-02. Latest native delivery: 2026-12-01; model experiment: 2026-12-01.
+Updated: 2026-12-02. Latest native delivery and model experiment: 2026-12-02.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -31,9 +31,10 @@ See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
 
-The actual policy city remains at tick 16,800: population 114, fed residents 57,
-farm workers 10 and treasury 6,263. No new policy action or campaign win follows
-from these frozen-input studies.
+The frozen-input studies below used the then-current tick-16,800 city
+(population 114, fed residents 57, farm workers 10 and treasury 6,263); those
+probes made no policy actions. The later native campaign continuation is
+recorded at the end of this document.
 
 A smaller two-root ToolOutput canary required the model to quote a differing
 native field at a declared horizon. Qwen's first answer quoted population
@@ -1266,7 +1267,7 @@ Detailed protocol, audits, limits, and source validation are recorded in
 [the completed experiment plan](superpowers/plans/2026-11-19-full-domain-selection.md).
 The full-domain helpers have not been promoted into the live command.
 
-## Crowded-Map Housing Recovery And Campaign Continuation: 2026-12-01
+## Crowded-Map Housing Recovery And Campaign Continuation: 2026-12-01–02
 
 The audited Tarraco campaign continued from decision 69 (61,600 ticks). A
 bounded fallback now keeps `expand_housing` available when the original wide
@@ -1296,23 +1297,56 @@ had fountain access:
 `runs/tarraco/2026-12-01/20261201T232958.774675Z_native-order-successor_135e16a6/`.
 
 At decision 72, all 57 roots again passed independent native forecast replay.
-No branch won; the best population forecast was 193, the compact-housing
-branch reached 189, and theater branches reached culture 25 while peace
-reached 28. The planner reported no accessible farmland or valid bridge, no
-bounded water-supply plan, and no connected clear strip for farm-worker
-housing. Housing diagnostics recorded 14 homes failing next-level goods and
-service requirements. With population already falling and no viable 4,800-tick
-branch, no further model call was made. The campaign remains un-won at 63,200
-ticks. The next productive work is to extend grounded recovery actions for
-food, water and housing services, or restart from a less constrained state;
-this fallback alone does not establish a winning strategy.
+The `add_market_district_3` forecast improved residents with food from zero to
+21 and population to 193, versus 189 for wait. Theater branches forecast
+culture 25, while peace reached 28. The planner reported no accessible
+farmland or valid bridge, no bounded water-supply plan, and no connected clear
+strip for farm-worker housing. Housing diagnostics recorded 14 homes failing
+next-level goods and service requirements. The hinted model selected
+`add_forum_district_3`; its audited 800-tick delivery ended at tick 64,000 with
+population 189, culture 0 and residents with food 0:
+`runs/tarraco/2026-12-02/20261202T001120.800335Z_native-order-successor_5c317023/`.
+
+A one-state prompt ablation then removed only the system sentence naming the
+last accepted root, retaining the same 57 candidates, forecasts, indexed
+schema, presentation rotation and native rules. On the same decision-72 base,
+the no-hint model selected `add_theater_district_1`. Its independently
+replayed and audited delivery reached culture 25 at tick 64,000, but population
+remained 189 and residents with food remained zero:
+`runs/tarraco/2026-12-02/20261202T002424.111210Z_native-order-successor_eee0156e/`.
+This changed choice and advanced culture on that fork; it is evidence that the
+hint affected this observed selection, not a general causal or reliability
+claim.
+
+Decision 73 continued from the no-hint fork with the same ablation. All 57
+forecasts had been independently verified; the market candidate again
+forecast population 193 and 21 residents with food versus 189 and zero for
+wait. The model selected `add_theater_district_2`. Independent native replay
+matched the 800 delivered ticks and the successor audit passed, including
+reconstruction of the no-hint request. At tick 64,800 the city remained at
+population 189 and culture 25, with food and fountain access both zero,
+prosperity 0, favor 38 and treasury 877. No win or further progress resulted:
+`runs/tarraco/2026-12-02/20261202T005125.955873Z_native-order-successor_8dc95b7d/`.
+
+Across the two no-hint selections, theater was chosen twice despite the
+forecasted market food-access gain. This does not establish policy-wide
+selection bias, but it makes the next useful planner improvement concrete:
+surface grounded objective deltas, especially service coverage and population,
+as host-computed comparisons in the selection contract, then verify that
+against the full legal domain before making another native choice. Existing
+housing, food, water and farm-worker constraints remain unresolved; the
+campaign is un-won at 64,800 ticks.
 
 The failed initial decision-70 runner attempts were rejected before model
 dispatch: one lacked the pinned model environment, and one omitted the source
 run matching its prepared case. The successful audited run used the ignored
 `runs/pydantic-tooloutput-env` and explicitly paired decision 69 with the
 decision-70 prepared case. Neither failed attempt advanced the campaign.
-The local mock harness also accepted a deterministic indexed response against
+The recent-root hint ablation harness and focused request-binding test are
+local and ignored under `runs/`; their protocol is documented in the
+[ablation design](superpowers/specs/2026-12-02-recent-root-hint-ablation-design.md)
+and [plan](superpowers/plans/2026-12-02-recent-root-hint-ablation.md). The
+local mock harness also accepted a deterministic indexed response against
 the same prepared package; its run is marked `mock: true` and is not model
 evidence: `runs/tarraco/2026-12-02/20261202T000040.554002Z_native-order-successor-harness_d62e0f95/`.
 

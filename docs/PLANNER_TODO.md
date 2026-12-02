@@ -1,6 +1,8 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-11-29. Enum-free mechanism protocol: `a4b6d236`;
+Updated: 2026-12-02. Recent-root hint ablation and native successor protocol
+are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
+Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
 candidate-only protocol: `b537c37c`;
 row/enum diagnostic protocol: `36251323`;
@@ -12,6 +14,27 @@ channel-diagnostic source: `4f9682f1`;
 frozen-order source: `56519054`; compound-model source:
 `03089798`; preview foundation: `3ce633ac`.
 See [results and evidence](PLANNER_RESULTS.md) before interpreting progress.
+
+## Latest Native Continuation
+
+- [x] Audit the one-state recent-root hint ablation. The hinted decision-72
+  branch selected forum and stayed at culture 0; removing only the hint selected
+  theater and reached culture 25. This is one-state evidence, not a general
+  causal or selector-reliability result.
+- [x] Continue the no-hint fork for one fresh decision. At decision 73 the
+  model selected theater again while the full native forecasts showed the
+  market candidate improving population (193 vs 189 for wait) and food access
+  (21 residents vs 0). Native replay and independent audit passed; there was
+  no further objective progress at tick 64,800.
+- [ ] Improve the selection view with host-computed, unweighted deltas for the
+  five native victory goals against wait, retaining every legal root, every
+  original forecast field, candidate order and the indexed output schema.
+  Measure prompt headroom and audit the derived deltas against native forecast
+  receipts before any model call. Compare against the current compressed view
+  on an identical frozen state; do not preselect, rank or filter candidates.
+- [ ] Continue actual native deliveries only when their selected root passes
+  the existing schema, legality, budget, forecast and independent replay gates;
+  keep the campaign objective as the completion criterion.
 
 ## Active Continuation
 
