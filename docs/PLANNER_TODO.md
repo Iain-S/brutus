@@ -41,12 +41,28 @@ See [results and evidence](PLANNER_RESULTS.md) before interpreting progress.
   food-service or victory-metric progress; D78's gift raised favor to 41 while
   reducing savings to 9. The D80 replay and successor audit passed. These
   outcomes do not establish a winning or consistently improving policy.
-- [ ] Inspect native forecast receipts and campaign constraints to identify
-  viable food/fountain service and housing-evolution actions from the D80
-  successor state. Then formulate a separately audited selection view that
-  exposes actionable coverage and constraint deltas while preserving every
-  legal root and existing strict acceptance gates. Do not add a composite
-  score or prescribe an action sequence.
+- [x] Inspect D80's independently replayed native forecast receipts and base
+  constraints. At 4,800 ticks, market district 3 forecasts 21 more fed
+  residents than wait but population 4 higher; farm protection forecasts
+  population 20 higher with no food-coverage gain. All forecast zero fountain
+  access. The water-supply branch includes two staffed, supplied fountains
+  but no fountain-served homes. Of 57 base homes, 22 pass next-level
+  goods/services and 10 pass cached desirability. Keep these as separate
+  tradeoffs, not a score.
+- [x] Test host-computed service/housing deltas beside the five victory-goal
+  deltas on the same frozen D80 state. The first two-table layout exceeds
+  context headroom (8,192 > 7,808 tokens) and is rejected before action.
+  Compact to one combined row per root; all 53 roots and source reconstruction
+  pass. The compact prompt uses 7,185 tokens and selects granary district 2,
+  while the goal-only prompt selected farm protection. Independent replay and
+  successor audit pass; population rises 307 to 311 after 800 ticks, with no
+  food/fountain or victory-rating gain. One state does not establish stability
+  or policy improvement.
+- [ ] Prepare and independently replay the full successor forecast menu from
+  the compact D80 fork. Continue the compact-view experiment only within the
+  unchanged schema, legality, budget, headroom and native replay gates; track
+  food/fountain access, housing evolution, all victory goals and finances as
+  separate outcomes. Do not add a score or prescribed action sequence.
 - [ ] Continue actual native deliveries only when their selected root passes
   the existing schema, legality, budget, forecast and independent replay gates;
   keep the campaign objective as the completion criterion.

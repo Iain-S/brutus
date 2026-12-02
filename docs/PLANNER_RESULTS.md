@@ -1374,6 +1374,54 @@ but it made no victory-metric progress in the delivered interval:
 `runs/tarraco/2026-12-02/20261202T043317.142907Z_native-order-successor_aef5262d/`;
 replay: `runs/tarraco/2026-12-02/20261202T043721.649456Z_native-successor-replay_c1c66c09/`.
 
+The same D80 forecast package also compares all roots at 4,800 ticks. Wait
+forecasts population 295 and 36 residents with food.
+`protect_farm_40_prefecture` forecasts population 315 with the same 36
+residents fed; `add_market_district_3` forecasts population 299 and 57
+residents fed. All three forecast zero fountain-served residents, culture 40,
+prosperity 0 and peace 28. The market root therefore offers a separate
+forecast tradeoff: 21 more fed residents than wait, alongside four more
+residents, while the selected farm root forecasts 20 more residents without
+increasing food coverage. These are counterfactual forecasts, not delivered
+outcomes. D80 base diagnostics record 57 homes, all passing current
+goods/services, 22 passing next-level goods/services, only 10 passing cached
+desirability for an upgrade, no fountain access and no food types checked.
+Max occupied house level is 1 and the cached prosperity cap is 5. These
+distinct service and housing constraints support displaying their deltas
+independently instead of collapsing them into a score.
+
+The `establish_water_supply_district_3` branch likewise forecasts no
+fountain-served residents at 4,800 ticks. Its diagnostics contain four
+fountains, two both staffed and water-connected, but no housing fountain flags
+and no aqueduct tiles. This shows that a connected water structure in the
+candidate area does not by itself establish useful resident coverage; the
+remaining question is whether a legal proposal can reach the actual homes.
+
+A first service/housing prompt extension emitted separate 53-row tables for
+access and housing diagnostics. That duplicated root identities and filled the
+8,192-token model context; the host rejected its 8,192-token input against the
+unchanged 7,808-token safe limit. The response named index 0, but no action was
+delivered. Since no native replay bundle was produced for this rejected run,
+the normal successor auditor could not complete its replay gate. The exact
+request and response remain archived:
+`runs/tarraco/2026-12-02/20261202T050631.752469Z_native-order-successor_f519fa1c/`.
+
+The compact v2 view keeps one combined row per legal root, with all five goal
+deltas followed by food, fountain, covered-population and three housing
+diagnostics. It keeps the original full forecast table and output schema, and
+does not score, rank or filter roots. Its focused tests pass, and a check built
+from the real D80 request verifies all 53 roots and the separate market/farm
+tradeoffs. On the identical D80 frozen state and rotated order, the compact
+view used 7,185 prompt tokens and selected `add_granary_district_2`; the
+goal-only view had selected `protect_farm_40_prefecture`. The compact fork's
+independent native replay and successor audit passed. Its 800-tick delivery
+raised population from 307 to 311, while culture stayed 40, prosperity stayed
+0, and food and fountain coverage stayed at zero. The comparison changes the
+observed choice on one state; selection stability and whole-policy improvement
+remain unestablished:
+`runs/tarraco/2026-12-02/20261202T051725.731646Z_native-order-successor_ca4a53f5/`;
+replay: `runs/tarraco/2026-12-02/20261202T052127.653580Z_native-successor-replay_ce7f17c5/`.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but D80 shows it can still select a locally
 grounded root with no immediate victory-metric gain. The campaign remains
