@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-03. Goal-delta prompt view and D123 native successor audit
+Updated: 2026-12-03. Goal-delta prompt view and D124 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -550,12 +550,19 @@ general model diagnosis or improved campaign play. See results for the full tabl
   health by 2, savings by 15, and treasury by 53; favor, fountain access, and
   farm workers held. This is one notable service/housing outcome, not evidence
   of selector stability or whole-policy improvement.
-- [ ] Continue from the audited D123 state only after the complete D124 native
+- [x] Continue from the audited D123 state after all 52 D124 legal-root
+  forecasts independently verified. The base indexed request used 5,457 prompt
+  tokens; `add_granary_district_3` passed native delivery, independent replay,
+  and audit. Population rose by 28, residents with food by 23, and covered
+  population by 73. Food stocks fell by 1,400, treasury by 155, favor by 2, and
+  health by 1; savings rose by 8, while fountain access, farm staffing, and max
+  house level held. This is a pronounced service/stock tradeoff over one step.
+- [ ] Continue from the audited D124 state only after the complete D125 native
   forecast menu independently verifies. Keep every legal root, indexed schema,
   strict 7808-token gate, source pins, and replay/audit requirements. Track
   population, farm staffing, housing evolution, coverage, health, food stocks,
-  savings, treasury, and both food and fountain access separately; do not
-  prescribe a corrective root or infer durable progress from one step.
+  savings, treasury, and both food and fountain access separately. Check whether
+  food access persists after the large stock drawdown; do not prescribe a root.
 
 ## Campaign Completion And Optimization
 
