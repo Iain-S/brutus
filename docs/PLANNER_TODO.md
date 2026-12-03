@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-03. Goal-delta prompt view and D124 native successor audit
+Updated: 2026-12-03. Goal-delta prompt view and D125 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -557,12 +557,20 @@ general model diagnosis or improved campaign play. See results for the full tabl
   population by 73. Food stocks fell by 1,400, treasury by 155, favor by 2, and
   health by 1; savings rose by 8, while fountain access, farm staffing, and max
   house level held. This is a pronounced service/stock tradeoff over one step.
-- [ ] Continue from the audited D124 state only after the complete D125 native
+- [x] Continue from the audited D124 state after all 52 D125 legal-root
+  forecasts independently verified. The base indexed request used 5,540 prompt
+  tokens; `add_granary_district_3` repeated D124's root and passed native
+  delivery, independent replay, and audit. Population rose by 8, food stocks by
+  700, residents with food by 8, and savings by 8. Covered population fell by
+  47, treasury by 153, health by 2 and farm workers by 3; favor, fountain
+  access, and max house level held. This is mixed repeat-root evidence, not
+  evidence of selector stability or whole-policy improvement.
+- [ ] Continue from the audited D125 state only after the complete D126 native
   forecast menu independently verifies. Keep every legal root, indexed schema,
   strict 7808-token gate, source pins, and replay/audit requirements. Track
   population, farm staffing, housing evolution, coverage, health, food stocks,
-  savings, treasury, and both food and fountain access separately. Check whether
-  food access persists after the large stock drawdown; do not prescribe a root.
+  savings, treasury, and both food and fountain access separately. Reassess the
+  service and staffing changes without prescribing a root.
 
 ## Campaign Completion And Optimization
 
