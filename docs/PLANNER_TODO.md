@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-03. Goal-delta prompt view and D120 native successor audit
+Updated: 2026-12-03. Goal-delta prompt view and D121 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -525,12 +525,20 @@ general model diagnosis or improved campaign play. See results for the full tabl
   food stocks by 200, savings by 8, and farm workers by 7. Covered population
   fell by 88 and treasury by 105; other victory ratings held. This is mixed
   one-decision movement and does not establish stability or policy improvement.
-- [ ] Continue from the audited D120 state only after the complete D121 native
+- [x] Continue from the audited D120 state after all 46 D121 legal-root
+  forecasts independently verified. The v3 request used 6,473 prompt tokens;
+  `expand_housing` passed native delivery, independent replay, and audit.
+  Population rose by 79, food access by 5, health by 2, food stocks by 800,
+  savings by 8, and farm workers by 3; fountain access held. Covered population
+  fell by 2 and treasury by 108. This is another mixed one-decision result, not
+  evidence of selection stability or whole-policy improvement.
+- [ ] Continue from the audited D121 state only after the complete D122 native
   forecast menu independently verifies. Preserve v3's complete domain, strict
   7808-token gate, source pins, and replay/audit requirements; track population,
   farm staffing, coverage, health, food stocks, savings, treasury, and both food
-  and fountain access as separate outcomes. Do not infer durable benefit from
-  D120's population gain while its coverage fell.
+  and fountain access as separate outcomes. Assess whether the two consecutive
+  housing selections' population gains persist without losing service coverage
+  or fiscal capacity; do not prescribe a corrective root.
 
 ## Campaign Completion And Optimization
 
