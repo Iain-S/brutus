@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-03. Goal-delta prompt view and D138 native successor audit
+Updated: 2026-12-03. Goal-delta prompt view and D139 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -662,7 +662,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   by 7, fountain access by 9, coverage by 128, stocks by 900, and farm workers
   by 4. Savings rose by 8, treasury fell by 31, and health rose by 1; favor
   held. This does not establish a durable policy gain.
-- [ ] Continue from the audited D138 state only after the complete D139 native
+- [x] Continue from the audited D138 state after all 52 D139 legal-root
+  forecasts independently verified. The indexed request used 7,593 prompt
+  tokens; `add_actor_colony_district_2` passed native delivery, independent
+  replay, and audit under the 7,808-token gate. Population fell by 42,
+  coverage by 98, farm workers by 3, health by 2, and treasury by 102; food
+  access, fountain access, food stocks, favor, culture, prosperity, and max
+  house level held. Savings rose by 8. This does not establish durable service
+  or policy improvement.
+- [ ] Continue from the audited D139 state only after the complete D140 native
   forecast menu independently verifies. Keep every legal root, indexed schema,
   strict 7808-token gate, source pins, and replay/audit requirements. Track
   coverage, farm staffing, food stocks, finances, population, health, and both
