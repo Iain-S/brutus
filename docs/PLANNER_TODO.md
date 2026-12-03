@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-03. Goal-delta prompt view and D129 native successor audit
+Updated: 2026-12-03. Goal-delta prompt view and D130 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -595,12 +595,20 @@ general model diagnosis or improved campaign play. See results for the full tabl
   population, health, and fountain access held. Farm workers fell by 3, favor
   by 5, and treasury by 49; savings rose by 8. This large one-step coverage
   change merits follow-up but does not establish durable improvement.
-- [ ] Continue from the audited D129 state only after the complete D130 native
+- [x] Continue from the audited D129 state after all 52 D130 legal-root
+  forecasts independently verified. The base indexed request used 5,826 prompt
+  tokens; `adjust_wages_down` passed native delivery, independent replay, and
+  audit. Population rose by 2, residents with food by 2, coverage by 35, and
+  stocks by 200. Savings rose by 8 while treasury fell by 46 and farm workers
+  fell by 2; health, favor, fountain access, and max house level held. Two
+  consecutive coverage/stock increases merit tracking but do not establish
+  durable service improvement.
+- [ ] Continue from the audited D130 state only after the complete D131 native
   forecast menu independently verifies. Keep every legal root, indexed schema,
   strict 7808-token gate, source pins, and replay/audit requirements. Track
-  whether coverage persists alongside farm staffing, food stocks, finances,
-  population, health, and both food and fountain access; do not prescribe a
-  root or infer durable service improvement from one checkpoint.
+  coverage, farm staffing, food stocks, finances, population, health, and both
+  food and fountain access without prescribing a root or inferring durable
+  service improvement from a single checkpoint.
 
 ## Campaign Completion And Optimization
 
