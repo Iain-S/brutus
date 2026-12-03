@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-03. Goal-delta prompt view and D110 native successor audit
+Updated: 2026-12-03. Goal-delta prompt view and D111 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -461,10 +461,16 @@ general model diagnosis or improved campaign play. See results for the full tabl
   Health and food stocks rose; population, food access, and farm staffing held.
   Covered population fell by 116 and treasury by 38, while savings rose by 8.
   The campaign remains un-won.
-- [ ] Continue from the audited D110 state only after the complete D111 native
+- [x] Continue from the audited D110 state after all 55 D111 legal-root
+  forecasts independently verified. The v3 request used 6,629 prompt tokens;
+  `add_temple_district_2` passed native delivery, independent replay, and audit.
+  Covered population rose by 89; health fell by 2, food stocks by 700 and
+  treasury by 89, while savings rose by 8. Population and food access held.
+  The campaign remains un-won.
+- [ ] Continue from the audited D111 state only after the complete D112 native
   forecast menu independently verifies. Preserve v3's complete domain, strict
-  7808-token gate, source pins, and replay/audit requirements; investigate the
-  coverage drop while tracking health and treasury/stock tradeoffs.
+  7808-token gate, source pins, and replay/audit requirements; track coverage,
+  health, food stocks and treasury after the coverage increase.
 
 ## Campaign Completion And Optimization
 

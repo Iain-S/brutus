@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D110 at tick 94,400: population 415, culture 60,
-prosperity 2, favor 32, health 62, food access 133, and fountain access 60.
+latest audited native state is D111 at tick 95,200: population 415, culture 60,
+prosperity 2, favor 32, health 60, food access 133, and fountain access 60.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -1809,9 +1809,23 @@ campaign remains un-won:
 run: `runs/tarraco/2026-12-03/20261203T001626.792702Z_native-order-successor_a508b1a8/`;
 replay: `runs/tarraco/2026-12-03/20261203T002137.653644Z_native-successor-replay_08a0f5c3/`.
 
+Decision 111 prepared and independently replayed all 55 legal roots from tick
+94,400 (population 415); all forecast branches verified and rollback checks
+passed. The compact-v3 indexed request used 6,629 prompt tokens and returned
+schema-valid candidate index 21, `add_temple_district_2`. Native delivery,
+independent replay and audit passed. Population, culture, prosperity, favor,
+food access, fountain access and farm workers held. Covered population rose
+190 to 279, while health fell 62 to 60, food stocks fell 2,600 to 1,900,
+treasury fell 2,797 to 2,708, and savings rose 76 to 84. This improved service
+coverage while drawing down food stocks and treasury; the campaign remains
+un-won:
+`runs/tarraco/2026-12-03/prepare-indexed-decision-111-compact-v3/case-00/`;
+run: `runs/tarraco/2026-12-03/20261203T005546.548421Z_native-order-successor_2c5706ee/`;
+replay: `runs/tarraco/2026-12-03/20261203T010033.072991Z_native-successor-replay_641afea5/`.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
-immediate victory-metric gain. At D110 the campaign is un-won, with population
+immediate victory-metric gain. At D111 the campaign is un-won, with population
 415 against 2,500, culture 60 (target 45), prosperity 2 against 25, favor 32
 against 70, food access for 133 residents and fountain access for 60. Keep the
 legal domain, strict output checks and replay gates intact; do not claim a
