@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-03. Goal-delta prompt view and D122 native successor audit
+Updated: 2026-12-03. Goal-delta prompt view and D123 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -542,13 +542,20 @@ general model diagnosis or improved campaign play. See results for the full tabl
   with food fell by 13, savings by 65, treasury by 50, and health by 2; stocks,
   fountain access, and farm workers held. This remains mixed one-decision
   evidence; stability and policy improvement are unestablished.
-- [ ] Continue from the audited D122 state only after the complete D123 native
+- [x] Continue from the audited D122 state after all 53 D123 legal-root
+  forecasts independently verified. The base indexed request used 5,944 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit. Population rose by 29, residents with food by 54, covered population
+  by 57, and max house level advanced from 2 to 3. Food stocks fell by 100,
+  health by 2, savings by 15, and treasury by 53; favor, fountain access, and
+  farm workers held. This is one notable service/housing outcome, not evidence
+  of selector stability or whole-policy improvement.
+- [ ] Continue from the audited D123 state only after the complete D124 native
   forecast menu independently verifies. Keep every legal root, indexed schema,
-  strict 7808-token gate, source pins, and replay/audit requirements. Use the
-  base indexed view unless a smaller presentation-only view is independently
-  validated to preserve facts and fit the budget. Track population, farm
-  staffing, coverage, health, food stocks, savings, treasury, and both food and
-  fountain access separately; do not prescribe a corrective root.
+  strict 7808-token gate, source pins, and replay/audit requirements. Track
+  population, farm staffing, housing evolution, coverage, health, food stocks,
+  savings, treasury, and both food and fountain access separately; do not
+  prescribe a corrective root or infer durable progress from one step.
 
 ## Campaign Completion And Optimization
 
