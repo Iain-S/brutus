@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-03. Goal-delta prompt view and D121 native successor audit
+Updated: 2026-12-03. Goal-delta prompt view and D122 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -532,13 +532,23 @@ general model diagnosis or improved campaign play. See results for the full tabl
   savings by 8, and farm workers by 3; fountain access held. Covered population
   fell by 2 and treasury by 108. This is another mixed one-decision result, not
   evidence of selection stability or whole-policy improvement.
-- [ ] Continue from the audited D121 state only after the complete D122 native
-  forecast menu independently verifies. Preserve v3's complete domain, strict
-  7808-token gate, source pins, and replay/audit requirements; track population,
-  farm staffing, coverage, health, food stocks, savings, treasury, and both food
-  and fountain access as separate outcomes. Assess whether the two consecutive
-  housing selections' population gains persist without losing service coverage
-  or fiscal capacity; do not prescribe a corrective root.
+- [x] Continue from the audited D121 state after all 54 D122 legal-root
+  forecasts independently verified. The compact-v3 presentation exceeded the
+  strict 7808-token gate by 11 tokens under both rotated and native root order;
+  neither request delivered an action. The base indexed request with the same
+  complete root set and certified forecasts used 5,714 prompt tokens.
+  `send_generous_gift` passed native delivery, independent replay, and audit.
+  Population rose by 57, covered population by 76, and favor by 1. Residents
+  with food fell by 13, savings by 65, treasury by 50, and health by 2; stocks,
+  fountain access, and farm workers held. This remains mixed one-decision
+  evidence; stability and policy improvement are unestablished.
+- [ ] Continue from the audited D122 state only after the complete D123 native
+  forecast menu independently verifies. Keep every legal root, indexed schema,
+  strict 7808-token gate, source pins, and replay/audit requirements. Use the
+  base indexed view unless a smaller presentation-only view is independently
+  validated to preserve facts and fit the budget. Track population, farm
+  staffing, coverage, health, food stocks, savings, treasury, and both food and
+  fountain access separately; do not prescribe a corrective root.
 
 ## Campaign Completion And Optimization
 
