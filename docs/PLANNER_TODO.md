@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-03. Goal-delta prompt view and D127 native successor audit
+Updated: 2026-12-03. Goal-delta prompt view and D128 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -580,12 +580,20 @@ general model diagnosis or improved campaign play. See results for the full tabl
   population by 30, and treasury by 161; favor, fountain access, and max house
   level held. This repeat root did not establish selector stability or
   whole-policy improvement.
-- [ ] Continue from the audited D127 state only after the complete D128 native
+- [x] Continue from the audited D127 state after all 53 D128 legal-root
+  forecasts independently verified. The base indexed request used 6,011 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit. Population held; residents with food rose by 14, coverage by 5, health
+  by 1, and farm workers by 1. Food stocks fell by 900, savings by 14, and
+  treasury by 55; favor, fountain access, and max house level held. This is
+  modest service movement with a large stock cost, not a policy-improvement
+  result.
+- [ ] Continue from the audited D128 state only after the complete D129 native
   forecast menu independently verifies. Keep every legal root, indexed schema,
   strict 7808-token gate, source pins, and replay/audit requirements. Track
   population, farm staffing, housing evolution, coverage, health, food stocks,
-  savings, treasury, and both food and fountain access separately. Reassess the
-  recurring granary root's costs and service effects without prescribing a root.
+  savings, treasury, and both food and fountain access separately. Reassess
+  food access under the lower stocks without prescribing a root.
 
 ## Campaign Completion And Optimization
 
