@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D132 at tick 112,000: population 597, culture 60,
-prosperity 0, favor 25, health 48, food access 227, and fountain access 69.
+latest audited native state is D133 at tick 112,800: population 597, culture 60,
+prosperity 0, favor 22, health 46, food access 227, and fountain access 69.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -2176,10 +2176,27 @@ run: `runs/tarraco/2026-12-03/20261203T150432.970061Z_native-order-successor_01a
 replay: `runs/tarraco/2026-12-03/20261203T154123.929251Z_native-successor-replay_d542fc6f/`;
 forecast replay: `runs/tarraco/2026-12-03/20261203T150631.606296Z_native-order-forecast-replay_72a526b2/`.
 
+Decision 133 prepared and independently replayed all 52 legal roots from tick
+112,000 (population 597); every 4,800-tick branch and rollback check passed.
+The base indexed request used 5,600 prompt tokens and returned schema-valid
+candidate index 1, `adjust_wages_down`. Native delivery of 800 ticks, matching
+independent replay through tick 112,800 and audit passed. Population 597 and
+residents with food 227 held. Covered population fell 409 to 402, food stocks
+1,400 to 1,300 and treasury 850 to 810; savings rose 17 to 25. Farm workers
+fell 15 to 14, favor 25 to 22 and health 48 to 46. Fountain access 69, culture
+60, prosperity 0 and max house level 3 held. The campaign remains un-won.
+Coverage and stocks declined after D132's rebound, while population and food
+access held; finances, staffing, favor and health also weakened. No durable
+service gain or policy improvement is established. Prepared case:
+`runs/tarraco/2026-12-03/20261203T154601.189905Z_native-order-successor_b8cd4cdd/case-00/`;
+run: `runs/tarraco/2026-12-03/20261203T154601.189905Z_native-order-successor_b8cd4cdd/`;
+replay: `runs/tarraco/2026-12-03/20261203T162322.053732Z_native-successor-replay_9e634710/`;
+forecast replay: `runs/tarraco/2026-12-03/20261203T154758.749340Z_native-order-forecast-replay_424dcd97/`.
+
 The goal-delta view coincided with useful culture progress at D73's fork and
 four delivered population gains, but it can still select roots with no
-immediate victory-metric gain. At D132 the campaign is un-won, with population
-597 against 2,500, culture 60 (target 45), prosperity 0 against 25, favor 25
+immediate victory-metric gain. At D133 the campaign is un-won, with population
+597 against 2,500, culture 60 (target 45), prosperity 0 against 25, favor 22
 against 70, food access for 227 residents and fountain access for 69. Keep the
 legal domain, strict output checks and replay gates intact; do not claim a
 weighted policy improvement.
