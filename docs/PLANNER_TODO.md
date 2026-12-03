@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-03. Goal-delta prompt view and D128 native successor audit
+Updated: 2026-12-03. Goal-delta prompt view and D129 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -588,12 +588,19 @@ general model diagnosis or improved campaign play. See results for the full tabl
   treasury by 55; favor, fountain access, and max house level held. This is
   modest service movement with a large stock cost, not a policy-improvement
   result.
-- [ ] Continue from the audited D128 state only after the complete D129 native
+- [x] Continue from the audited D128 state after all 52 D129 legal-root
+  forecasts independently verified. The base indexed request used 5,738 prompt
+  tokens; `adjust_wages_down` passed native delivery, independent replay, and
+  audit. Covered population rose by 86 and stocks by 300; residents with food,
+  population, health, and fountain access held. Farm workers fell by 3, favor
+  by 5, and treasury by 49; savings rose by 8. This large one-step coverage
+  change merits follow-up but does not establish durable improvement.
+- [ ] Continue from the audited D129 state only after the complete D130 native
   forecast menu independently verifies. Keep every legal root, indexed schema,
   strict 7808-token gate, source pins, and replay/audit requirements. Track
-  population, farm staffing, housing evolution, coverage, health, food stocks,
-  savings, treasury, and both food and fountain access separately. Reassess
-  food access under the lower stocks without prescribing a root.
+  whether coverage persists alongside farm staffing, food stocks, finances,
+  population, health, and both food and fountain access; do not prescribe a
+  root or infer durable service improvement from one checkpoint.
 
 ## Campaign Completion And Optimization
 
