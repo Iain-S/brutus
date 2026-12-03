@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-03. Goal-delta prompt view and D118 native successor audit
+Updated: 2026-12-03. Goal-delta prompt view and D119 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -512,11 +512,17 @@ general model diagnosis or improved campaign play. See results for the full tabl
   `expand_housing` passed native delivery, independent replay, and audit.
   Health and stocks rose slightly, while population fell by 6, coverage by 24,
   farm workers by 1 and treasury by 89. The campaign remains un-won.
-- [ ] Continue from the audited D118 state only after the complete D119 native
+- [x] Continue from the audited D118 state after all 54 D119 legal-root
+  forecasts independently verified. The v3 request used 7,502 prompt tokens;
+  `add_actor_colony_district_2` passed native delivery, independent replay, and
+  audit. Population rose by 34, food access by 5, covered population by 35,
+  health by 2, stocks by 200 and farm workers by 1; savings rose by 8 and
+  treasury fell by 84. The campaign remains un-won.
+- [ ] Continue from the audited D119 state only after the complete D120 native
   forecast menu independently verifies. Preserve v3's complete domain, strict
   7808-token gate, source pins, and replay/audit requirements; track population,
-  farm staffing, coverage, health, food stocks, savings and treasury after the
-  consecutive population and coverage declines.
+  farm staffing, coverage, health, food stocks, savings and treasury to see
+  whether D119's service and population recovery persists.
 
 ## Campaign Completion And Optimization
 
