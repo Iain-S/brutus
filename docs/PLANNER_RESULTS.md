@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D161 at tick 135,200: population 380, culture 60,
-prosperity 0, favor 0, health 48, food access 124, and fountain access 0.
+latest audited native state is D162 at tick 136,000: population 295, culture 60,
+prosperity 0, favor 0, health 50, food access 117, and fountain access 9.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -2506,6 +2506,25 @@ effect. Prepared case:
 run: `runs/tarraco/2026-12-04/20261204T123058.554290Z_native-order-successor_b006a9b4/`;
 replay: `runs/tarraco/2026-12-04/20261204T130839.844485Z_native-successor-replay_d26b643b/`;
 forecast replay: `runs/tarraco/2026-12-04/20261204T123251.679049Z_native-order-forecast-replay_a9b86ccf/`.
+
+Decision 162 prepared and independently replayed all 48 legal roots from tick
+135,200 (population 380); every 4,800-tick branch and rollback check passed.
+The indexed request used 7,706 prompt tokens and returned schema-valid candidate
+index 11, `add_school_district_0`, within the strict 7,808-token ceiling. Native
+delivery of 800 ticks, matching independent replay through tick 136,000, and the
+independent successor audit passed. Population fell 380 to 295; food access fell
+124 to 117, while fountain access rose from 0 to 9. Coverage fell 131 to 52;
+yearly collections rose 4 to 7. Stocks rose 900 to 1,000, granary units 1,400
+to 1,600, while market units held at 2,884. Savings rose 18 to 26, but treasury
+fell -581 to -688; favor remained 0. Health rose 48 to 50, while farm workers
+fell 13 to 10 and blocked houses fell 35 to 29. Culture 60, prosperity 0 and
+max house level 3 held. The campaign remains un-won and insolvent, with low
+fountain access. This is one poor outcome, not evidence of a general policy
+effect. Prepared case:
+`runs/tarraco/2026-12-04/20261204T131349.852348Z_native-order-successor_75789a9a/case-00/`;
+run: `runs/tarraco/2026-12-04/20261204T131349.852348Z_native-order-successor_75789a9a/`;
+replay: `runs/tarraco/2026-12-04/20261204T135347.920816Z_native-successor-replay_88542a80/`;
+forecast replay: `runs/tarraco/2026-12-04/20261204T131544.139260Z_native-order-forecast-replay_7627d7b4/`.
 Decision 148 prepared and independently replayed all 52 legal roots from tick
 124,000 (population 375); every 4,800-tick branch and rollback check passed.
 The indexed request used 5,750 prompt tokens and returned schema-valid candidate
