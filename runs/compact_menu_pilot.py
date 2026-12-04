@@ -159,8 +159,9 @@ def prepare_case(env,obs,mission,case,decision_id,total_ticks,log):
                         record["ticks"]+=1; out.write(json.dumps({"tick":record["ticks"],**step})+"\n"); out.flush()
                     after,result,term,trunc=execute(env,candidate,after,4800,on_step=on_step)
                     record["status"]=result["status"]
-                    terminal.classify_forecast_end(record["ticks"],4800,result["status"],bool(term),bool(trunc))
-                    if not term:
+                    if term or trunc or result["status"]!="completed":
+                        terminal.classify_forecast_end(record["ticks"],4800,result["status"],bool(term),bool(trunc))
+                    if not term and not trunc and result["status"]=="completed":
                         if record["ticks"]>800: raise ValueError("Root exceeds first checkpoint")
                         for target in range(800,4801,800):
                             remaining=target-record["ticks"]
