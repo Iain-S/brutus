@@ -894,11 +894,17 @@ general model diagnosis or improved campaign play. See results for the full tabl
   within 7,808 tokens; `send_modest_gift` passed native delivery, independent
   replay, and audit. Population fell by 50 and food access by 52; this poor
   single result does not establish a general policy effect.
-- [ ] Continue from audited D166 at tick 139,200. Keep the terminal-aware
+- [x] Continue from audited D166 at tick 139,200. Keep the terminal-aware
   forecast contract, explicit terminal outcomes, indexed schema, 7,808-token
   ceiling, 800-tick delivery, and independent forecast/successor audits. Track
   population, food and fountain access, treasury, staffing, and native victory
-  state; the campaign remains un-won and insolvent.
+  state. D167 replayed all 48 roots and delivered `add_school_district_0` under
+  the 5,299-token gate. Population and food access held; health rose by 2. The
+  campaign remains un-won and insolvent; this single result does not establish
+  a general policy effect.
+- [ ] Continue from audited D167 at tick 140,000 with the same terminal-aware
+  forecast and independent audit gates. Prioritize restoring population, food
+  and fountain access, and treasury without relaxing native win conditions.
 
 ## Campaign Completion And Optimization
 
