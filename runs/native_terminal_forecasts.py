@@ -2,6 +2,15 @@
 
 
 TERMINAL_STATUSES = frozenset(("won", "lost"))
+CHECKPOINT_INTERVAL = 800
+
+
+def checkpoint_ticks(ticks):
+    """Return reached regular checkpoints, never points after termination."""
+    if type(ticks) is not int or ticks < 0:
+        raise ValueError("Forecast ticks must be a non-negative integer")
+    last = ticks - ticks % CHECKPOINT_INTERVAL
+    return tuple(range(CHECKPOINT_INTERVAL, last + 1, CHECKPOINT_INTERVAL))
 
 
 def classify_forecast_end(ticks, horizon, status, terminated, truncated):

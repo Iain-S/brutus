@@ -1,13 +1,48 @@
 import unittest
+import sys
+from pathlib import Path
 
 from runs.native_terminal_forecasts import (
     classify_forecast_end,
+    checkpoint_ticks,
     resolve_horizon_point,
     terminal_outcomes,
 )
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "runs"))
+import compact_menu_codec_v4 as index_codec
+import compact_menu_codec as complete_codec
+
+
+def menu_table():
+    fields = {f"f{i}": f"native_{i}" for i in range(23)}
+    baseline = {key: 0 for key in fields}
+    return {
+        "decision_id": 166,
+        "native_victory_goals": {},
+        "field_names": fields,
+        "base": baseline,
+        "calendar": {},
+        "charged_horizon_ticks": [800, 1600, 4800],
+        "native_ticks_per_month": 800,
+        "wait_outcomes": [dict(baseline) for _ in range(3)],
+        "legal_roots": [{"id": "wait", "macro": {}, "overrides": [{}, {}, {}]}],
+        "unavailable": [],
+        "terminal_outcomes": [{"id": "loss", "ticks": 4533, "status": "lost"}],
+    }
 
 
 class NativeTerminalForecastTests(unittest.TestCase):
+    def test_indexed_codec_preserves_terminal_outcomes(self):
+        table = menu_table()
+        compact = complete_codec.encode(table)
+        self.assertEqual(index_codec.decode(index_codec.encode(compact)), compact)
+
+    def test_codec_rejects_malformed_terminal_metadata(self):
+        table = menu_table()
+        table["terminal_outcomes"] = [{"id": "loss", "ticks": 4533, "status": "completed"}]
+        with self.assertRaises(ValueError):
+            index_codec.encode(complete_codec.encode(table))
+
     def test_accepts_native_defeat_at_actual_tick(self):
         self.assertEqual(
             classify_forecast_end(4533, 4800, "lost", True, False),
@@ -45,6 +80,12 @@ class NativeTerminalForecastTests(unittest.TestCase):
         point = {"ticks": 4000, "status": "completed", "population": 300}
         endpoint = {"ticks": 4533, "status": "lost", "population": 280}
         self.assertIs(resolve_horizon_point({4000: point}, endpoint, 4000), point)
+
+    def test_checkpoints_stop_at_last_reached_800_tick_boundary(self):
+        self.assertEqual(checkpoint_ticks(4533), (800, 1600, 2400, 3200, 4000))
+
+    def test_full_horizon_keeps_all_six_checkpoints(self):
+        self.assertEqual(checkpoint_ticks(4800), (800, 1600, 2400, 3200, 4000, 4800))
 
     def test_terminal_outcomes_preserve_root_order_and_actual_ticks(self):
         branches = [
