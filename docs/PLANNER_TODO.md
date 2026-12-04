@@ -907,7 +907,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   `adjust_tax_down` under the 4,941-token gate. Population fell by 1, coverage
   fell by 9, and treasury fell by 28; food access held. This does not establish
   a general policy effect.
-- [ ] Continue from audited D168 at tick 140,800. Prioritize restoring
+- [x] Continue from audited D168 at tick 140,800. D169 replayed all 52 roots
+  and delivered `adjust_wages_up` under the 5,064-token gate. Population fell by
+  13, food access by 7, coverage by 36, and treasury by 29; this single result
+  does not establish a general policy effect.
+- [ ] Continue from audited D169 at tick 141,600. Prioritize restoring
   population, food and fountain access, and treasury without relaxing native
   win conditions; keep the full forecast, schema, replay, and audit gates.
 
