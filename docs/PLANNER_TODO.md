@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-03. Goal-delta prompt view and D143 native successor audit
+Updated: 2026-12-04. Goal-delta prompt view and D144 native successor audit
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -700,7 +700,14 @@ general model diagnosis or improved campaign play. See results for the full tabl
   stocks, farm staffing, favor, culture, prosperity, and max house level held;
   savings rose by 8. These changes do not establish durable service or policy
   improvement.
-- [ ] Continue from the audited D143 state only after the complete D144 native
+- [x] Continue from the audited D143 state after all 53 D144 legal-root
+  forecasts independently verified. The indexed request used 5,326 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population rose by 97, food access by 6,
+  fountain access by 6, stocks by 200, and farm workers by 5. Coverage fell by
+  6, treasury by 34, and health by 2; savings fell by 16. This does not establish
+  durable service or policy improvement.
+- [ ] Continue from the audited D144 state only after the complete D145 native
   forecast menu independently verifies. Keep every legal root, indexed schema,
   strict 7808-token gate, source pins, and replay/audit requirements. Track
   coverage, farm staffing, food stocks, finances, population, health, and both
