@@ -2579,6 +2579,15 @@ single outcome is not evidence of a general policy effect. Prepared case:
 run: `runs/tarraco/2026-12-04/20261204T153516.988750Z_native-order-successor_613559ee/`;
 replay: `runs/tarraco/2026-12-04/20261204T161510.218327Z_native-successor-replay_126128a1/`;
 forecast replay: `runs/tarraco/2026-12-04/20261204T153711.803017Z_native-order-forecast-replay_4b028b71/`.
+
+D166 preparation from tick 138,400 generated 48 legal roots but did not reach
+model dispatch. The first two roots completed 4,800-tick forecasts and rollback
+checks. The third root, `add_market_district_0`, ended in native scenario defeat
+after 4,533 ticks; the runner rejected this short forecast and stopped before
+requesting a model choice. No action was delivered, so D165 remains the latest
+audited state. Run: `runs/tarraco/2026-12-04/20261204T162158.535239Z_native-order-successor_9c3e126c/`.
+The next step requires an explicit forecast policy for legal roots that reach a
+native terminal state before the shared 4,800-tick horizon.
 Decision 148 prepared and independently replayed all 52 legal roots from tick
 124,000 (population 375); every 4,800-tick branch and rollback check passed.
 The indexed request used 5,750 prompt tokens and returned schema-valid candidate

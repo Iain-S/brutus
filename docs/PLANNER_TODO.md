@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-04. Goal-delta prompt view and D165 native successor audit
+Updated: 2026-12-04. D165 audit and the D166 early-terminal forecast boundary
 are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -888,12 +888,14 @@ general model diagnosis or improved campaign play. See results for the full tabl
   units by 752. Savings rose by 8, treasury fell by 140, health rose by 2, farm
   workers rose by 2, and blocked houses fell by 16. This is a poor single
   outcome, not evidence of a general policy effect.
-- [ ] Continue from the audited D165 state only after the complete D166 native
-  forecast menu independently verifies. Keep every legal root, indexed schema,
-  strict 7808-token gate, source pins, and replay/audit requirements. Track
-  coverage, farm staffing, food stocks, finances, population, health, and both
-  food and fountain access without prescribing a root or inferring durable
-  service improvement from a single checkpoint.
+- [ ] Resolve the D166 forecast policy before retrying from the audited D165
+  state. At the current 4,800-tick horizon, the third legal root reached native
+  defeat at tick 4,533; the runner stopped before model dispatch. Choose whether
+  to treat independently replayed native terminal states as valid shorter
+  forecasts, preserving all legal roots and the shared maximum horizon, or to
+  adopt a shorter common horizon. Keep the terminal outcome explicit, retain
+  the indexed schema and strict 7808-token gate, and independently replay and
+  audit any changed protocol before continuing the campaign.
 
 ## Campaign Completion And Optimization
 
