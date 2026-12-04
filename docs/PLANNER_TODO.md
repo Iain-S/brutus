@@ -1,7 +1,7 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-04. D165 audit and the D166 early-terminal forecast boundary
-are recorded in [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
+Updated: 2026-12-04. D166 audit and terminal-aware forecasts are recorded in
+[results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
 candidate-only protocol: `b537c37c`;
@@ -888,14 +888,17 @@ general model diagnosis or improved campaign play. See results for the full tabl
   units by 752. Savings rose by 8, treasury fell by 140, health rose by 2, farm
   workers rose by 2, and blocked houses fell by 16. This is a poor single
   outcome, not evidence of a general policy effect.
-- [ ] Resolve the D166 forecast policy before retrying from the audited D165
-  state. At the current 4,800-tick horizon, the third legal root reached native
-  defeat at tick 4,533; the runner stopped before model dispatch. Choose whether
-  to treat independently replayed native terminal states as valid shorter
-  forecasts, preserving all legal roots and the shared maximum horizon, or to
-  adopt a shorter common horizon. Keep the terminal outcome explicit, retain
-  the indexed schema and strict 7808-token gate, and independently replay and
-  audit any changed protocol before continuing the campaign.
+- [x] Preserve all 34 D166 legal roots and the shared horizons after two market
+  forecasts reached native defeat at tick 4,533. The terminal endpoints and all
+  reached checkpoints passed independent replay. The indexed request stayed
+  within 7,808 tokens; `send_modest_gift` passed native delivery, independent
+  replay, and audit. Population fell by 50 and food access by 52; this poor
+  single result does not establish a general policy effect.
+- [ ] Continue from audited D166 at tick 139,200. Keep the terminal-aware
+  forecast contract, explicit terminal outcomes, indexed schema, 7,808-token
+  ceiling, 800-tick delivery, and independent forecast/successor audits. Track
+  population, food and fountain access, treasury, staffing, and native victory
+  state; the campaign remains un-won and insolvent.
 
 ## Campaign Completion And Optimization
 
