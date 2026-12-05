@@ -943,10 +943,14 @@ general model diagnosis or improved campaign play. See results for the full tabl
   Population and food access held, but culture fell by 25; coverage and health
   rose, while treasury fell by 65. This is a poor single outcome, not evidence
   of a general policy effect.
-- [ ] Continue from audited D176 at tick 147,200. Investigate the culture drop
-  in native diagnostics while prioritizing culture, population, food and
-  fountain access, and treasury; keep the forecast, schema, replay, and audit
-  gates.
+- [x] Continue from audited D176 at tick 147,200. D177 replayed all 51 roots
+  and delivered `protect_farm_40_prefecture` under the 4,354-token gate.
+  Population, food, and culture held; collections rose by 2, health by 2, and
+  treasury fell by 65. D176 native diagnostics traced the culture-rating drop
+  to average entertainment falling 6 to 1; it remains low at D177.
+- [ ] Continue from audited D177 at tick 148,000. Prioritize recovering average
+  entertainment and culture, while tracking population, food and fountain
+  access, and treasury; keep the forecast, schema, replay, and audit gates.
 
 ## Campaign Completion And Optimization
 
