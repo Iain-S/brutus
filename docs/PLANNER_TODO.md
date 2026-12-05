@@ -953,9 +953,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   Population, food, and culture held; health rose by 2 and collections by 2,
   while coverage fell by 12 and treasury by 67. Entertainment recovery remains
   unresolved.
-- [ ] Continue from audited D178 at tick 148,800. Seek entertainment and
+- [x] Continue from audited D178 at tick 148,800. D179 replayed all 51 roots
+  and delivered `protect_farm_40_prefecture` under the 4,379-token gate.
+  Coverage rose by 83 and collections by 4; population and health fell by 2,
+  while culture held at 15 and treasury fell by 66. Entertainment averaged 1
+  before and after delivery.
+- [ ] Continue from audited D179 at tick 149,600. Seek entertainment and
   culture recovery while tracking population, food and fountain access, and
-  treasury; keep the forecast, schema, replay, and audit gates.
+  treasury; consider the repeated farm-protection selections in forecast
+  context. Keep the forecast, schema, replay, and audit gates.
 
 ## Campaign Completion And Optimization
 
