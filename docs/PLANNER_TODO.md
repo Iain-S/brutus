@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-05. D188 audit and terminal-aware forecasts are recorded in
+Updated: 2026-12-05. D189 audit and terminal-aware forecasts are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1012,9 +1012,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   residents, culture, and fountain access held; entertainment remained 0 in
   the actual state and all 50 long-horizon forecasts. Independent forecast
   replay, native replay, and successor audit passed.
-- [ ] Continue from audited D188 at tick 156,800. Preserve food reserves while
-  recovering coverage and improving fed residents and treasury. Diagnose why
-  entertainment remains 0 in the actual state and all 50 long-horizon
+- [x] Continue from audited D188 at tick 156,800. D189 selected `expand_housing`
+  under the 5,326-token gate. Food stocks held, coverage rose by 45, and health
+  rose by 2, while treasury fell by 106. Fed residents, culture, and fountain
+  access held; entertainment remained 0 in the actual state and all 50
+  long-horizon forecasts. Independent forecast replay, native replay, and
+  successor audit passed.
+- [ ] Continue from audited D189 at tick 157,600. Preserve food reserves while
+  improving coverage, fed residents, and treasury. Diagnose why entertainment
+  remains 0 in the actual state and all 50 long-horizon
   forecasts. Keep schema, replay, and audit gates; treat single-step gains as
   provisional.
 
