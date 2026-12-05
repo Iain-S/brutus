@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D203 at tick 168,800: population 215, culture 15,
-prosperity 0, favor 0, health 47, food access 61, and fountain access 0.
+latest audited native state is D204 at tick 169,600: population 205, culture 15,
+prosperity 0, favor 0, health 45, food access 59, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -3595,3 +3595,21 @@ and service gains. Prepared case:
 run: `runs/tarraco/2026-12-05/20261205T203437.874635Z_native-order-successor_664070aa/`;
 forecast replay: `runs/tarraco/2026-12-05/20261205T203437.874635Z_native-order-successor_664070aa/case-00/forecast-replay.json`;
 successor replay: `runs/tarraco/2026-12-05/20261205T204302.526021Z_native-successor-replay_19383025/`.
+
+
+D204 continued from audited D203 at tick 168,800. All 7 legal-root forecasts
+and rollback checks passed; the indexed request used 2,276 prompt tokens and
+returned `adjust_tax_up` for a fifth consecutive checkpoint. Native delivery
+of 800 ticks, the 7-branch forecast replay, independent replay through tick
+169,600, and successor audit passed. Population fell 215 to 205 and culture
+held at 15. Food access fell 61 to 59, coverage fell 67 to 15, and fountain
+access remained 0. Food stocks held at 1,300, yearly collections held at 22,
+treasury fell -3,865 to -3,919, personal savings rose 63 to 71, and health
+fell 47 to 45. Favor remained 0. Entertainment remained 0 in the actual state
+and all 7 legal-root forecasts at 4,800 ticks. Five consecutive tax choices
+are not evidence of selection stability; this result reverses population,
+food, coverage, and health gains while collections do not rise. Prepared case:
+`runs/tarraco/2026-12-05/20261205T204756.891240Z_native-order-successor_7a014f5d/case-00/`;
+run: `runs/tarraco/2026-12-05/20261205T204756.891240Z_native-order-successor_7a014f5d/`;
+forecast replay: `runs/tarraco/2026-12-05/20261205T204756.891240Z_native-order-successor_7a014f5d/case-00/forecast-replay.json`;
+successor replay: `runs/tarraco/2026-12-05/20261205T205628.237607Z_native-successor-replay_2e5bd633/`.
