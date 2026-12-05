@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-05. D196 audit and terminal-aware forecasts are recorded in
+Updated: 2026-12-05. D197 audit and terminal-aware forecasts are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1070,10 +1070,16 @@ general model diagnosis or improved campaign play. See results for the full tabl
   actual state and all 10 long-horizon forecasts. Independent forecast replay,
   native replay, and successor audit passed. This one step does not establish
   the selected action caused the changes or a general policy improvement.
-- [ ] Continue from audited D196 at tick 163,200. Preserve food reserves and
-  savings while maintaining food access, coverage, and health. Diagnose the
-  10-root legal menu and continued zero entertainment. Keep schema, replay,
-  and audit gates; treat single-step outcomes as provisional.
+- [x] Continue from audited D196 at tick 163,200. After an initial zero-call
+  model-placement failure, D197 selected `send_modest_gift` under the
+  2,272-token gate. Population fell by 5, food stocks rose by 100, favor rose
+  to 1, and health rose by 2; personal savings and treasury fell. Entertainment
+  remained 0 in the actual state and all 8 long-horizon forecasts. Independent
+  forecast replay, native replay, and successor audit passed.
+- [ ] Continue from audited D197 at tick 164,000. Replenish personal savings
+  and treasury while maintaining food access and health. Diagnose the small
+  legal-root menu and continued zero entertainment. Keep schema, replay, and
+  audit gates; treat single-step outcomes as provisional.
 
 ## Campaign Completion And Optimization
 

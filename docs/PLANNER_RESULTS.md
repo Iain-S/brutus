@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D196 at tick 163,200: population 232, culture 15,
-prosperity 0, favor 0, health 41, food access 79, and fountain access 0.
+latest audited native state is D197 at tick 164,000: population 227, culture 15,
+prosperity 0, favor 1, health 43, food access 79, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -3453,3 +3453,26 @@ population and health changes or that the policy is improving. Prepared case:
 run: `runs/tarraco/2026-12-05/20261205T185747.368397Z_native-order-successor_1cffadb8/`;
 forecast replay: `runs/tarraco/2026-12-05/20261205T185747.368397Z_native-order-successor_1cffadb8/case-00/forecast-replay.json`;
 successor replay: `runs/tarraco/2026-12-05/20261205T190851.302848Z_native-successor-replay_76da1945/`.
+
+
+D197 continued from audited D196 at tick 163,200. The first controller attempt
+stopped before forecast preparation with `HTTP Error 404: Not Found` and
+`Prior model placement has not unloaded`; it made zero model calls and
+delivered no action. After confirming Ollama had no loaded model, a fresh
+attempt from the same D196 source succeeded. All 8 legal-root forecasts and
+rollback checks passed; the indexed request used 2,272 prompt tokens and
+returned schema-valid `send_modest_gift` (candidate index 1). Native delivery
+of 800 ticks, the 8-branch forecast replay, independent replay through tick
+164,000, and successor audit passed. Population fell 232 to 227 and culture
+held at 15. Food access held at 79 and fountain access remained 0. Food stocks
+rose 900 to 1,000, coverage held at 117, treasury fell -3,457 to -3,505,
+personal savings fell 30 to 15, health rose 41 to 43, and favor rose 0 to 1.
+Entertainment remained 0 in the actual state and all 8 legal-root forecasts
+at 4,800 ticks. This one-step result does not establish a stable policy effect
+or campaign improvement. Failed attempt:
+`runs/tarraco/2026-12-05/20261205T191220.180265Z_native-order-successor_a2c9b201/`;
+prepared case:
+`runs/tarraco/2026-12-05/20261205T191430.183213Z_native-order-successor_50c4edf9/case-00/`;
+run: `runs/tarraco/2026-12-05/20261205T191430.183213Z_native-order-successor_50c4edf9/`;
+forecast replay: `runs/tarraco/2026-12-05/20261205T191430.183213Z_native-order-successor_50c4edf9/case-00/forecast-replay.json`;
+successor replay: `runs/tarraco/2026-12-05/20261205T192337.113049Z_native-successor-replay_b912e94c/`.
