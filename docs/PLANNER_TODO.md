@@ -964,10 +964,18 @@ general model diagnosis or improved campaign play. See results for the full tabl
   150 to 120 and treasury fell by 65. Entertainment still averaged 1 with four
   entertainment buildings; food stocks dropped 2,200 to 200. Independent
   replay and successor audit passed.
-- [ ] Continue from audited D180 at tick 150,400. Investigate why four
-  entertainment buildings yield average entertainment 1 and test choices that
-  preserve food stocks while seeking culture recovery. Keep the forecast,
-  schema, replay, and audit gates; track service coverage, health, and treasury.
+- [x] Continue from audited D180 at tick 150,400. D181 replayed all 51 roots
+  and again selected `protect_farm_40_prefecture` under the 4,416-token gate.
+  Population and culture held; food stocks recovered 200 to 2,300, while health
+  fell by 2, coverage fell by 4, and treasury fell by 65. Average entertainment
+  remained 1 after delivery. At 4,800 ticks, all 51 forecasts predict the
+  entertainment average falls to 0, including `wait`. Independent replay and
+  successor audit passed.
+- [ ] Continue from audited D181 at tick 151,200. Diagnose the shared long-term
+  entertainment collapse across all 51 roots, including venue staffing,
+  access, and housing diagnostics. Seek a mechanism that improves the forecast
+  horizon rather than repeating farm protection; keep schema, replay, and audit
+  gates and track food, coverage, health, and treasury.
 
 ## Campaign Completion And Optimization
 
