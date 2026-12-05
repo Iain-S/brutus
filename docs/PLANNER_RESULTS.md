@@ -3187,8 +3187,13 @@ fell -1,802 to -1,867. Coverage fell 120 to 116 and health fell 51 to 49.
 Entertainment averaged 1 before and after delivery despite four entertainment
 buildings; education, health, and religion culture subaverages remained zero.
 At the 4,800-tick forecast horizon, all 51 legal-root branches, including
-`wait`, predict average entertainment 0. Prosperity and favor remain 0. These
-results do not establish a general policy effect. Prepared case:
+`wait`, predict average entertainment 0. The final building inventory has one
+theater with zero workers and three actor colonies with 6 workers combined;
+only 9 of 75 active houses report entertainment coverage. The workforce
+snapshot reports zero available workers and 99 employed against 148 needed.
+This points to a venue staffing bottleneck that the selected farm-protection
+action does not address; it remains a hypothesis to test. Prosperity and favor
+remain 0. These results do not establish a general policy effect. Prepared case:
 `runs/tarraco/2026-12-05/20261205T051455.093426Z_native-order-successor_734a8b74/case-00/`;
 run: `runs/tarraco/2026-12-05/20261205T051455.093426Z_native-order-successor_734a8b74/`;
 forecast replay: `runs/tarraco/2026-12-05/20261205T051455.093426Z_native-order-successor_734a8b74/case-00/forecast-replay.json`;

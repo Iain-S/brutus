@@ -972,10 +972,12 @@ general model diagnosis or improved campaign play. See results for the full tabl
   entertainment average falls to 0, including `wait`. Independent replay and
   successor audit passed.
 - [ ] Continue from audited D181 at tick 151,200. Diagnose the shared long-term
-  entertainment collapse across all 51 roots, including venue staffing,
-  access, and housing diagnostics. Seek a mechanism that improves the forecast
-  horizon rather than repeating farm protection; keep schema, replay, and audit
-  gates and track food, coverage, health, and treasury.
+  entertainment collapse across all 51 roots. The only theater (building 73)
+  has zero workers, and only 9 of 75 active houses show entertainment coverage;
+  the city has no available workers and employs 99 against 148 needed. Test a
+  legal mechanism that can staff a venue and improve the 4,800-tick forecast,
+  while tracking food, coverage, health, and treasury. Keep schema, replay, and
+  audit gates.
 
 ## Campaign Completion And Optimization
 
