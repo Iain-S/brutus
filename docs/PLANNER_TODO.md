@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-05. D211 audit and terminal-aware forecasts are recorded in
+Updated: 2026-12-05. D212 audit and terminal-aware forecasts are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1169,11 +1169,17 @@ general model diagnosis or improved campaign play. See results for the full tabl
   by 12, food access by 5, and treasury by 53. Entertainment was 0 in the
   actual and all 9 branch end states. Independent forecast replay, native
   replay, and successor audit passed.
-- [ ] Continue from audited D211 at tick 175,200. Recover population and food
-  access while maintaining service coverage and health; improve collections
-  enough to constrain the deficit. Investigate the repeated tax-root choices
-  and zero entertainment. Keep schema, replay, and audit gates; treat single-
-  step outcomes as provisional.
+- [x] Continue from audited D211 at tick 175,200. D212 selected
+  `adjust_tax_down` for a seventh consecutive checkpoint under the 2,378-token
+  gate. Coverage rose by 83, collections from 1 to 2, and food stocks by 100;
+  health, population, and food access held, while treasury fell by 53.
+  Entertainment was 0 in the actual state and all 9 branch end states.
+  Independent forecast replay, native replay, and successor audit passed.
+- [ ] Continue from audited D212 at tick 176,000. Maintain food reserves,
+  coverage, and health while recovering population and food access; arrest the
+  deficit. Investigate repeated tax-root choices and persistent zero
+  entertainment. Keep schema, replay, and audit gates; treat single-step
+  outcomes as provisional.
 
 ## Campaign Completion And Optimization
 
