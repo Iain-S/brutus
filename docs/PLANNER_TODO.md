@@ -938,9 +938,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   food access, and coverage held; health rose by 2 and collections by 1, while
   treasury fell by 97. This single result does not establish a general policy
   effect.
-- [ ] Continue from audited D175 at tick 146,400. Prioritize restoring
-  population, food and fountain access, and treasury without relaxing native
-  win conditions; keep the full forecast, schema, replay, and audit gates.
+- [x] Continue from audited D175 at tick 146,400. D176 replayed all 53 roots
+  and delivered `protect_farm_40_engineers` under the 4,492-token gate.
+  Population and food access held, but culture fell by 25; coverage and health
+  rose, while treasury fell by 65. This is a poor single outcome, not evidence
+  of a general policy effect.
+- [ ] Continue from audited D176 at tick 147,200. Investigate the culture drop
+  in native diagnostics while prioritizing culture, population, food and
+  fountain access, and treasury; keep the forecast, schema, replay, and audit
+  gates.
 
 ## Campaign Completion And Optimization
 
