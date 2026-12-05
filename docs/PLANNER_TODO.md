@@ -977,13 +977,18 @@ general model diagnosis or improved campaign play. See results for the full tabl
   15, treasury fell by 164, and health fell by 2. This differs from native-order
   farm-protection selections, but one call cannot establish position bias.
   Independent replay and successor audit passed.
-- [ ] Continue from audited D182 at tick 152,000. Diagnose the shared long-term
-  entertainment collapse across all 51 roots. The only theater (building 73)
-  has zero workers, and only 9 of 75 active houses show entertainment coverage;
-  the city has no available workers and employs 99 against 148 needed. Test a
-  legal mechanism that can staff a venue and improve the 4,800-tick forecast,
-  while tracking food, coverage, health, and treasury. Keep schema, replay, and
-  audit gates; do not infer a stable order effect from one rotated call.
+- [x] Continue from audited D182 at tick 152,000. D183 used native order and
+  selected `add_library_district_0` under the 4,442-token gate. Population,
+  culture, food access, and coverage held; food stocks fell 2,300 to 400,
+  treasury fell by 117, and health fell by 2. Entertainment averaged 0, and all
+  51 long-horizon forecasts still predict 0. Independent replay and successor
+  audit passed.
+- [ ] Continue from audited D183 at tick 152,800. Diagnose the entertainment
+  and workforce collapse while protecting the remaining food stock and service
+  coverage. The only theater (building 73) had zero workers at D181; all 51
+  D183 forecasts still predict entertainment 0. Test a legal mechanism that can
+  staff a venue without worsening food, coverage, health, or treasury. Keep the
+  schema, replay, and audit gates.
 
 ## Campaign Completion And Optimization
 
