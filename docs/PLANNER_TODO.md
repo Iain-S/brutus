@@ -929,7 +929,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   and delivered `expand_housing` under the 5,211-token gate. Population and food
   access held, health rose by 2, but coverage fell by 28 and treasury fell by
   98. This single result does not establish a general policy effect.
-- [ ] Continue from audited D173 at tick 144,800. Prioritize restoring
+- [x] Continue from audited D173 at tick 144,800. D174 replayed all 53 roots
+  and delivered `expand_housing` under the 4,903-token gate. Population and food
+  access held, health rose by 2, while coverage fell by 116 and treasury fell
+  by 94. This single result does not establish a general policy effect.
+- [ ] Continue from audited D174 at tick 145,600. Prioritize restoring
   population, food and fountain access, and treasury without relaxing native
   win conditions; keep the full forecast, schema, replay, and audit gates.
 
