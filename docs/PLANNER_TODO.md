@@ -958,10 +958,16 @@ general model diagnosis or improved campaign play. See results for the full tabl
   Coverage rose by 83 and collections by 4; population and health fell by 2,
   while culture held at 15 and treasury fell by 66. Entertainment averaged 1
   before and after delivery.
-- [ ] Continue from audited D179 at tick 149,600. Seek entertainment and
-  culture recovery while tracking population, food and fountain access, and
-  treasury; consider the repeated farm-protection selections in forecast
-  context. Keep the forecast, schema, replay, and audit gates.
+- [x] Continue from audited D179 at tick 149,600. D180 replayed all 51 roots
+  and delivered `protect_farm_40_prefecture` under the 4,854-token gate.
+  Population fell by 5, culture held at 15, and health fell by 2. Coverage fell
+  150 to 120 and treasury fell by 65. Entertainment still averaged 1 with four
+  entertainment buildings; food stocks dropped 2,200 to 200. Independent
+  replay and successor audit passed.
+- [ ] Continue from audited D180 at tick 150,400. Investigate why four
+  entertainment buildings yield average entertainment 1 and test choices that
+  preserve food stocks while seeking culture recovery. Keep the forecast,
+  schema, replay, and audit gates; track service coverage, health, and treasury.
 
 ## Campaign Completion And Optimization
 

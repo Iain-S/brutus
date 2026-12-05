@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-04. Latest native delivery and model experiment: 2026-12-04.
+Updated: 2026-12-05. Latest native delivery and model experiment: 2026-12-05.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D179 at tick 149,600: population 223, culture 15,
-prosperity 0, favor 0, health 53, food access 49, and fountain access 0.
+latest audited native state is D180 at tick 150,400: population 218, culture 15,
+prosperity 0, favor 0, health 51, food access 49, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -3158,3 +3158,20 @@ paths so they can be located without committing game assets or run output.
 Real-asset `final.png` review remains manual/pending using graphical Julius
 and its screenshot facility. No automatically rendered in-game screenshot
 has been established by these experiments.
+
+D180 continued from audited D179 at tick 149,600. All 51 legal-root forecasts
+and rollback checks passed; the indexed request used 4,854 prompt tokens and
+returned schema-valid `protect_farm_40_prefecture` again. Native delivery of
+800 ticks, independent replay through tick 150,400, and the successor audit
+passed. Population fell 223 to 218 while culture held at 15. Food access held
+at 49 and fountain access at 0. Coverage fell 150 to 120. Food stocks fell
+2,200 to 200, reducing the recorded supply estimate from 19 months to one.
+Treasury fell -1,737 to -1,802; health fell 53 to 51. Entertainment averaged
+1 both before and after delivery despite four entertainment buildings;
+education, health, and religion culture subaverages remained zero. Prosperity
+and favor remain 0. These results do not establish a general policy effect.
+Prepared case:
+`runs/tarraco/2026-12-05/20261205T042226.145614Z_native-order-successor_871dcfd1/case-00/`;
+run: `runs/tarraco/2026-12-05/20261205T042226.145614Z_native-order-successor_871dcfd1/`;
+forecast replay: `runs/tarraco/2026-12-05/20261205T042226.145614Z_native-order-successor_871dcfd1/case-00/forecast-replay.json`;
+successor replay: `runs/tarraco/2026-12-05/20261205T050646.946828Z_native-successor-replay_b1b40293/`.
