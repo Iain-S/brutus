@@ -994,11 +994,17 @@ general model diagnosis or improved campaign play. See results for the full tabl
   to 2,500, coverage held at 117, and health rose by 2; treasury fell by 76.
   Culture held at 15 and entertainment stayed 0 in the actual observation and
   all 53 long-horizon forecasts. Independent replay and successor audit passed.
-- [ ] Continue from audited D185 at tick 154,400. Preserve recovered food
-  reserves, useful coverage, and health while identifying an operational
-  entertainment mechanism. The actual observation and all 53 long-horizon
-  forecasts still show entertainment 0. Keep schema, replay, and audit gates;
-  treat single-step gains as provisional.
+- [x] Continue from audited D185 at tick 154,400. D186 selected
+  `expand_housing` under the 4,630-token gate. Population and coverage held,
+  food stocks rose by 100, health rose by 2, and treasury fell by 103. Fed
+  residents fell by 2; culture stayed 15 and entertainment remained 0 in the
+  actual state and all 52 long-horizon forecasts. Independent replay and
+  successor audit passed.
+- [ ] Continue from audited D186 at tick 155,200. Preserve food reserves and
+  coverage while reversing the decline in fed residents and treasury. Diagnose
+  why entertainment remains 0 in the actual state and all 52 long-horizon
+  forecasts. Keep schema, replay, and audit gates; treat single-step gains as
+  provisional.
 
 ## Campaign Completion And Optimization
 
