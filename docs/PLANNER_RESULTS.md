@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D198 at tick 164,800: population 227, culture 15,
-prosperity 0, favor 1, health 45, food access 79, and fountain access 0.
+latest audited native state is D199 at tick 165,600: population 227, culture 15,
+prosperity 0, favor 1, health 47, food access 79, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -3499,3 +3499,26 @@ prepared case:
 run: `runs/tarraco/2026-12-05/20261205T192830.479195Z_native-order-successor_7a624a08/`;
 forecast replay: `runs/tarraco/2026-12-05/20261205T192830.479195Z_native-order-successor_7a624a08/case-00/forecast-replay.json`;
 successor replay: `runs/tarraco/2026-12-05/20261205T193651.001498Z_native-successor-replay_38c34fa2/`.
+
+
+D199 continued from audited D198 at tick 164,800. The initial controller
+attempt stopped before forecast preparation while the prior Ollama placement
+was still loaded; it made zero model calls and delivered no action. After
+confirming the model had unloaded, a fresh attempt from the same D198 source
+succeeded. All 7 legal-root forecasts and rollback checks passed; the indexed
+request used 2,245 prompt tokens and returned schema-valid
+`landscape_district_2` (candidate index 6). Native delivery of 800 ticks, the
+7-branch forecast replay, independent replay through tick 165,600, and
+successor audit passed. Population held at 227, culture at 15, food access at
+79, and fountain access at 0. Food stocks rose 1,000 to 1,100, coverage held
+at 15, treasury fell -3,568 to -3,671, personal savings rose 23 to 31, and
+health rose 45 to 47. Favor held at 1. Entertainment remained 0 in the actual
+state and all 7 legal-root forecasts at 4,800 ticks. The coverage loss from
+D198 was not recovered; these one-step results do not establish a stable
+policy effect. Failed attempt:
+`runs/tarraco/2026-12-05/20261205T194006.687009Z_native-order-successor_a8a06552/`;
+prepared case:
+`runs/tarraco/2026-12-05/20261205T194138.137476Z_native-order-successor_f44cf17f/case-00/`;
+run: `runs/tarraco/2026-12-05/20261205T194138.137476Z_native-order-successor_f44cf17f/`;
+forecast replay: `runs/tarraco/2026-12-05/20261205T194138.137476Z_native-order-successor_f44cf17f/case-00/forecast-replay.json`;
+successor replay: `runs/tarraco/2026-12-05/20261205T194956.210061Z_native-successor-replay_09b91e75/`.
