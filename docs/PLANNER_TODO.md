@@ -971,13 +971,19 @@ general model diagnosis or improved campaign play. See results for the full tabl
   remained 1 after delivery. At 4,800 ticks, all 51 forecasts predict the
   entertainment average falls to 0, including `wait`. Independent replay and
   successor audit passed.
-- [ ] Continue from audited D181 at tick 151,200. Diagnose the shared long-term
+- [x] Continue from audited D181 at tick 151,200. D182 used decision-rotated
+  candidate order and selected `add_granary_district_2` under the 4,509-token
+  gate. Population, culture, food access, and stocks held; coverage fell 116 to
+  15, treasury fell by 164, and health fell by 2. This differs from native-order
+  farm-protection selections, but one call cannot establish position bias.
+  Independent replay and successor audit passed.
+- [ ] Continue from audited D182 at tick 152,000. Diagnose the shared long-term
   entertainment collapse across all 51 roots. The only theater (building 73)
   has zero workers, and only 9 of 75 active houses show entertainment coverage;
   the city has no available workers and employs 99 against 148 needed. Test a
   legal mechanism that can staff a venue and improve the 4,800-tick forecast,
   while tracking food, coverage, health, and treasury. Keep schema, replay, and
-  audit gates.
+  audit gates; do not infer a stable order effect from one rotated call.
 
 ## Campaign Completion And Optimization
 
