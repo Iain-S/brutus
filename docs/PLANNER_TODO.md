@@ -983,12 +983,18 @@ general model diagnosis or improved campaign play. See results for the full tabl
   treasury fell by 117, and health fell by 2. Entertainment averaged 0, and all
   51 long-horizon forecasts still predict 0. Independent replay and successor
   audit passed.
-- [ ] Continue from audited D183 at tick 152,800. Diagnose the entertainment
-  and workforce collapse while protecting the remaining food stock and service
-  coverage. The only theater (building 73) had zero workers at D181; all 51
-  D183 forecasts still predict entertainment 0. Test a legal mechanism that can
-  staff a venue without worsening food, coverage, health, or treasury. Keep the
-  schema, replay, and audit gates.
+- [x] Continue from audited D183 at tick 152,800. D184 replayed the expanded
+  53-root domain and selected `protect_farm_40_engineers` under the 4,688-token
+  gate. Population rose by 5, coverage by 102, and health by 2; food stocks rose
+  by 100 while treasury fell by 68. Culture held at 15 and entertainment stayed
+  0; all 53 long-horizon forecasts predict 0. Independent replay and successor
+  audit passed.
+- [ ] Continue from audited D184 at tick 153,600. Recover food reserves and
+  health while preserving service coverage, and investigate how to make any
+  entertainment venue operational. All 53 long-horizon forecasts and the actual
+  observation show entertainment 0. Keep schema, replay, and audit gates; track
+  the treasury decline and avoid treating one-step improvements as a stable
+  policy effect.
 
 ## Campaign Completion And Optimization
 
