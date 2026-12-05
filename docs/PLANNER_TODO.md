@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-05. D200 audit and terminal-aware forecasts are recorded in
+Updated: 2026-12-05. D201 audit and terminal-aware forecasts are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1095,10 +1095,18 @@ general model diagnosis or improved campaign play. See results for the full tabl
   by 49. Entertainment remained 0 in the actual state and all 7 long-horizon
   forecasts. Independent forecast replay, native replay, and successor audit
   passed. One checkpoint does not establish sustainable improvement.
-- [ ] Continue from audited D200 at tick 166,400. Sustain food delivery and
-  service coverage while improving the deficit and keeping health stable.
-  Diagnose the small legal-root menu and continued zero entertainment. Keep
-  schema, replay, and audit gates; treat single-step outcomes as provisional.
+- [x] Continue from audited D200 at tick 166,400. D201 selected
+  `adjust_tax_up` again under the 2,258-token gate. Coverage held at 117,
+  yearly collections rose by 4, and health by 2; population fell by 5, favor
+  returned to 0, and treasury fell by 49. Entertainment remained 0 in the
+  actual state and all 7 long-horizon forecasts. Independent forecast replay,
+  native replay, and successor audit passed. Consecutive identical roots do
+  not establish stability.
+- [ ] Continue from audited D201 at tick 167,200. Sustain food delivery,
+  service coverage, and health while preventing population and favor decline
+  and improving the deficit. Diagnose the small legal-root menu and continued
+  zero entertainment. Keep schema, replay, and audit gates; treat single-step
+  outcomes as provisional.
 
 ## Campaign Completion And Optimization
 
