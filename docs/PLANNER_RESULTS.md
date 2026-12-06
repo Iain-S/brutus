@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest verified native delivery: D265; latest terminal attempt: D223.
+Updated: 2026-12-06. Latest verified native delivery: D266; latest terminal attempt: D223.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -4261,3 +4261,7 @@ D264 continued from audited D263 at tick 178,400. Its indexed PydanticAI respons
 
 D265 continued from audited D264 at tick 179,200. Its indexed PydanticAI response passed schema validation and selected `send_lavish_gift`. All 7 legal roots passed the 4,800-tick forecast and independent replay gates. Native delivery completed all 800 ticks; native replay and independent successor audit verified the model binding, trace, endpoint, diagnostics, maps, and resource identity. At tick 180,000, population held at 201, culture at 15, and favor rose 0 to 10. Personal savings fell 213 to 15; treasury fell -4,191 to -4,246. Coverage held at 105, residents with food at 27, food stocks at 2,600, health at 47, and farm workers at 8. Collections remained 0. Native victory remains false. Run:
 `runs/tarraco/2026-12-06/20261206T213143.204007Z_native-order-successor_3f56de19/`; forecast replay: `runs/tarraco/2026-12-06/20261206T213241.605705Z_native-order-forecast-replay_8c42d117/`; native replay: `runs/tarraco/2026-12-06/20261206T214027.292095Z_native-successor-replay_576acbb5/`.
+
+
+D266 continued from audited D265 at tick 180,000. Its indexed PydanticAI response passed schema validation and selected `adjust_tax_up`, raising the tax rate to 1%. All 4 legal roots passed the 4,800-tick forecast and independent replay gates. Native delivery completed all 800 ticks; native replay and independent successor audit verified the model binding, trace, endpoint, diagnostics, maps, and resource identity. At tick 180,800, population held at 201, culture at 15, and favor at 10. Coverage held at 105, residents with food at 27, and maximum house level at 2. Food stocks fell 2,600 to 2,300 and health 47 to 39; farm workers rose 8 to 10. Collections remained 0 and treasury fell -4,246 to -4,301. Native victory remains false. Run:
+`runs/tarraco/2026-12-06/20261206T214527.814717Z_native-order-successor_c2c7b06c/`; forecast replay: `runs/tarraco/2026-12-06/20261206T214622.044073Z_native-order-forecast-replay_09418b0b/`; native replay: `runs/tarraco/2026-12-06/20261206T215120.717754Z_native-successor-replay_19948b3f/`.
