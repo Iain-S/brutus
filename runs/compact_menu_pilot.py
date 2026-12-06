@@ -50,7 +50,7 @@ SYSTEM=("Choose one listed legal root to pursue native Tarraco victory in minimu
         "Each root series maps a field to three absolute values aligned with charged_horizon_ticks. "
         "Start from wait_outcomes at each horizon and overwrite only non-null series entries. "
         "Null entries and omitted fields inherit that horizon's wait value, not zero. Never add an override. "
-        "terminal_outcomes lists roots that reached native victory or defeat before 4800 ticks; their observed terminal state is held at later horizons. "
+        "terminal_outcomes lists roots that reached native victory, native defeat, or the Gym bankruptcy stop before 4800 ticks; each outcome is labeled distinctly and its observed state is held at later horizons. "
         "Every legal root and original macro attribute is retained; this is lossless encoding, not a score. "
         "Net treasury outlay includes simulation changes and is not a pure construction-price quote.")
 
@@ -160,7 +160,8 @@ def prepare_case(env,obs,mission,case,decision_id,total_ticks,log):
                     after,result,term,trunc=execute(env,candidate,after,4800,on_step=on_step)
                     record["status"]=result["status"]
                     if term or trunc or result["status"]!="completed":
-                        terminal.classify_forecast_end(record["ticks"],4800,result["status"],bool(term),bool(trunc))
+                        message=result["steps"][-1]["message"] if result["steps"] else None
+                        terminal.classify_forecast_end(record["ticks"],4800,result["status"],bool(term),bool(trunc),message)
                     if not term and not trunc and result["status"]=="completed":
                         if record["ticks"]>800: raise ValueError("Root exceeds first checkpoint")
                         for target in range(800,4801,800):
@@ -170,9 +171,12 @@ def prepare_case(env,obs,mission,case,decision_id,total_ticks,log):
                                 wait=Candidate("preview_idle",[(A.NONE,0,0)]*remaining,fingerprint(env,after),{})
                                 after,result,term,trunc=execute(env,wait,after,remaining,on_step=on_step)
                                 record["status"]=result["status"]
-                            terminal.classify_forecast_end(record["ticks"],target,result["status"],bool(term),bool(trunc))
+                            message=result["steps"][-1]["message"] if result["steps"] else None
+                            terminal.classify_forecast_end(record["ticks"],target,result["status"],bool(term),bool(trunc),message)
                             if term:
                                 endpoint=native.state(env,after,record["ticks"],result["status"])
+                                if result["status"]=="bankrupt" and endpoint["forecast"]["treasury"]>=-5000:
+                                    raise ValueError("Bankruptcy endpoint did not cross the Gym treasury threshold")
                                 if record["ticks"]%800==0:protocol.write_json(folder/f"checkpoint-{record['ticks']:05d}.json",endpoint)
                                 protocol.write_json(folder/"terminal.json",endpoint)
                                 break

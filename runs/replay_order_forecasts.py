@@ -187,7 +187,7 @@ def run(case,data,library):
                     current['ticks']=tick
                     obs=step_record(env,expected,tick,log)
                     if expected['terminated'] or expected['truncated']:
-                        terminal.classify_forecast_end(tick,4800,branch['status'],expected['terminated'],expected['truncated'])
+                        terminal.classify_forecast_end(tick,4800,branch['status'],expected['terminated'],expected['truncated'],expected['message'])
                         if tick%800==0:
                             actual=native.state(env,obs,tick,branch['status'])
                             protocol.write_json(child/f'checkpoint-{tick:05d}.json',actual)
@@ -204,12 +204,19 @@ def run(case,data,library):
                         current['checkpoints']+=1
                         current['checkpoint_files'].append(f'branch-{index:02d}/checkpoint-{tick:05d}.json')
             terminal.classify_forecast_end(len(forecast),4800,branch['status'],
-                bool(forecast[-1]['terminated']),bool(forecast[-1]['truncated']))
+                bool(forecast[-1]['terminated']),bool(forecast[-1]['truncated']),forecast[-1]['message'])
             if branch['status'] in terminal.TERMINAL_STATUSES:
                 victory=env.get_victory_state()
-                observed_status='won' if victory==1 else 'lost' if victory==-1 else None
-                if observed_status!=branch['status']:
-                    raise ValueError('Replay native victory state differs from terminal status')
+                if branch['status'] in ('won','lost'):
+                    observed_status='won' if victory==1 else 'lost' if victory==-1 else None
+                    if observed_status!=branch['status']:
+                        raise ValueError('Replay native victory state differs from terminal status')
+                elif branch['status']=='bankrupt':
+                    endpoint_state=native.state(env,obs,len(forecast),'bankrupt')
+                    if (victory!=0 or forecast[-1]['message']!=terminal.BANKRUPTCY_MESSAGE
+                            or not forecast[-1]['terminated'] or forecast[-1]['truncated']
+                            or endpoint_state['forecast']['treasury']>=-5000):
+                        raise ValueError('Replay Gym bankruptcy evidence differs from terminal status')
                 endpoint=native.state(env,obs,len(forecast),branch['status'])
                 if endpoint!=native.read(case/directory/'terminal.json'):
                     raise ValueError('Native terminal endpoint differs')

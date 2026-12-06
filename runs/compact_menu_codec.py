@@ -17,7 +17,7 @@ def structure(table,compact=False):
         outcomes=table['terminal_outcomes']
         require(type(outcomes) is list,'Invalid terminal outcome table')
         require(all(type(row) is dict and set(row)=={'id','ticks','status'} and type(row['id']) is str
-                    and type(row['ticks']) is int and row['ticks']>0 and row['status'] in ('won','lost')
+                    and type(row['ticks']) is int and row['ticks']>0 and row['status'] in ('won','lost','bankrupt')
                     for row in outcomes),'Malformed terminal outcome')
     require(table['charged_horizon_ticks']==[800,1600,4800] and table['native_ticks_per_month']==800,'Wrong horizons')
     fields=table['field_names']; require(type(fields) is dict and len(fields)==23,'Wrong field legend')

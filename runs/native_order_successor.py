@@ -52,7 +52,7 @@ INDEX_SYSTEM=(
     'marks macro_fields[i], and values follow set-bit order. Each series row is [field_index,dh1,dh2,dh3], '
     'deltas from the wait value at charged_horizon_ticks; add each delta to its matching wait vector value. '
     'Null inherits the wait value. Root array order defines '
-    'terminal_outcomes records any root that reached native victory or defeat before 4800 ticks; its terminal metrics carry forward at later horizons. '
+    'terminal_outcomes records any root that reached native victory, native defeat, or the Gym bankruptcy stop before 4800 ticks; each is labeled distinctly and its observed metrics carry forward at later horizons. '
     'candidate_index and the host maps it to that exact fresh legal root. All native facts are retained. Net '
     'treasury outlay includes simulation changes, not just construction cost. Reply only with schema JSON '
     'candidate_index; no rationale or numerical claims.'

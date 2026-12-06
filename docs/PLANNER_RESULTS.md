@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest native delivery: 2026-12-06; latest model decision: D217.
+Updated: 2026-12-06. Latest native delivery and model decision: D218.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,7 +27,7 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D217 at tick 180,000: population 185, culture 15,
+latest audited native state is D218 at tick 180,800: population 185, culture 15,
 prosperity 0, favor 0, health 50, food access 52, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
@@ -3854,3 +3854,21 @@ correctly rejected this wrapper-level bankruptcy under its current rule that
 only native wins or losses may end a forecast early. D218 made no model call and
 delivered no policy ticks; the actual campaign remains at the audited D217
 state. Run archive: `runs/tarraco/2026-12-06/20261206T002754.046993Z_native-order-successor_1dc99eac/`.
+
+
+After making the Gym bankruptcy endpoint explicit, D218 was retried from the
+unchanged D217 state. All 8 legal-root forecasts and rollback checks passed;
+the indexed menu used 2,424 prompt tokens and returned schema-valid
+`adjust_wages_down`. Two roots (`landscape_district_2` and
+`landscape_district_3`) were labeled `bankrupt` at tick 184,642, with the exact
+Gym bridge bankruptcy message and treasury -5,003; native victory state stayed
+0. Independent forecast replay and audit verified both outcomes. Native
+delivery of 800 ticks and replay through tick 180,800 passed. Population held
+at 185, culture at 15, food access at 52, coverage at 98, and health at 50.
+Food stocks fell 2,000 to 1,300, personal savings rose 175 to 183, treasury
+fell -4,610 to -4,665, and yearly collections held at 2. Fountain access and
+favor remained 0. Making bankruptcy visible did not produce a durable recovery
+choice: the model repeated the wage reduction and the deficit continued. Run:
+`runs/tarraco/2026-12-06/20261206T003905.461942Z_native-order-successor_dd652328/`;
+forecast receipt: `runs/tarraco/2026-12-06/20261206T003905.461942Z_native-order-successor_dd652328/case-00/forecast-replay.json`;
+successor replay: `runs/tarraco/2026-12-06/20261206T005543.949689Z_native-successor-replay_25f69d1b/`.

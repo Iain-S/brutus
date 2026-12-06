@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-06. D218 forecast rejection and D217 audit are recorded in
+Updated: 2026-12-06. D218 bankruptcy forecasts and audit are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1206,13 +1206,20 @@ general model diagnosis or improved campaign play. See results for the full tabl
   Ollama alias; after clearing it, the decision passed forecast replay, native
   replay, and independent audit. The short-term improvement in food stocks is
   not yet sustained evidence.
-- [ ] Resolve the forecast contract for Gym-wrapper bankruptcy. D218
-  `landscape_district_2` terminated at tick 184,642 with treasury below
-  -5,000, but native `victory_state` remained 0; the current gate rejected
-  status `terminated` because it accepts only native `won` or `lost`. No model
-  call or policy delivery occurred. Decide how this wrapper-level loss should
-  be represented in branch evidence before retrying from the unchanged D217
-  state at tick 180,000.
+- [x] Represent Gym-wrapper bankruptcy as a distinct `bankrupt` forecast
+  outcome, separate from native `won` and `lost`. Require the exact bridge
+  message, replay the terminal tick, and verify treasury below -5,000 in both
+  replay and audit evidence. The first D218 attempt exposed the missing status;
+  the retry retained both bankruptcy branches in the model menu.
+- [x] Continue from audited D217 at tick 180,000. D218 selected
+  `adjust_wages_down` under the 2,424-token gate. Two housing roots forecast
+  bankruptcy at tick 184,642; the selected 800-tick delivery held population,
+  food access, coverage, and health, but stocks fell by 700 and treasury by 55.
+  Independent forecast replay, native replay, and successor audit passed.
+- [ ] Continue from audited D218 at tick 180,800. Avoid bankruptcy while
+  improving collections and limiting the deficit; preserve food supply,
+  population, coverage, and health. Keep single-step outcomes provisional and
+  retain the existing schema, replay, and audit gates.
 
 ## Campaign Completion And Optimization
 

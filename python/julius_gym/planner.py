@@ -12,6 +12,8 @@ from .diagnostics import food_summary, food_totals, water_summary, housing_summa
 from .housing import garden_plan
 from .water import water_plan
 
+BANKRUPTCY_MESSAGE = "Bankruptcy - treasury too low"
+
 
 def fingerprint(env, observation):
     digest = hashlib.sha256(json.dumps({k: int(v.item()) for k, v in observation.items()},
@@ -55,7 +57,9 @@ def execute(env, candidate, observation, budget, on_step=None):
     else:
         failed = False
     victory = env.get_victory_state() if terminated else 0
-    status = ("won" if victory == 1 else "lost" if victory == -1 else "failed" if failed
+    bankruptcy = (terminated and victory == 0 and records
+                  and records[-1].get("message") == BANKRUPTCY_MESSAGE)
+    status = ("won" if victory == 1 else "lost" if victory == -1 else "bankrupt" if bankruptcy else "failed" if failed
               else "terminated" if terminated else "truncated" if truncated
               else "completed" if len(records) == len(candidate.actions) else "budget_exhausted")
     return observation, {"candidate_id": candidate.id, "status": status, "steps": records}, terminated, truncated

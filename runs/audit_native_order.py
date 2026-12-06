@@ -128,6 +128,12 @@ def verify_forecast_receipt(case,receipt):
         assert record['prefix_ticks']==len(prefix) and record['ticks']==branch['ticks'] and record['checkpoints']==len(p.terminal.checkpoint_ticks(branch['ticks']))
         assert rows(replay/record['prefix_journal'])==prefix
         assert rows(replay/record['forecast_journal'])==rows(case/branch['directory']/'actions.jsonl')
+        if branch.get('status')=='bankrupt':
+            trace=rows(case/branch['directory']/'actions.jsonl');endpoint=read(case/branch['directory']/'terminal.json')
+            assert trace[-1]['terminated'] is True and trace[-1]['truncated'] is False
+            assert trace[-1]['message']==p.terminal.BANKRUPTCY_MESSAGE
+            assert endpoint['ticks']==branch['ticks'] and endpoint['status']=='bankrupt'
+            assert endpoint['forecast']['treasury'] < -5000
         assert read(replay/own/'base.json')==base
         verify_maps(replay/own/'base.maps.npz',base['map_sha256'])
         expected_files=[own+f'/checkpoint-{tick:05d}.json' for tick in p.terminal.checkpoint_ticks(branch['ticks'])]

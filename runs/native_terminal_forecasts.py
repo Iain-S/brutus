@@ -1,7 +1,8 @@
 """Shared validation and lookup rules for native terminal forecast branches."""
 
 
-TERMINAL_STATUSES = frozenset(("won", "lost"))
+TERMINAL_STATUSES = frozenset(("won", "lost", "bankrupt"))
+BANKRUPTCY_MESSAGE = "Bankruptcy - treasury too low"
 CHECKPOINT_INTERVAL = 800
 
 
@@ -13,21 +14,24 @@ def checkpoint_ticks(ticks):
     return tuple(range(CHECKPOINT_INTERVAL, last + 1, CHECKPOINT_INTERVAL))
 
 
-def classify_forecast_end(ticks, horizon, status, terminated, truncated):
+def classify_forecast_end(ticks, horizon, status, terminated, truncated, terminal_message=None):
     """Return ``completed`` or ``terminal`` for a valid forecast endpoint.
 
-    A native win or loss may stop before the common maximum horizon. Every
-    other short or interrupted forecast remains invalid.
+    A native win/loss or explicitly identified Gym bankruptcy may stop before
+    the common maximum horizon. Every other short or interrupted forecast is
+    invalid.
     """
     if (type(ticks) is not int or type(horizon) is not int or horizon <= 0
             or ticks <= 0 or ticks > horizon or type(status) is not str
             or type(terminated) is not bool or type(truncated) is not bool):
         raise ValueError("Malformed forecast endpoint")
     if truncated:
-        raise ValueError("Truncated forecast is not a native terminal outcome")
+        raise ValueError("Truncated forecast is not a terminal outcome")
     if terminated:
         if status not in TERMINAL_STATUSES:
-            raise ValueError("Only native victory or defeat is a valid early endpoint")
+            raise ValueError("Unrecognized early forecast endpoint")
+        if status == "bankrupt" and terminal_message != BANKRUPTCY_MESSAGE:
+            raise ValueError("Bankruptcy endpoint lacks the exact Gym bridge message")
         return "terminal"
     if ticks != horizon or status != "completed":
         raise ValueError("Nonterminal forecast ended before the shared horizon")
