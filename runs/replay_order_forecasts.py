@@ -177,9 +177,16 @@ def run(case,data,library):
             if actual_base!=base:raise ValueError('Full prefix base/six diagnostics/maps differ')
             directory=branch['directory'];forecast=read_rows(case/directory/'actions.jsonl')
             planned=roots[branch['candidate_id']]
-            if (len(forecast)!=branch['ticks'] or not 1<=len(planned)<=800
-                    or [r['action'] for r in forecast[:len(planned)]]!=planned
-                    or any(r['action']!=[0,0,0] for r in forecast[len(planned):])):
+            forecast_actions=[r['action'] for r in forecast]
+            shared_length=min(len(forecast_actions),len(planned))
+            planned_prefix_matches=(forecast_actions[:shared_length]==planned[:shared_length])
+            ended_inside_root=(len(forecast_actions)<len(planned)
+                               and branch.get('status') in terminal.TERMINAL_STATUSES)
+            idle_suffix=forecast_actions[len(planned):]
+            if (len(forecast)!=branch['ticks'] or not 1<=len(planned)<=800 or not forecast_actions
+                    or not planned_prefix_matches
+                    or (len(forecast_actions)<len(planned) and not ended_inside_root)
+                    or any(action!=[0,0,0] for action in idle_suffix)):
                 raise ValueError('Forecast trace does not equal declared root then idle')
             phase='forecast'
             with (child/'forecast.actual.jsonl').open('w',encoding='utf-8') as log:
