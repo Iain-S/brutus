@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest verified native delivery: D229; latest terminal attempt: D223.
+Updated: 2026-12-06. Latest verified native delivery: D230; latest terminal attempt: D223.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D229 at tick 151,200: population 218, culture 15,
-prosperity 0, favor 0, health 49, food access 49, and fountain access 0.
+latest audited native state is D230 at tick 152,000: population 218, culture 15,
+prosperity 0, favor 0, health 47, food access 47, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -4052,3 +4052,18 @@ remains false. Run:
 `runs/tarraco/2026-12-06/20261206T065255.769282Z_native-order-successor_914e1da5/`;
 forecast replay: `runs/tarraco/2026-12-06/20261206T065456.574437Z_native-order-forecast-replay_2b7b9bad/`;
 native replay: `runs/tarraco/2026-12-06/20261206T073711.664347Z_native-successor-replay_cc76013b/`.
+
+
+D230 continued from audited D229 at tick 151,200. Its indexed PydanticAI
+response passed schema validation (4,659 prompt tokens) and selected
+`protect_farm_40_prefecture`. All 51 legal roots passed the 4,800-tick forecast
+and independent replay gates. Native delivery completed all 800 ticks; native
+replay and independent successor audit verified the model binding, trace,
+endpoint, diagnostics, maps, and resource identity. At tick 152,000, population
+held at 218 and culture at 15. Food stocks held at 2,300, while fed residents
+fell 49 to 47 and coverage fell sharply 116 to 15. Health fell 49 to 47,
+treasury -1,951 to -2,019, and collections rose 22 to 23; savings rose 132 to
+140. Native victory remains false. Run:
+`runs/tarraco/2026-12-06/20261206T074235.182025Z_native-order-successor_11d69fe8/`;
+forecast replay: `runs/tarraco/2026-12-06/20261206T074434.818388Z_native-order-forecast-replay_b0236f69/`;
+native replay: `runs/tarraco/2026-12-06/20261206T082753.716345Z_native-successor-replay_9adc697f/`.
