@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest native planner attempt: D223 ended at the audited Gym bankruptcy stop.
+Updated: 2026-12-06. Latest verified native delivery: D224; latest terminal attempt: D223.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -3954,3 +3954,22 @@ from a separate solvent, audited Tarraco state. Run:
 `runs/tarraco/2026-12-06/20261206T021824.351015Z_native-order-successor_56377a2e/`;
 forecast replay: `runs/tarraco/2026-12-06/20261206T021058.000222Z_native-order-forecast-replay_59a5e776/`;
 native replay: `runs/tarraco/2026-12-06/20261206T022140.968786Z_native-successor-replay_6a4da79e/`.
+
+
+D224 branched from independently audited D176 at tick 146,400, a more solvent
+checkpoint with population 225, culture 40, and treasury -1,474. The indexed
+PydanticAI response passed its candidate-index schema (4,504 prompt tokens) and
+selected `expand_housing`; independent forecast replay verified all 53 legal
+roots through 4,800 ticks before dispatch. Native delivery completed all 800
+ticks. Independent replay and successor audit verified the response binding,
+trace, endpoint, diagnostics, and maps. At tick 147,200, population remained
+225, culture was 15, coverage rose 36 to 81, food access held at 49, health rose
+49 to 51, treasury fell to -1,573, food stocks rose to 2,200, yearly
+collections rose 6 to 7, and savings rose to 92. The culture decline is a real
+tradeoff despite better coverage. At the selected root's 4,800-tick forecast,
+population was 218, culture 15, coverage 116, treasury -1,743, health 49, and
+yearly collections 22; native victory remained false. This is a verified
+coverage and revenue improvement over the forecast interval, not a campaign
+win. Run: `runs/tarraco/2026-12-06/20261206T023811.971286Z_native-order-successor_f1ea62c8/`;
+forecast replay: `runs/tarraco/2026-12-06/20261206T024015.197351Z_native-order-forecast-replay_e730efac/`;
+native replay: `runs/tarraco/2026-12-06/20261206T032515.761183Z_native-successor-replay_5f18ebb2/`.

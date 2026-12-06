@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-06. D223 terminal bankruptcy and independent audit are recorded in
+Updated: 2026-12-06. D223 bankruptcy and the D224 audited continuation are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1242,10 +1242,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   bankruptcy stop after 642 ticks. Native replay and the partial-terminal
   successor audit verified the trace and treasury -5,036. No 800-tick decision
   completed, so this episode is terminal.
-- [ ] Start a separate peaceful Tarraco trajectory from a solvent, audited
-  campaign state. Preserve the indexed schema, complete legal-root forecasts,
-  native replay, and independent audit; track treasury and collections as
-  explicit constraints before accepting a decision.
+- [x] Branch from an earlier solvent, audited Tarraco checkpoint. D224
+  continued from tick 146,400 with population 225, culture 40, and treasury
+  -1,474; `expand_housing` raised coverage 36 to 81 over 800 native ticks,
+  while culture fell to 15. All 53 legal-root forecasts were independently
+  replayed; native successor replay and audit passed.
+- [ ] Continue from audited D224 at tick 147,200. Preserve treasury headroom
+  and food access while recovering culture and building effective service
+  coverage; require complete forecasts, native replay, and independent audit
+  before accepting the next bounded decision.
 
 ## Campaign Completion And Optimization
 
