@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest native delivery and model decision: D219.
+Updated: 2026-12-06. Latest native delivery and model decision: D220.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D219 at tick 181,600: population 185, culture 15,
-prosperity 0, favor 0, health 50, food access 52, and fountain access 0.
+latest audited native state is D220 at tick 182,400: population 187, culture 15,
+prosperity 0, favor 0, health 50, food access 53, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -3888,3 +3888,21 @@ so these shorter forecasts do not establish that a viable recovery remains.
 Run: `runs/tarraco/2026-12-06/20261206T010052.912469Z_native-order-successor_cc618f90/`;
 forecast receipt: `runs/tarraco/2026-12-06/20261206T010052.912469Z_native-order-successor_cc618f90/case-00/forecast-replay.json`;
 successor replay: `runs/tarraco/2026-12-06/20261206T011108.888134Z_native-successor-replay_3ac8f46d/`.
+
+
+D220 continued from audited D219 at tick 181,600. The indexed menu used 2,470
+prompt tokens and returned schema-valid `adjust_wages_down` for a fifth
+consecutive checkpoint. All 8 full-horizon roots reached the explicit Gym
+bankruptcy stop: seven at tick 183,842 and the selected wage-reduction root at
+tick 184,642. The model selected the root with the longest forecasted
+pre-bankruptcy interval; this is limited survival evidence, not recovery. Native
+delivery of 800 ticks, independent forecast replay, replay through tick 182,400,
+and successor audit passed. Population rose 185 to 187 and food access rose 52
+to 53, but coverage fell 50 to 15, yearly collections fell 2 to 0, and treasury
+fell -4,720 to -4,775. Food stocks rose 1,400 to 1,500, personal savings rose
+191 to 199, and health held at 50. Fountain access and favor remained 0. One
+initial run stopped before forecasting because the D219 model alias was still
+loaded; after unload, the retry completed. Run:
+`runs/tarraco/2026-12-06/20261206T011559.113221Z_native-order-successor_b478d50f/`;
+forecast receipt: `runs/tarraco/2026-12-06/20261206T011559.113221Z_native-order-successor_b478d50f/case-00/forecast-replay.json`;
+successor replay: `runs/tarraco/2026-12-06/20261206T012541.803889Z_native-successor-replay_a5b13be7/`.

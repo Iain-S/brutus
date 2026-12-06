@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-06. D219 bankruptcy forecasts and audit are recorded in
+Updated: 2026-12-06. D220 bankruptcy forecasts and audit are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1221,11 +1221,16 @@ general model diagnosis or improved campaign play. See results for the full tabl
   bankruptcy at tick 184,642; the delivered 800 ticks held population, food
   access, and health but coverage fell by 48. Stocks rose by 100 and treasury
   fell by 55. Forecast replay, native replay, and successor audit passed.
-- [ ] Continue from audited D219 at tick 181,600. Every full-horizon root now
-  forecasts bankruptcy, so preserve the verified simulation rules and
-  investigate whether any legal short-horizon action can avert the stop while
-  recovering coverage, food supply, and collections. Keep schema, replay, and
-  audit gates; do not claim recovery from a single step.
+- [x] Continue from audited D219 at tick 181,600. D220 again selected
+  `adjust_wages_down`; seven other roots forecast bankruptcy at tick 183,842,
+  while this root reached the same stop at tick 184,642. Delivery raised
+  population by 2 and food access by 1, but coverage fell by 35, collections
+  fell to 0, and treasury fell by 55. Stocks rose by 100; replay and audit
+  passed. This extends forecasted survival without demonstrating recovery.
+- [ ] Continue from audited D220 at tick 182,400 while the native episode is
+  active. Find a legal choice that can restore coverage and collections or
+  extend solvency without losing population, food access, or health. Preserve
+  the exact bankruptcy evidence and all schema, replay, and audit gates.
 
 ## Campaign Completion And Optimization
 
