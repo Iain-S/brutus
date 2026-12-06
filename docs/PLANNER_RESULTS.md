@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest native delivery and model decision: D218.
+Updated: 2026-12-06. Latest native delivery and model decision: D219.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,7 +27,7 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D218 at tick 180,800: population 185, culture 15,
+latest audited native state is D219 at tick 181,600: population 185, culture 15,
 prosperity 0, favor 0, health 50, food access 52, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
@@ -3872,3 +3872,19 @@ choice: the model repeated the wage reduction and the deficit continued. Run:
 `runs/tarraco/2026-12-06/20261206T003905.461942Z_native-order-successor_dd652328/`;
 forecast receipt: `runs/tarraco/2026-12-06/20261206T003905.461942Z_native-order-successor_dd652328/case-00/forecast-replay.json`;
 successor replay: `runs/tarraco/2026-12-06/20261206T005543.949689Z_native-successor-replay_25f69d1b/`.
+
+
+D219 continued from audited D218 at tick 180,800. All 8 roots terminated in
+Gym bankruptcy within the 4,800-tick forecast horizon at tick 184,642, with
+treasury -5,003; each terminal message, state, and forecast replay was verified.
+The indexed menu used 2,470 prompt tokens and returned schema-valid
+`adjust_wages_down`. Native delivery of 800 ticks, independent forecast replay,
+replay through tick 181,600, and successor audit passed. Population held at
+185, culture at 15, food access at 52, and health at 50, while coverage fell
+98 to 50. Food stocks rose 1,300 to 1,400, personal savings rose 183 to 191,
+treasury fell -4,665 to -4,720, and yearly collections held at 2. Fountain
+access and favor remained 0. Every 4,800-tick option now forecasts bankruptcy,
+so these shorter forecasts do not establish that a viable recovery remains.
+Run: `runs/tarraco/2026-12-06/20261206T010052.912469Z_native-order-successor_cc618f90/`;
+forecast receipt: `runs/tarraco/2026-12-06/20261206T010052.912469Z_native-order-successor_cc618f90/case-00/forecast-replay.json`;
+successor replay: `runs/tarraco/2026-12-06/20261206T011108.888134Z_native-successor-replay_3ac8f46d/`.
