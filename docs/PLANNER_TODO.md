@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-06. D217 audit and terminal-aware forecasts are recorded in
+Updated: 2026-12-06. D218 forecast rejection and D217 audit are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1206,10 +1206,13 @@ general model diagnosis or improved campaign play. See results for the full tabl
   Ollama alias; after clearing it, the decision passed forecast replay, native
   replay, and independent audit. The short-term improvement in food stocks is
   not yet sustained evidence.
-- [ ] Continue from audited D217 at tick 180,000. Seek sustained food supply
-  and improved collections while limiting the deficit and preserving
-  population, food access, coverage, and health. Keep the established schema,
-  replay, and audit gates; treat single-step outcomes as provisional.
+- [ ] Resolve the forecast contract for Gym-wrapper bankruptcy. D218
+  `landscape_district_2` terminated at tick 184,642 with treasury below
+  -5,000, but native `victory_state` remained 0; the current gate rejected
+  status `terminated` because it accepts only native `won` or `lost`. No model
+  call or policy delivery occurred. Decide how this wrapper-level loss should
+  be represented in branch evidence before retrying from the unchanged D217
+  state at tick 180,000.
 
 ## Campaign Completion And Optimization
 

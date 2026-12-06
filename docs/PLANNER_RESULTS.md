@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest native delivery and model experiment: 2026-12-06.
+Updated: 2026-12-06. Latest native delivery: 2026-12-06; latest model decision: D217.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -3842,3 +3842,15 @@ the stale tag, D217 completed and passed all gates. Prepared case:
 run: `runs/tarraco/2026-12-06/20261206T001111.971675Z_native-order-successor_43fcee75/`;
 forecast replay: `runs/tarraco/2026-12-06/20261206T001111.971675Z_native-order-successor_43fcee75/case-00/forecast-replay.json`;
 successor replay: `runs/tarraco/2026-12-06/20261206T002144.843995Z_native-successor-replay_3841a773/`.
+
+
+D218 attempted to continue from D217 at tick 180,000, but stopped during the
+first forecast branch before model inference. The `landscape_district_2` branch
+reached tick 184,642 and the C Gym bridge terminated with `Bankruptcy -
+treasury too low` after treasury crossed -5,000. The Gym wrapper reported
+`terminated=true`, while native `victory_state` remained 0, so the planner
+status was `terminated` rather than `won` or `lost`. The terminal-forecast gate
+correctly rejected this wrapper-level bankruptcy under its current rule that
+only native wins or losses may end a forecast early. D218 made no model call and
+delivered no policy ticks; the actual campaign remains at the audited D217
+state. Run archive: `runs/tarraco/2026-12-06/20261206T002754.046993Z_native-order-successor_1dc99eac/`.
