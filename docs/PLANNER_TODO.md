@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-06. D223 bankruptcy and the D224-D262 audited continuation are recorded in
+Updated: 2026-12-06. D223 bankruptcy and the D224-D263 audited continuation are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1348,7 +1348,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   `landscape_district_2`; all 7 forecasts, native replay, and independent audit
   passed. At tick 177,600 the maximum house level rose to 2, but coverage fell
   to 10; food access held at 27, stocks fell to 2,100, and health to 45.
-- [ ] Continue from audited D262 at tick 177,600. Track coverage, food access,
+- [x] Continue from audited D262 at tick 177,600. D263 selected
+  `landscape_district_2` again; all 7 forecasts, native replay, and independent
+  audit passed. At tick 178,400 population held at 201 and maximum house level
+  at 2; coverage rose to 20 and stocks to 2,500 while health fell to 43.
+- [ ] Continue from audited D263 at tick 178,400. Track coverage, food access,
   housing, staffing, health, victory measures and finances separately; require
   the full forecast, native replay, and independent audit gates.
 
