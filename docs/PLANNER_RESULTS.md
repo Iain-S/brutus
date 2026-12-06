@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest verified native delivery: D236; latest terminal attempt: D223.
+Updated: 2026-12-06. Latest verified native delivery: D237; latest terminal attempt: D223.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -4145,3 +4145,7 @@ native replay: `runs/tarraco/2026-12-06/20261206T123809.139055Z_native-successor
 
 D236 continued from audited D235 at tick 156,000. Its indexed PydanticAI response passed schema validation (4,463 prompt tokens) and selected `expand_housing`. All 53 legal roots passed the 4,800-tick forecast and independent replay gates. Native delivery completed all 800 ticks; native replay and independent successor audit verified the model binding, trace, endpoint, diagnostics, maps, and resource identity. At tick 156,800, population held at 225, food access at 47, and culture at 15. Health rose 53 to 55; food stocks fell 2,600 to 700, coverage fell 84 to 15, and treasury -2,473 to -2,581. Yearly collections remained 9 and savings rose 180 to 188. Native victory remains false. Run:
 `runs/tarraco/2026-12-06/20261206T124321.391718Z_native-order-successor_75aedbe9/`; forecast replay: `runs/tarraco/2026-12-06/20261206T124524.354213Z_native-order-forecast-replay_07f84595/`; native replay: `runs/tarraco/2026-12-06/20261206T133139.284511Z_native-successor-replay_82403b94/`.
+
+
+D237 continued from audited D236 at tick 156,800. Its indexed PydanticAI response passed schema validation and selected `expand_housing`. All 53 legal roots passed the 4,800-tick forecast and independent replay gates. Native delivery completed all 800 ticks; native replay and independent successor audit verified the model binding, trace, endpoint, diagnostics, maps, and resource identity. At tick 157,600, population held at 225, food access at 47, and culture at 15. Health rose 55 to 57; food stocks rose 700 to 2,700 and coverage rose 15 to 60. Treasury fell -2,581 to -2,665; yearly collections remained 9 and savings rose 188 to 196. Native victory remains false. Run:
+`runs/tarraco/2026-12-06/20261206T133951.092427Z_native-order-successor_f429f92a/`; forecast replay: `runs/tarraco/2026-12-06/20261206T134153.676710Z_native-order-forecast-replay_075672dd/`; native replay: `runs/tarraco/2026-12-06/20261206T142827.921317Z_native-successor-replay_958df53e/`.
