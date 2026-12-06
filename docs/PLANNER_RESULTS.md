@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest verified native delivery: D233; latest terminal attempt: D223.
+Updated: 2026-12-06. Latest verified native delivery: D234; latest terminal attempt: D223.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D233 at tick 154,400: population 225, culture 15,
-prosperity 0, favor 0, health 49, food access 47, and fountain access 0.
+latest audited native state is D234 at tick 155,200: population 225, culture 15,
+prosperity 0, favor 0, health 51, food access 47, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -4112,3 +4112,17 @@ native victory remains false. Run:
 `runs/tarraco/2026-12-06/20261206T101409.581374Z_native-order-successor_32f6115e/`;
 forecast replay: `runs/tarraco/2026-12-06/20261206T101611.483652Z_native-order-forecast-replay_cf7ff749/`;
 native replay: `runs/tarraco/2026-12-06/20261206T105920.083825Z_native-successor-replay_a35fcdaa/`.
+
+
+D234 continued from audited D233 at tick 154,400. Its indexed PydanticAI
+response passed schema validation (4,411 prompt tokens) and selected
+`expand_housing`. All 49 legal roots passed the 4,800-tick forecast and
+independent replay gates. Native delivery completed all 800 ticks; native
+replay and independent successor audit verified the model binding, trace,
+endpoint, diagnostics, maps, and resource identity. At tick 155,200, population
+held at 225, coverage at 117, and food access at 47. Health rose 49 to 51, food
+stocks 2,500 to 2,600, collections 3 to 6, and savings 164 to 172. Treasury
+fell -2,224 to -2,325; culture remained 15. Native victory remains false. Run:
+`runs/tarraco/2026-12-06/20261206T110429.655756Z_native-order-successor_ecaeea2c/`;
+forecast replay: `runs/tarraco/2026-12-06/20261206T110627.114984Z_native-order-forecast-replay_c9a8aa85/`;
+native replay: `runs/tarraco/2026-12-06/20261206T114850.644099Z_native-successor-replay_72c04e9c/`.
