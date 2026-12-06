@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest verified native delivery: D225; latest terminal attempt: D223.
+Updated: 2026-12-06. Latest verified native delivery: D226; latest terminal attempt: D223.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -3990,3 +3990,19 @@ remains false. Run:
 `runs/tarraco/2026-12-06/20261206T033537.291535Z_native-order-successor_a17b0301/`;
 forecast replay: `runs/tarraco/2026-12-06/20261206T033752.719440Z_native-order-forecast-replay_51ff396a/`;
 native replay: `runs/tarraco/2026-12-06/20261206T041953.976797Z_native-successor-replay_4ab03876/`.
+
+
+D226 continued from audited D225 at tick 148,000. Its indexed PydanticAI
+response passed schema validation (4,502 prompt tokens) and selected
+`protect_farm_40_prefecture`. The complete 51-root set passed the 4,800-tick
+forecast and independent replay gates. Native delivery completed all 800 ticks;
+native replay and successor audit verified response binding, trace, endpoint,
+diagnostics, and maps. At tick 148,800, population held at 225, culture at 15,
+and food access at 49. Health rose 53 to 55, collections rose 9 to 11, and
+savings rose 100 to 108; coverage fell 79 to 67, treasury fell -1,685 to
+-1,753, and stocks held at 2,100. This farm-protection choice improved health
+and collections but did not recover coverage or culture. Native victory remains
+false. Run:
+`runs/tarraco/2026-12-06/20261206T042452.530345Z_native-order-successor_73e065ba/`;
+forecast replay: `runs/tarraco/2026-12-06/20261206T042650.265421Z_native-order-forecast-replay_3d2ec5c0/`;
+native replay: `runs/tarraco/2026-12-06/20261206T050906.645542Z_native-successor-replay_7e7ca6d8/`.
