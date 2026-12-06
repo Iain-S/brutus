@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest native delivery and model decision: D221.
+Updated: 2026-12-06. Latest native delivery and model decision: D222.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,7 +27,7 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D221 at tick 183,200: population 187, culture 15,
+latest audited native state is D222 at tick 184,000: population 187, culture 15,
 prosperity 0, favor 0, health 50, food access 53, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
@@ -3914,8 +3914,7 @@ five consecutive wage reductions. All 9 roots forecast Gym bankruptcy within
 3,842 ticks; the two landscape roots and `adjust_wages_up` ended earlier at
 3,042 ticks. Forecast replay verified each exact endpoint. Native delivery of
 800 ticks, independent replay through tick 183,200, and successor audit passed.
-Population held at 187 and food access rose 53 to 53 (held); coverage rose 15
-to 98, max house level rose to 3, and health held at 50. Stocks held at 1,500,
+Population held at 187 and food access held at 53; coverage rose 15 to 98, max house level rose to 3, and health held at 50. Stocks held at 1,500,
 personal savings rose 199 to 207, yearly collections stayed at 0, and treasury
 fell -4,775 to -4,881, leaving 119 denarii above the bankruptcy threshold.
 Fountain access and favor remained 0. The coverage rebound is useful, but
@@ -3923,3 +3922,19 @@ solvency remains critical and the full forecast still ends in bankruptcy. Run:
 `runs/tarraco/2026-12-06/20261206T013050.818963Z_native-order-successor_1f748c1f/`;
 forecast receipt: `runs/tarraco/2026-12-06/20261206T013050.818963Z_native-order-successor_1f748c1f/case-00/forecast-replay.json`;
 successor replay: `runs/tarraco/2026-12-06/20261206T014134.168858Z_native-successor-replay_26f8ba44/`.
+
+
+D222 continued from audited D221 at tick 183,200. The indexed menu used 2,476
+prompt tokens and selected `landscape_district_2`. All 8 roots forecast Gym
+bankruptcy: the selected root at tick 1,442 and the remaining roots at tick
+2,242. Independent forecast replay verified each endpoint. Native delivery of
+800 ticks, replay through tick 184,000, and successor audit passed. Population
+held at 187, food access at 53, coverage at 98, and health at 50. Food stocks
+rose 1,500 to 1,600, but treasury fell -4,881 to -4,986, leaving only 14
+denarii above the bankruptcy threshold; yearly collections stayed at 0.
+Personal savings rose 207 to 215. Favor and fountain access remained 0. The
+coverage and housing gains persist, but the selected root is forecast to reach
+bankruptcy 642 ticks into the next interval if repeated. Run:
+`runs/tarraco/2026-12-06/20261206T014643.257629Z_native-order-successor_c78e002b/`;
+forecast receipt: `runs/tarraco/2026-12-06/20261206T014643.257629Z_native-order-successor_c78e002b/case-00/forecast-replay.json`;
+successor replay: `runs/tarraco/2026-12-06/20261206T015632.172487Z_native-successor-replay_e213a991/`.
