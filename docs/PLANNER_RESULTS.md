@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest verified native delivery: D256; latest terminal attempt: D223.
+Updated: 2026-12-06. Latest verified native delivery: D257; latest terminal attempt: D223.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -4225,3 +4225,7 @@ D255 continued from audited D254 at tick 171,200. Its indexed PydanticAI respons
 
 D256 continued from audited D255 at tick 172,000. Its indexed PydanticAI response passed schema validation and selected `adjust_tax_down`. All 9 legal roots passed the 4,800-tick forecast and independent replay gates. Native delivery completed all 800 ticks; native replay and independent successor audit verified the model binding, trace, endpoint, diagnostics, maps, and resource identity. At tick 172,800, population rose 211 to 215, culture held at 15, and favor at 0. Food stocks rose 1,800 to 2,100, while residents with food held at 27. Coverage fell 110 to 50 and farm workers 10 to 9. Health rose 43 to 45; collections fell 27 to 0 and treasury fell -3,551 to -3,601. Native victory remains false. Run:
 `runs/tarraco/2026-12-06/20261206T191808.070488Z_native-order-successor_4444b6f3/`; forecast replay: `runs/tarraco/2026-12-06/20261206T191907.002912Z_native-order-forecast-replay_59a92f42/`; native replay: `runs/tarraco/2026-12-06/20261206T192833.852871Z_native-successor-replay_2fa6bbff/`.
+
+
+D257 continued from audited D256 at tick 172,800. Its indexed PydanticAI response passed schema validation and selected `adjust_tax_down`. All 9 legal roots passed the 4,800-tick forecast and independent replay gates. Native delivery completed all 800 ticks; native replay and independent successor audit verified the model binding, trace, endpoint, diagnostics, maps, and resource identity. At tick 173,600, population fell 215 to 210; culture held at 15 and favor at 0. Food stocks rose 2,100 to 2,200, while residents with food held at 27. Coverage fell 50 to 15; farm workers recovered 9 to 10. Health rose 45 to 47; collections remained 0 and treasury fell -3,601 to -3,652. Native victory remains false. Run:
+`runs/tarraco/2026-12-06/20261206T193336.611512Z_native-order-successor_1275ae05/`; forecast replay: `runs/tarraco/2026-12-06/20261206T193436.364488Z_native-order-forecast-replay_ef04d87b/`; native replay: `runs/tarraco/2026-12-06/20261206T194406.528282Z_native-successor-replay_3c72963c/`.
