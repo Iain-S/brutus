@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-05. Latest native delivery and model experiment: 2026-12-05.
+Updated: 2026-12-06. Latest native delivery and model experiment: 2026-12-06.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,7 +27,7 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D216 at tick 179,200: population 185, culture 15,
+latest audited native state is D217 at tick 180,000: population 185, culture 15,
 prosperity 0, favor 0, health 50, food access 52, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
@@ -3825,3 +3825,20 @@ Prepared case:
 run: `runs/tarraco/2026-12-05/20261205T234958.452611Z_native-order-successor_c2c96f35/`;
 forecast replay: `runs/tarraco/2026-12-05/20261205T234958.452611Z_native-order-successor_c2c96f35/case-00/forecast-replay.json`;
 successor replay: `runs/tarraco/2026-12-05/20261205T235957.616369Z_native-successor-replay_46c771c1/`.
+
+
+D217 continued from audited D216 at tick 179,200. All 8 legal-root forecasts
+and rollback checks passed; the indexed request used 2,385 prompt tokens and
+returned schema-valid `adjust_wages_down`. Native delivery of 800 ticks, the
+8-branch forecast replay, independent replay through tick 180,000, and successor
+audit passed. Population held at 185, culture at 15, food access at 52, coverage
+at 98, and health at 50. Food stocks rose 1,200 to 2,000, personal savings rose
+167 to 175, treasury fell -4,554 to -4,610, and yearly collections held at 2.
+Fountain access and favor remained 0. These are mixed short-horizon outcomes,
+not evidence of sustained policy improvement. Two attempts stopped before model
+inference because a stale temporary Ollama alias blocked setup; after clearing
+the stale tag, D217 completed and passed all gates. Prepared case:
+`runs/tarraco/2026-12-06/20261206T001111.971675Z_native-order-successor_43fcee75/case-00/`;
+run: `runs/tarraco/2026-12-06/20261206T001111.971675Z_native-order-successor_43fcee75/`;
+forecast replay: `runs/tarraco/2026-12-06/20261206T001111.971675Z_native-order-successor_43fcee75/case-00/forecast-replay.json`;
+successor replay: `runs/tarraco/2026-12-06/20261206T002144.843995Z_native-successor-replay_3841a773/`.

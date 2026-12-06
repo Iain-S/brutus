@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-05. D216 audit and terminal-aware forecasts are recorded in
+Updated: 2026-12-06. D217 audit and terminal-aware forecasts are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1199,11 +1199,17 @@ general model diagnosis or improved campaign play. See results for the full tabl
   56; population, food access, health, and collections held. Entertainment was
   0 in the actual state and all 8 branch end states. Independent forecast
   replay, native replay, and successor audit passed.
-- [ ] Continue from audited D216 at tick 179,200. Preserve the coverage
-  rebound while replenishing food stocks, improving collections, and limiting
-  the deficit without losing population, food access, or health. Track whether
-  the wage change persists. Keep schema, replay, and audit gates; treat
-  single-step outcomes as provisional.
+- [x] Continue from audited D216 at tick 179,200. D217 selected
+  `adjust_wages_down` under the 2,385-token gate. Food stocks rose by 800;
+  population, food access, coverage, and health held; collections held at 2
+  and treasury fell by 56. Two pre-inference attempts were blocked by a stale
+  Ollama alias; after clearing it, the decision passed forecast replay, native
+  replay, and independent audit. The short-term improvement in food stocks is
+  not yet sustained evidence.
+- [ ] Continue from audited D217 at tick 180,000. Seek sustained food supply
+  and improved collections while limiting the deficit and preserving
+  population, food access, coverage, and health. Keep the established schema,
+  replay, and audit gates; treat single-step outcomes as provisional.
 
 ## Campaign Completion And Optimization
 
