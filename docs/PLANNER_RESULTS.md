@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest verified native delivery: D251; latest terminal attempt: D223.
+Updated: 2026-12-06. Latest verified native delivery: D252; latest terminal attempt: D223.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -4205,3 +4205,7 @@ D250 continued from audited D249 at tick 167,200. Its indexed PydanticAI respons
 
 D251 continued from audited D250 at tick 168,000. Its indexed PydanticAI response passed schema validation and selected `adjust_tax_down`. All 9 legal roots passed the 4,800-tick forecast and independent replay gates. Native delivery completed all 800 ticks; native replay and independent successor audit verified the model binding, trace, endpoint, diagnostics, maps, and resource identity. At tick 168,800, population held at 218, culture at 15, and favor at 0. Coverage fell 117 to 35, residents with food fell 47 to 29, and maximum house level fell 2 to 1. Health fell 45 to 43, food stocks fell 1,800 to 1,400, and treasury fell -3,308 to -3,355; yearly collections rose 20 to 22 and farm workers held at 10. Native victory remains false. Run:
 `runs/tarraco/2026-12-06/20261206T180151.739302Z_native-order-successor_393f8347/`; forecast replay: `runs/tarraco/2026-12-06/20261206T180251.240439Z_native-order-forecast-replay_5cdb0767/`; native replay: `runs/tarraco/2026-12-06/20261206T181211.908457Z_native-successor-replay_b7ad5899/`.
+
+
+D252 continued from audited D251 at tick 168,800. Its indexed PydanticAI response passed schema validation and selected `adjust_tax_down`. All 9 legal roots passed the 4,800-tick forecast and independent replay gates. Native delivery completed all 800 ticks; native replay and independent successor audit verified the model binding, trace, endpoint, diagnostics, maps, and resource identity. At tick 169,600, population held at 218, culture at 15, favor at 0, and farm workers at 10. Coverage fell 35 to 15 and residents with food fell 29 to 27. Food stocks rose 1,400 to 1,900, while health fell 43 to 41 and treasury fell -3,355 to -3,405. Collections held at 22. Native victory remains false. Run:
+`runs/tarraco/2026-12-06/20261206T181710.041655Z_native-order-successor_129555b3/`; forecast replay: `runs/tarraco/2026-12-06/20261206T181808.641624Z_native-order-forecast-replay_c0f58b4c/`; native replay: `runs/tarraco/2026-12-06/20261206T182737.827122Z_native-successor-replay_d417c2cb/`.
