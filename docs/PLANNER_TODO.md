@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-06. D223 bankruptcy and the D224-D230 audited continuation are recorded in
+Updated: 2026-12-06. D223 bankruptcy and the D224-D231 audited continuation are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1278,10 +1278,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   stocks held at 2,300 and population at 218, but coverage fell 116 to 15, fed
   residents 49 to 47, health 49 to 47, and treasury -1,951 to -2,019. Culture
   remained 15 and yearly collections rose 22 to 23.
-- [ ] Continue from audited D230 at tick 152,000. Inspect the abrupt coverage
-  and food-access decline alongside the selected root's service and finance
-  receipts. Require complete forecast replay, native replay, and independent
-  audit for the next bounded decision; no native victory has been demonstrated.
+- [x] Continue from audited D230 at tick 152,000. D231 selected
+  `protect_farm_40_prefecture` under the 4,767-token schema gate. All 51 roots
+  passed forecast replay; native replay and independent audit passed. Coverage
+  remained 15, fed residents 47, and population 218; health fell 47 to 45,
+  stocks 2,300 to 400, and treasury -2,019 to -2,089. Culture stayed 15.
+- [ ] Continue from audited D231 at tick 152,800. Inspect why coverage remains
+  at 15 while food access holds at 47, and prevent another large stock and
+  treasury loss. Require full forecast replay, native replay, and independent
+  audit; no native victory has been demonstrated.
 
 ## Campaign Completion And Optimization
 

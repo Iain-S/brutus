@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest verified native delivery: D230; latest terminal attempt: D223.
+Updated: 2026-12-06. Latest verified native delivery: D231; latest terminal attempt: D223.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D230 at tick 152,000: population 218, culture 15,
-prosperity 0, favor 0, health 47, food access 47, and fountain access 0.
+latest audited native state is D231 at tick 152,800: population 218, culture 15,
+prosperity 0, favor 0, health 45, food access 47, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -4067,3 +4067,18 @@ treasury -1,951 to -2,019, and collections rose 22 to 23; savings rose 132 to
 `runs/tarraco/2026-12-06/20261206T074235.182025Z_native-order-successor_11d69fe8/`;
 forecast replay: `runs/tarraco/2026-12-06/20261206T074434.818388Z_native-order-forecast-replay_b0236f69/`;
 native replay: `runs/tarraco/2026-12-06/20261206T082753.716345Z_native-successor-replay_9adc697f/`.
+
+
+D231 continued from audited D230 at tick 152,000. Its indexed PydanticAI
+response passed schema validation (4,767 prompt tokens) and selected
+`protect_farm_40_prefecture`. All 51 legal roots passed the 4,800-tick forecast
+and independent replay gates. Native delivery completed all 800 ticks; native
+replay and independent successor audit verified the model binding, trace,
+endpoint, diagnostics, maps, and resource identity. At tick 152,800, population
+held at 218, culture at 15, and fed residents at 47. Coverage remained 15,
+health fell 47 to 45, treasury -2,019 to -2,089, and food stocks fell 2,300 to
+400. Collections held at 23 and savings rose 140 to 148. Native victory remains
+false. Run:
+`runs/tarraco/2026-12-06/20261206T083311.779105Z_native-order-successor_53816f55/`;
+forecast replay: `runs/tarraco/2026-12-06/20261206T083513.257525Z_native-order-forecast-replay_fae8daee/`;
+native replay: `runs/tarraco/2026-12-06/20261206T091813.122266Z_native-successor-replay_53be8cba/`.
