@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest verified native delivery: D224; latest terminal attempt: D223.
+Updated: 2026-12-06. Latest verified native delivery: D225; latest terminal attempt: D223.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -3973,3 +3973,20 @@ coverage and revenue improvement over the forecast interval, not a campaign
 win. Run: `runs/tarraco/2026-12-06/20261206T023811.971286Z_native-order-successor_f1ea62c8/`;
 forecast replay: `runs/tarraco/2026-12-06/20261206T024015.197351Z_native-order-forecast-replay_e730efac/`;
 native replay: `runs/tarraco/2026-12-06/20261206T032515.761183Z_native-successor-replay_5f18ebb2/`.
+
+
+D225 continued from audited D224 at tick 147,200. Its indexed PydanticAI
+response passed schema validation (4,244 prompt tokens) and selected
+`add_library_district_0`. The full 49-root set was forecast and independently
+replayed through 4,800 ticks before dispatch. Native delivery completed all 800
+ticks; native replay and successor audit verified the response binding,
+forecast receipt, trace, endpoint, diagnostics, and maps. At tick 148,000,
+population held at 225 and culture at 15; food access held at 49, health rose
+51 to 53, yearly collections rose 7 to 9, and savings rose 92 to 100. Coverage
+slipped 81 to 79, food stocks fell 2,200 to 2,100, and treasury fell -1,573 to
+-1,685. The library choice did not recover culture or retain all of D224's
+coverage gain, though service health and collections improved. Native victory
+remains false. Run:
+`runs/tarraco/2026-12-06/20261206T033537.291535Z_native-order-successor_a17b0301/`;
+forecast replay: `runs/tarraco/2026-12-06/20261206T033752.719440Z_native-order-forecast-replay_51ff396a/`;
+native replay: `runs/tarraco/2026-12-06/20261206T041953.976797Z_native-successor-replay_4ab03876/`.

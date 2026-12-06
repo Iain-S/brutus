@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-06. D223 bankruptcy and the D224 audited continuation are recorded in
+Updated: 2026-12-06. D223 bankruptcy and the D224-D225 audited continuation are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1247,10 +1247,14 @@ general model diagnosis or improved campaign play. See results for the full tabl
   -1,474; `expand_housing` raised coverage 36 to 81 over 800 native ticks,
   while culture fell to 15. All 53 legal-root forecasts were independently
   replayed; native successor replay and audit passed.
-- [ ] Continue from audited D224 at tick 147,200. Preserve treasury headroom
-  and food access while recovering culture and building effective service
-  coverage; require complete forecasts, native replay, and independent audit
-  before accepting the next bounded decision.
+- [x] Continue from audited D224 at tick 147,200. D225 selected
+  `add_library_district_0`: collections rose 7 to 9 and health 51 to 53, but
+  coverage fell 81 to 79 while culture held at 15. All 49 roots passed forecast
+  replay; native replay and successor audit passed.
+- [ ] Continue from audited D225 at tick 148,000. Maintain food access and
+  solvency, recover culture, and preserve or improve coverage; require the full
+  legal-root forecast replay, native replay, and independent audit for the next
+  bounded decision.
 
 ## Campaign Completion And Optimization
 
