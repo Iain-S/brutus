@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-06. D223 bankruptcy and the D224-D252 audited continuation are recorded in
+Updated: 2026-12-06. D223 bankruptcy and the D224-D253 audited continuation are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1306,9 +1306,14 @@ general model diagnosis or improved campaign play. See results for the full tabl
   held at 2,600, food access at 47, health rose 51 to 53, and collections 6 to
   9. Coverage fell 117 to 84 and treasury -2,325 to -2,473; population held at
   225 and culture at 15.
-- [ ] Continue from audited D252 at tick 169,600. Inspect the granary action's
-  effect on service coverage, staffing, and treasury while food access holds.
-  Require complete forecast replay, native replay, and independent audit.
+- [x] Continue from audited D252 at tick 169,600. D253 selected
+  `adjust_tax_down`; all 9 candidate forecasts, native replay, and independent
+  audit passed. At tick 170,400 population fell 218 to 211 while coverage
+  recovered 15 to 110; food access held at 27, stocks rose to 2,000, and
+  treasury fell to -3,453.
+- [ ] Continue from audited D253 at tick 170,400 under the unchanged schema,
+  legality, budget, forecast and independent replay gates. Track coverage,
+  food access, staffing, health, victory measures and finances separately.
 
 ## Campaign Completion And Optimization
 
