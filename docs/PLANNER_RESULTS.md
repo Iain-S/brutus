@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest native delivery and model decision: D222.
+Updated: 2026-12-06. Latest native planner attempt: D223 ended at the audited Gym bankruptcy stop.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -3938,3 +3938,19 @@ bankruptcy 642 ticks into the next interval if repeated. Run:
 `runs/tarraco/2026-12-06/20261206T014643.257629Z_native-order-successor_c78e002b/`;
 forecast receipt: `runs/tarraco/2026-12-06/20261206T014643.257629Z_native-order-successor_c78e002b/case-00/forecast-replay.json`;
 successor replay: `runs/tarraco/2026-12-06/20261206T015632.172487Z_native-successor-replay_e213a991/`.
+
+
+D223 attempted continuation from audited D222 at tick 184,000. Its schema-valid
+response selected `adjust_wages_up` (candidate index 5 in the serialized root
+order); the request exposed seven legal roots, all independently forecast to
+reach Gym bankruptcy after 642 ticks. The selected branch exactly matched its
+forecast through the native trace, ending at tick 184,642 with treasury -5,036,
+Gym message `Bankruptcy - treasury too low`, and native victory state 0. No 800
+tick decision completed. Native replay, resource verification, response
+classification, and the updated partial-terminal successor audit passed. The
+run's `status: error` records the stopped delivery interval; it is not a native
+victory or defeat. This episode is terminal, so further continuation must start
+from a separate solvent, audited Tarraco state. Run:
+`runs/tarraco/2026-12-06/20261206T021824.351015Z_native-order-successor_56377a2e/`;
+forecast replay: `runs/tarraco/2026-12-06/20261206T021058.000222Z_native-order-forecast-replay_59a5e776/`;
+native replay: `runs/tarraco/2026-12-06/20261206T022140.968786Z_native-successor-replay_6a4da79e/`.

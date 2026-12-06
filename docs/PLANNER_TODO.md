@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-06. D222 bankruptcy forecasts and audit are recorded in
+Updated: 2026-12-06. D223 terminal bankruptcy and independent audit are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1237,10 +1237,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   stocks rose by 100, but treasury fell to 14 denarii above bankruptcy. The
   selected branch forecasts bankruptcy in 1,442 ticks; all 8 branches
   terminate within 2,242 ticks. Native replay and independent audit passed.
-- [ ] Continue from audited D222 at tick 184,000 while the native episode is
-  active. Seek an action that avoids the imminent bankruptcy stop and restores
-  collections without sacrificing food access, population, coverage, or
-  health. Keep the exact terminal contract and all replay and audit gates.
+- [x] Attempt continuation from audited D222 at tick 184,000. D223 selected
+  `adjust_wages_up`; all seven legal roots independently reached the exact Gym
+  bankruptcy stop after 642 ticks. Native replay and the partial-terminal
+  successor audit verified the trace and treasury -5,036. No 800-tick decision
+  completed, so this episode is terminal.
+- [ ] Start a separate peaceful Tarraco trajectory from a solvent, audited
+  campaign state. Preserve the indexed schema, complete legal-root forecasts,
+  native replay, and independent audit; track treasury and collections as
+  explicit constraints before accepting a decision.
 
 ## Campaign Completion And Optimization
 
