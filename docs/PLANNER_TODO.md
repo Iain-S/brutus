@@ -1,0 +1,1342 @@
+# Campaign Planner Remaining Work
+
+Updated: 2026-12-06. D223 bankruptcy and the D224-D247 audited continuation are recorded in
+[results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
+Enum-free mechanism protocol: `a4b6d236`;
+temperature-profile protocol: `b5100ee5`;
+candidate-only protocol: `b537c37c`;
+row/enum diagnostic protocol: `36251323`;
+compact-menu protocol: `da32101e`;
+bounded continuation: `e5ff0023`; receding-pilot protocol: `e298e441`;
+complete-root selection protocol: `ca6926ba`;
+native root/horizon protocol: `132dcbbd`;
+channel-diagnostic source: `4f9682f1`;
+frozen-order source: `56519054`; compound-model source:
+`03089798`; preview foundation: `3ce633ac`.
+See [results and evidence](PLANNER_RESULTS.md) before interpreting progress.
+
+## Latest Native Continuation
+
+- [x] Audit the one-state recent-root hint ablation. The hinted decision-72
+  branch selected forum and stayed at culture 0; removing only the hint selected
+  theater and reached culture 25. This is one-state evidence, not a general
+  causal or selector-reliability result.
+- [x] Continue the no-hint fork for one fresh decision. At decision 73 the
+  model selected theater again while the full native forecasts showed the
+  market candidate improving population (193 vs 189 for wait) and food access
+  (21 residents vs 0). Native replay and independent audit passed; there was
+  no further objective progress at tick 64,800.
+- [x] Add a presentation-only selection view with host-computed, unweighted
+  deltas for the five native victory goals against wait, retaining every legal
+  root, every original forecast field, candidate order and the indexed output schema.
+  Verify the derived values and exact prompt reconstruction before dispatch.
+  On one identical frozen state, prompt usage rose from 4,837 to 6,309 tokens;
+  the choice changed from theater to school, with culture subsequently rising
+  from 25 to 40. This is a one-state presentation contrast, not general
+  reliability evidence.
+- [x] Continue goal-view deliveries through D80 under the established schema,
+  legality, budget, forecast and independent replay gates. D74, D75, D77 and
+  D79 each selected housing expansion and raised population by 30, 30, 20 and
+  28. D76's market and D80's farm-protection actions produced no immediate
+  food-service or victory-metric progress; D78's gift raised favor to 41 while
+  reducing savings to 9. The D80 replay and successor audit passed. These
+  outcomes do not establish a winning or consistently improving policy.
+- [x] Inspect D80's independently replayed native forecast receipts and base
+  constraints. At 4,800 ticks, market district 3 forecasts 21 more fed
+  residents than wait but population 4 higher; farm protection forecasts
+  population 20 higher with no food-coverage gain. All forecast zero fountain
+  access. The water-supply branch includes two staffed, supplied fountains
+  but no fountain-served homes. Of 57 base homes, 22 pass next-level
+  goods/services and 10 pass cached desirability. Keep these as separate
+  tradeoffs, not a score.
+- [x] Test host-computed service/housing deltas beside the five victory-goal
+  deltas on the same frozen D80 state. The first two-table layout exceeds
+  context headroom (8,192 > 7,808 tokens) and is rejected before action.
+  Compact to one combined row per root; all 53 roots and source reconstruction
+  pass. The compact prompt uses 7,185 tokens and selects granary district 2,
+  while the goal-only prompt selected farm protection. Independent replay and
+  successor audit pass; population rises 307 to 311 after 800 ticks, with no
+  food/fountain or victory-rating gain. One state does not establish stability
+  or policy improvement.
+- [x] Continue the compact fork through D83. D81–D83 full successor forecast
+  menus, model calls, source audits and native replays passed at 7,339, 7,447
+  and 7,696 prompt tokens. D81 added food access for 28 residents and raised
+  max house level to 2 while population fell by 8. D82 raised population and
+  savings by 8, with no added food access and health down 2. D83 raised
+  population by 8 and food access by 8, with culture/prosperity unchanged and
+  treasury down to 128. This is one path; selection stability and policy
+  improvement remain unestablished. Monitor headroom as context usage nears
+  the 7,808-token limit.
+- [ ] Prepare and independently replay the full successor forecast menu from
+  D83. Continue only within the unchanged schema, legality, budget, headroom
+  and native replay gates; track food/fountain access, staffing, housing,
+  health, all victory goals and finances as separate outcomes. Do not add a
+  score or prescribed action sequence.
+- [ ] Continue actual native deliveries only when their selected root passes
+  the existing schema, legality, budget, forecast and independent replay gates;
+  keep the campaign objective as the completion criterion.
+
+## Active Continuation
+
+- [x] Test grounded two-root ToolOutput comparisons. Qwen stops at an incorrect
+  row-bound quote after two calls; Phi stops at output exhaustion after one.
+  Preserve both failures and leave stability unassessed.
+- [x] Prove the previous 40,000-tick limit cannot reach the peace goal. Verify
+  the unchanged 16,800-tick prefix under administrative max_ticks=200000 with
+  native state, six diagnostics, map hashes and parsed trace equality.
+- [x] Specify and validate NativeOutput with candidate-ID keyed quotes, exact
+  complete outbound schemas, strict native factual validation and independent
+  source/wire/resource auditing. Resolve fresh review findings before inference.
+- [x] Run and independently audit the two separately bounded model cohorts.
+  Qwen passes all six native-quote/order/repeat gates; Phi stops at an incorrect
+  native quote after one complete schema-valid reply.
+- [x] Test Qwen over the complete 45-root domain with native quotes. It stops
+  after one schema-valid reply quoting current population as a future value.
+- [x] Test host-resolved comparison coordinates with all 45 roots. The first
+  schema-valid reply selected equal native values and was rejected; no action.
+- [x] Regenerate all 45 native forecasts under the longer administrative limit.
+  Exact roots, 270 full checkpoints and 216,000 counterfactual action records
+  match, with full base restoration. No new policy ticks.
+- [x] Test staged complete-domain selection. Two exact native witnesses at the
+  first node choose different roots with reversed rows; stop after two calls.
+  No stable-selector pass or native action follows.
+- [ ] Measure two separately specified short native rollouts of the explicitly
+  order-sensitive policy. Keep complete-domain schema, native legality, state
+  binding, forecast and independent replay gates. Report each arm separately;
+  this does not establish numerical understanding or presentation stability.
+- [ ] Continue toward repeated native progress and a win under an adequate
+  administrative time budget. Reassess generic placement coverage if native
+  evidence exposes a limitation; do not invent a required goods/build sequence.
+
+## Completed Checkpoint: Native Compound Previews
+
+The native two-step interface and engineering controls are implemented. The
+separate compound experiment is now evaluated below; the standard planner is unchanged.
+
+- [x] Define a bounded short-plan interface, initially two steps, and how
+  future actions are identified without trusting stale candidate objects.
+- [x] Regenerate and validate legal candidates in each simulated successor
+  state. A legal first action must not authorize an unchecked second action.
+- [x] Preview compound plans inside an outer native snapshot; restore the
+  base state on success, invalid future action, termination, or exception.
+- [x] Charge actual action and observation ticks against the real budget.
+  Include an equal-time wait control; do not compare unequal simulated time.
+- [x] Record per-step legality, messages, rewards, ticks, costs, staffing,
+  food and ratings, plus final native diagnostic payloads.
+- [x] Add focused unit tests before implementation, covering invalid and
+  stale successors, budget exhaustion, terminal states, and restoration.
+- [x] Recheck native health, then prove compound rollback and independent
+  replay against all six diagnostic endpoints before trusting forecasts.
+- [x] Obtain source review and commit verified source changes separately
+  from generated artifacts and the user's staged model files.
+
+## Completed Checkpoint: Bounded Model Feasibility Evaluation
+
+The separate audited command and sequential proposal protocol are documented in
+`python/examples/PLANNER.md`. Four decisions/twelve model calls deliver 6400 ticks
+and pass independent protocol audit and native replay. Final population is 49
+with fountain coverage 49; food delivery/culture/prosperity remain zero. The
+model declines one second water build, but better campaign play is not established.
+A legal first step still never authorizes an unchecked second action.
+
+- [x] Run a small audited experiment with model-proposed short plans only
+  after native controls pass. Do not supply a hand-picked winning sequence.
+- [x] Compare explicit native goal and state outcomes at equal charged time,
+  without introducing human-weighted scores or changing simulation rules.
+- [x] Keep proposal validity, forecast reliability, action execution, and
+  strategic improvement as separate acceptance gates.
+- [x] Record failures as failures; do not weaken validation or replay checks
+  to promote a run. Distinguish predicted outcomes from delivered outcomes.
+- [x] Decide from evidence whether planning depth helps or whether model
+  capability, lookup anchoring, or tool coverage needs separate investigation.
+  A larger model is an option to evaluate, not an established requirement.
+
+## Completed Checkpoint: Frozen Selection Presentation Diagnosis
+
+- [x] Use the frozen audited comparisons to examine selection of additional
+  construction with no improvement in named native goal/service endpoints and
+  lower treasury. Do not infer verified reasoning from ID-only answers.
+- [x] Run a separately controlled presentation diagnostic on the frozen late
+  comparisons: all six row/schema orders on two states plus two exact repeats.
+  Both repeated controls agree, while choices change with presentation. This
+  does not isolate root selection, search breadth, model capability or horizon.
+- [x] Account for food/staffing and annual-rating timescales before choosing
+  a longer native evaluation. Keep all legal choices available and avoid a
+  prescribed winning sequence or human-weighted score.
+
+The fourteen-call input probe makes no native actions and creates no new native
+save. Facts, labels and system instructions are retained; row/schema order change
+together under one fixed seed. Do not describe the result as a first-item rule,
+general model diagnosis or improved campaign play. See results for the full table.
+
+## Next Checkpoint: Selection Capability And Native Planning
+
+- [x] Run the separately bounded installed-thinking-profile canary on frozen
+  facts. Two instruct controls reproduce, but the thinking final field is empty;
+  reject it and stop after three calls. Preserve the failed archive and original
+  gates, including the metadata presentation false alarm. No native actions.
+- [x] Run a separate bounded channel diagnostic varying only provider `format`.
+  Schema reproduces empty final/wrong-channel output; omission hits the hard
+  deadline. Stop after two attempts/one response, before repeated controls.
+  Evidence integrity passes, but no usable final answer or causal schema result
+  is established. Never reinterpret thinking or retroactively promote failures.
+- [x] Try Pydantic AI ToolOutput in an isolated throwaway environment. The
+  instruct control returns one exact schema-valid compound tool call. Thinking
+  effort=medium is rejected before generation; a separately recorded default-mode
+  follow-up times out. Three attempts/two responses, no automatic retries or
+  native actions; temporary aliases removed and original environment preserved.
+- [x] Compare instruct ToolOutput on the same frozen native facts: three cyclic
+  orders per state plus two exact repeats, eight valid calls total. Both repeats
+  agree; both states change choices with order. Five of six balanced choices
+  match the historical ID-only subset. Schema validity is established for these
+  calls; selection reliability and strategic improvement are not. Reverse orders
+  and causal isolation of the library effect remain untested.
+- [ ] Establish selection reliability with a separately scoped capability or
+  selection-mechanism comparison using the same audited native facts, balanced
+  presentation and repeated controls. A stronger or reasoning model is an option
+  to evaluate, not an established requirement. Do not merely put a desired answer
+  first or introduce a human-ranked strategy score.
+  The later complete 45-root compact-menu control again changes choice with
+  presentation: granary/housing/granary for original/reversed/exact repeat.
+  All outputs and context limits pass, but no action is authorized. Use these
+  verified full-menu facts for a separate capability/profile comparison before
+  extending the unchanged adaptive controller. Those jointly reversed calls do
+  not isolate row and enum order; the subsequent diagnostic below does.
+- [x] Separate forecast-row order from tool-schema enum order on the complete
+  frozen 45-root state. Six conditions AA/BB/AB/BA/BB/AA yield granary/general
+  housing/actor colony/farm-worker housing/general housing/granary. Both exact
+  repeats reproduce; all four cells differ. All six outputs and headroom checks
+  pass; independent audit verifies all native facts and only the two intended
+  order changes. No native actions, score, root filtering or majority vote.
+  This is one state/seed with no crossed-cell repeats, not general causal
+  identification. Both presentation factors matter in the observed matrix;
+  avoid another unchanged permutation-only study as the next strategic step.
+- [x] Compare a separately scoped temperature-zero profile on the identical
+  complete facts. Eight valid calls include fresh .7 AA/BB controls, four zero
+  cells and exact zero AA/BB repeats. Both controls/repeats reproduce, but the
+  four zero cells still differ; AB changes actor colony to temple. Independent
+  evidence and headroom pass; native_delivery_authorized=false, no native action.
+  Lower temperature alone does not resolve this state's presentation sensitivity.
+- [x] Check offline enum-free provider-schema feasibility while preserving the
+  strict 45-ID Literal host validator and duplicate-key/extra-field gates. All 45
+  legal IDs pass and seven invalid cases reject. No actual SDK wire, model
+  selection or native outcome is claimed from this Pydantic-only check.
+- [x] Test the enum-free output mechanism separately: first inspect actual
+  emitted Pydantic AI tool schemas and prove all invalid-ID/type/key cases still
+  reject without retry or execution. Then compare balanced presentations and
+  baseline controls on the complete frozen facts. Keep every legal root and all
+  native fields; never weaken final acceptance to obtain a preferred answer.
+  Any native delivery needs its own predeclared complete evidence/stability gate.
+  Actual SDK mocks accept all 45 legal IDs and reject eight invalid/unsafe cases
+  without retry. Six real calls pass schema/domain/headroom checks; controls
+  reproduce, but enum-free choices disagree and the exact reversed-row repeat
+  changes granary district 1 to district 2. Independent audit passes, both
+  execution gates fail, and no native action occurs. Enum-free prompts use 6933
+  tokens versus controls' 7218. This does not establish strategic improvement or
+  a backend cause for non-reproduction.
+- [ ] Choose a different selector-capability or comparison mechanism
+  for the same native facts. Lower temperature and enum removal have both failed
+  the predeclared consistency gate. Preserve strict validation and report failures;
+  do not select an attractive answer, add a majority fallback, or extend the
+  unchanged controller. Larger models or staged grounded comparisons remain
+  options to scope and validate, not established solutions.
+- [x] Measure complete existing root-menu forecasts at monthly horizons from
+  the verified 6400-tick base. All 20 legal macros plus their idle continuations
+  are covered (wait is one of the 20), through 9600 ticks each. Every rollback
+  and all 240 monthly checkpoints pass independent primitive replay. No new model
+  choice, delivered policy progress, rule change or winning sequence is imposed.
+- [x] Distinguish food/staffing timing from annual rating updates empirically.
+  Food-macro workers first appear at month 3, fed residents at month 5 (monthly
+  samples), and 57 residents have food by year end. Short 800/1600 forecasts miss
+  that food delivery; school/library/theater culture gains are visible by month
+  1. The wait control also gains annual prosperity 5/peace 2, so those ratings
+  alone do not establish construction value.
+- [x] Test complete root forecasts in short/long profiles with original/reverse
+  orders and exact ABBA repeats: eight valid calls all choose wheat supply.
+  Added late outcomes do not change the choice on this state. Earlier order
+  failures and broader selection reliability remain unresolved.
+- [x] Apply the predeclared unique-choice gate, regenerate native legality and
+  deliver one selected macro plus the fixed idle continuation. All twelve monthly
+  checkpoints match forecasts; the full 16000-tick trace independently replays.
+  Final population 103, fed residents 57, house level 2, treasury 6503 and fountain
+  coverage 34, compared with native wait's 42/0/1/7308/42. No campaign win.
+- [x] Prepare all 34 legal roots at the new actual state with six-month forecasts;
+  verify exact rollback, all 204 monthly checkpoints by independent primitive
+  replay, and lossless sparse encoding of all declared forecast fields.
+- [x] Attempt the bounded receding pilot. First response has a legal candidate
+  but omits required decision_id; reject and stop after one request/response,
+  without retries, execution or altered budgets. Error status remains. Full
+  16000-tick actual trace and six diagnostics independently replay unchanged.
+- [x] Test a separately specified candidate-only output contract, binding
+  decision/request/native-state identity in the host. Preserve the rejected
+  two-field response; do not salvage it. Require strict schema/domain validation,
+  order/repeat controls, headroom/deadline limits and native delivery/replay gates.
+  Three valid calls agree on worker housing and deliver 800 verified ticks:
+  population 114, farm workers 10, food coverage 57 and treasury 6263. Host-bound
+  requests and full actual replay pass. The original run remains ERROR because
+  of a later path-shadowing bug; its preserved result is one valid partial step.
+- [x] Diagnose/fix the orchestration path overwrite in a copied continuation,
+  with red/green regression, eleven passing offline checks and fresh review.
+  Recheck all 45 successor roots independently before resuming within the
+  original combined three-decision/nine-call bound. The first resumed response
+  exceeds prompt headroom (8126 > 7808); reject without action or retry. Both
+  failed records remain failed and the unchanged actual trace independently replays.
+- [x] Restore complete-menu context headroom on the verified 45-root state with
+  separately specified lossless encoding. All facts and 3105 forecast values
+  per table are preserved. Actual prompt usage falls 8126 -> 7218 tokens, below
+  unchanged 7808 allowance; all three output/binding/headroom checks pass.
+  Choices disagree with presentation, so execution stops with zero new ticks;
+  audit records pilot_passed=false and the unchanged 16800-tick trace replays.
+- [ ] Recheck complete-menu context headroom on every future successor state.
+  If another menu exceeds the limit, first prove further lossless compression or
+  validate a larger context with actual usage evidence. Preserve every legal
+  root, forecast field, strict output/binding gate and reserved headroom. Do not
+  rerun known oversized requests or treat mock counts as real headroom proof.
+- [ ] Demonstrate bounded repeated decisions from the new actual state,
+  regenerating complete native forecasts and verifying each successor. The
+  two-field pilot has zero new decisions; candidate-only delivers one before an
+  orchestration error, and its continuation hits the context gate. Repeated
+  adaptive control remains unestablished. The compact encoding clears context
+  on 45 roots but fails selection agreement, delivering no additional decision.
+  Separate decision cadence from preview horizon; the one-year idle delivery check is not an
+  established efficient control policy. Recheck context headroom as the domain
+  grows, keep every legal choice, and report food/service/finance tradeoffs and
+  native goal progress without a weighted score or prescribed sequence.
+  Do not spend more calls on the unchanged thinking profile; any new model,
+  prompt or budget needs a separately scoped experiment.
+- [ ] Require demonstrable delivered multi-goal progress before promoting the
+  compound policy or extending it unchanged toward a whole-campaign attempt.
+- [x] Resume D84 after verifying the pinned runner sends inference only to local
+  Ollama at 127.0.0.1:11434 with proxy environment routing disabled. The v2
+  response passed schema validation but exceeded the unchanged prompt gate
+  (7970 > 7808) and delivered no action. Versioned v3 drops repeated root IDs
+  only from the appended summary; all legal roots and original forecasts stay
+  intact. Its real prompt used 7623 tokens, selected `expand_housing`, and
+  passed native delivery, independent replay, and audit. This single delivery
+  reduced population and treasury, held food access, and did not improve a
+  victory metric. Five focused v2/v3 view tests pass; the D83 v2 audit still
+  passes under the updated auditor. Do not infer strategy or policy improvement.
+- [x] Continue D85 with v3 after all 54 legal-root forecasts independently
+  replayed. The request used 6,815 tokens; `adjust_tax_down` passed output,
+  native delivery, replay, and audit gates. Population fell by 16, treasury by
+  30, and favor by 5; food access held. This did not advance a victory metric.
+- [x] Continue D86 after all 54 legal-root forecasts independently verified.
+  The v3 request used 6,936 tokens; `add_market_district_3` passed native
+  delivery, independent replay, and audit. Population rose by 26, while food
+  access held. Treasury rose by 5,927 and food stocks fell by 1,400; the
+  selected 800-tick forecast matched actual exactly. Longer food-coverage
+  values are forecasts, not delivered results.
+- [x] Continue D87 across all 55 independently replayed legal roots. The v3
+  request used 6,914 tokens; `adjust_tax_down` passed native delivery, replay,
+  and audit. Population rose by 10 and food access by 35, while food stocks
+  fell by 700. Fountain access and victory metrics did not change.
+- [x] Continue D88 after 55 legal-root forecasts independently verified. The
+  v3 request used 6,861 tokens; `expand_housing` passed native delivery,
+  replay, and audit. Population rose by 14, food access by 21, and prosperity
+  by 4. Favor and treasury fell; fountain access remained zero. This is a
+  delivered native outcome, not evidence of policy causality or a win.
+- [x] Continue D89 with all 56 legal roots independently replayed. The v3
+  request used 7,100 tokens; `expand_housing` passed native delivery, replay,
+  and audit. Population rose by 43, food access by 2, and prosperity held at 4.
+  Treasury fell and blocked houses rose; report this tradeoff without claiming
+  a win or stable policy.
+- [x] Continue D90 after all 56 legal roots independently replayed. The v3
+  request used 7,461 prompt tokens; `expand_housing` passed native delivery,
+  independent replay, and audit. Population rose by 41 and food access by 28;
+  prosperity and culture held. Treasury fell and fountain access remained
+  zero. This remains one audited path, not a win or stable-policy result.
+- [x] Continue D91 after all 56 legal roots independently replayed. The v3
+  request used 7,130 prompt tokens; `expand_housing` passed native delivery,
+  independent replay, and audit. Population rose by 38 and food access by 4;
+  prosperity and culture held. Treasury fell and fountain access remained
+  zero. This remains one audited path, not a win or stable-policy result.
+- [x] Continue D92 after all 56 legal roots independently replayed. The v3
+  request used 7,174 prompt tokens; `establish_water_supply_district_2` passed
+  native delivery, independent replay, and audit. Fountain access rose from 0
+  to 52 residents, while population and treasury fell. Food access held. This
+  is first delivered fountain coverage in this branch, not a win or stable
+  policy result.
+- [x] Continue D93 after all 56 legal roots independently replayed. The v3
+  request used 7,127 prompt tokens; `send_modest_gift` passed native delivery,
+  independent replay, and audit. Favor rose by 3 while population and services
+  held. Treasury and savings fell. This remains one audited path, not a win or
+  stable-policy result.
+- [x] Continue D94 after all 56 legal roots independently replayed. The v3
+  request used 7,225 prompt tokens; `send_generous_gift` passed native delivery,
+  independent replay, and audit. Favor rose by 3 while population and services
+  held. Treasury, personal savings, and food stocks fell. This remains one
+  audited path, not a win or stable-policy result.
+- [x] Continue D95 after all 55 legal roots independently replayed. The v3
+  request used 7,106 prompt tokens; `add_doctor_district_2` passed native
+  delivery, independent replay, and audit. Health rose by 2; population,
+  services, and victory metrics held. Treasury fell while food stocks and
+  savings rose. This remains one audited path, not a win or stable-policy
+  result.
+- [x] Continue D96 after all 55 legal roots independently replayed. The v3
+  request used 7,174 prompt tokens; `add_library_district_2` passed native
+  delivery, independent replay, and audit. Health rose by 2 while population,
+  services, and victory metrics held. Treasury fell, with food stocks and
+  savings rising. This remains one audited path, not a win or stable-policy
+  result.
+- [x] Continue D97 after all 55 legal roots independently replayed. The v3
+  request used 6,982 prompt tokens; `add_forum_district_2` passed native
+  delivery, independent replay, and audit. Culture rose from 40 to 60 and
+  cleared its target. Health rose by 2; population, food, fountain access, and
+  favor held. Treasury and food stocks fell. The campaign is still un-won.
+- [x] Continue D98 after all 55 legal roots independently replayed. The v3
+  request used 6,894 prompt tokens; `landscape_district_1` passed native
+  delivery, independent replay, and audit. Culture stayed above target and
+  health rose by 2, but population fell by 30. Services held, blocked houses
+  fell, and treasury fell. The campaign remains un-won.
+- [x] Continue D99 after all 55 legal roots independently replayed. The v3
+  request used 6,956 prompt tokens; `protect_farm_40_prefecture` passed native
+  delivery, independent replay, and audit, but farm workers fell from 20 to 14
+  and population fell by 4. Health rose by 2 and stocks rose, while treasury
+  fell. Culture and services held. This remains one audited path, not a win or
+  stable-policy result.
+- [x] Continue D100 after all 56 legal roots independently replayed. The v3
+  request used 6,928 prompt tokens; `landscape_district_1` passed native
+  delivery, independent replay, and audit. Population rose by 12, farm workers
+  recovered from 14 to 20, and fountain access rose by 8. Culture held above
+  target, while prosperity, favor, and health fell. This remains one audited
+  path, not a win or stable-policy result.
+- [x] Continue from the audited D100 state after all 55 D101 legal-root
+  forecasts independently verified. The v3 request used 6,813 prompt tokens;
+  `add_actor_colony_district_0` passed native delivery, independent replay, and
+  audit. Population, culture, prosperity, favor, food access, and fountain
+  access held; covered population rose by 39. Health fell by 2, treasury by 98,
+  and food stocks by 1,000, while savings rose by 8. The campaign remains
+  un-won; this is one audited path, not evidence of stable policy improvement.
+- [x] Continue from the audited D101 state after all 55 D102 legal-root
+  forecasts independently verified. The v3 request used 6,875 prompt tokens;
+  `landscape_district_3` passed native delivery, independent replay, and audit.
+  Population, ratings, and service counts held, while covered population fell
+  by 23. Treasury fell by 86; food stocks and savings rose. The campaign
+  remains un-won; this is one audited path, not stable-policy evidence.
+- [x] Continue from the audited D102 state after all 55 D103 legal-root
+  forecasts independently verified. The v3 request used 6,818 prompt tokens;
+  `adjust_wages_down` passed native delivery, independent replay, and audit.
+  Food access rose by 14 and covered population by 50; stocks and savings also
+  rose. Favor fell by 5 and treasury by 33, while population, culture,
+  prosperity, health, and fountain access held. The campaign remains un-won.
+- [x] Continue from the audited D103 state after all 55 D104 legal-root
+  forecasts independently verified. The v3 request used 7,062 prompt tokens;
+  `adjust_wages_up` passed native delivery, independent replay, and audit.
+  Health rose by 2 and food stocks and savings rose; other service counts held.
+  Treasury fell by 34. This single delivery partially reversed D103's wage
+  adjustment and does not establish a stable policy.
+- [x] Continue from the audited D104 state after all 55 D105 legal-root
+  forecasts independently verified. The v3 request used 7,008 prompt tokens;
+  `add_granary_district_2` passed native delivery, independent replay, and audit.
+  Health rose by 2 and food stocks by 100, while food access held. Population
+  fell by 5, farm workers by 6, and covered population by 71; favor fell by 3
+  and treasury by 143. Savings rose by 8. The campaign remains un-won.
+- [x] Continue from the audited D105 state after all 55 D106 legal-root
+  forecasts independently verified. The v3 request used 7,411 prompt tokens;
+  `add_actor_colony_district_2` passed native delivery, independent replay, and
+  audit. Health rose by 2 and stocks by 200, while food access and farm staffing
+  held. Covered population fell by 78 and treasury by 107; savings rose by 8.
+  No victory metric advanced and the campaign remains un-won.
+- [x] Continue from the audited D106 state after all 55 D107 legal-root
+  forecasts independently verified. The v3 request used 7,381 prompt tokens;
+  `send_generous_gift` passed native delivery, independent replay, and audit.
+  Favor and health rose by 5 and 2; covered population rose by 64. Population,
+  food access, and farm staffing held. Savings fell by 73, food stocks by 100,
+  and treasury by 37. This remains one audited path, not policy evidence.
+- [x] Continue from the audited D107 state after all 54 D108 legal-root
+  forecasts independently verified. The v3 request used 7,178 prompt tokens;
+  `add_theater_district_2` passed native delivery, independent replay, and audit.
+  Health rose by 2 and covered population by 80; population and services held.
+  Treasury fell by 107, while savings rose by 8. Culture was already above
+  target and did not advance. The campaign remains un-won.
+- [x] Continue from the audited D108 state after all 54 D109 legal-root
+  forecasts independently verified. The v3 request used 6,536 prompt tokens;
+  `adjust_wages_down` passed native delivery, independent replay, and audit.
+  Health, stocks, savings, and farm staffing rose; favor and fountain access
+  held. Population and food access fell by 7, covered population by 7, and
+  treasury by 33. The campaign remains un-won.
+- [x] Continue from the audited D109 state after all 55 D110 legal-root
+  forecasts independently verified. The v3 request used 6,624 prompt tokens;
+  `adjust_wages_up` passed native delivery, independent replay, and audit.
+  Health and food stocks rose; population, food access, and farm staffing held.
+  Covered population fell by 116 and treasury by 38, while savings rose by 8.
+  The campaign remains un-won.
+- [x] Continue from the audited D110 state after all 55 D111 legal-root
+  forecasts independently verified. The v3 request used 6,629 prompt tokens;
+  `add_temple_district_2` passed native delivery, independent replay, and audit.
+  Covered population rose by 89; health fell by 2, food stocks by 700 and
+  treasury by 89, while savings rose by 8. Population and food access held.
+  The campaign remains un-won.
+- [x] Continue from the audited D111 state after all 55 D112 legal-root
+  forecasts independently verified. The v3 request used 6,435 prompt tokens;
+  `send_generous_gift` passed native delivery, independent replay, and audit.
+  Covered population rose by 22 and food stocks by 200, while population fell
+  by 5, prosperity by 2, favor and health by 2, savings by 63 and treasury by
+  33. Food access, fountain access and culture held. The campaign remains
+  un-won.
+- [x] Continue from the audited D112 state after all 53 D113 legal-root
+  forecasts independently verified. The v3 request used 6,250 prompt tokens;
+  `adjust_wages_down` passed native delivery, independent replay, and audit.
+  Food stocks rose by 800 and savings by 8, while population fell by 5, covered
+  population by 100, health by 2, farm workers by 1 and treasury by 36.
+  Culture, prosperity, favor, food access and fountain access held. The campaign
+  remains un-won.
+- [x] Continue from the audited D113 state after all 54 D114 legal-root
+  forecasts independently verified. The v3 request used 6,341 prompt tokens;
+  `expand_housing` passed native delivery, independent replay, and audit.
+  Population, coverage and farm staffing held; savings rose by 8, while
+  treasury fell by 95, food stocks by 1,400 and health by 2. The campaign
+  remains un-won.
+- [x] Continue from the audited D114 state after all 53 D115 legal-root
+  forecasts independently verified. The v3 request used 6,697 prompt tokens;
+  `add_forum_district_0` passed native delivery, independent replay, and audit.
+  Food stocks rose by 100 and savings by 8, while population fell by 15,
+  covered population by 60, health by 12 and treasury by 123. Farm staffing,
+  culture, prosperity, favor and food access held. The campaign remains
+  un-won.
+- [x] Continue from the audited D115 state after all 55 D116 legal-root
+  forecasts independently verified. The v3 request used 7,127 prompt tokens;
+  `house_farm_workers_98` passed native delivery, independent replay, and audit.
+  Covered population rose by 88 and health by 2, while population fell by 48,
+  farm workers by 1, food stocks by 500 and treasury by 293. Savings rose by 8;
+  culture, prosperity, favor and food access held. The campaign remains
+  un-won.
+- [x] Continue from the audited D116 state after all 53 D117 legal-root
+  forecasts independently verified. The v3 request used 7,034 prompt tokens;
+  `adjust_wages_up` passed native delivery, independent replay, and audit.
+  Health, food stocks and savings rose slightly; population fell by 48, farm
+  workers by 3, covered population by 4 and treasury by 26. Culture, favor and
+  food access held. The campaign remains un-won.
+- [x] Continue from the audited D117 state after all 53 D118 legal-root
+  forecasts independently verified. The v3 request used 7,086 prompt tokens;
+  `expand_housing` passed native delivery, independent replay, and audit.
+  Health and stocks rose slightly, while population fell by 6, coverage by 24,
+  farm workers by 1 and treasury by 89. The campaign remains un-won.
+- [x] Continue from the audited D118 state after all 54 D119 legal-root
+  forecasts independently verified. The v3 request used 7,502 prompt tokens;
+  `add_actor_colony_district_2` passed native delivery, independent replay, and
+  audit. Population rose by 34, food access by 5, covered population by 35,
+  health by 2, stocks by 200 and farm workers by 1; savings rose by 8 and
+  treasury fell by 84. The campaign remains un-won.
+- [x] Continue from the audited D119 state after all 54 D120 legal-root
+  forecasts independently verified. The v3 request used 7,330 prompt tokens;
+  `expand_housing` passed native delivery, independent replay, and audit.
+  Population rose by 70, food access by 4, fountain access by 9, health by 2,
+  food stocks by 200, savings by 8, and farm workers by 7. Covered population
+  fell by 88 and treasury by 105; other victory ratings held. This is mixed
+  one-decision movement and does not establish stability or policy improvement.
+- [x] Continue from the audited D120 state after all 46 D121 legal-root
+  forecasts independently verified. The v3 request used 6,473 prompt tokens;
+  `expand_housing` passed native delivery, independent replay, and audit.
+  Population rose by 79, food access by 5, health by 2, food stocks by 800,
+  savings by 8, and farm workers by 3; fountain access held. Covered population
+  fell by 2 and treasury by 108. This is another mixed one-decision result, not
+  evidence of selection stability or whole-policy improvement.
+- [x] Continue from the audited D121 state after all 54 D122 legal-root
+  forecasts independently verified. The compact-v3 presentation exceeded the
+  strict 7808-token gate by 11 tokens under both rotated and native root order;
+  neither request delivered an action. The base indexed request with the same
+  complete root set and certified forecasts used 5,714 prompt tokens.
+  `send_generous_gift` passed native delivery, independent replay, and audit.
+  Population rose by 57, covered population by 76, and favor by 1. Residents
+  with food fell by 13, savings by 65, treasury by 50, and health by 2; stocks,
+  fountain access, and farm workers held. This remains mixed one-decision
+  evidence; stability and policy improvement are unestablished.
+- [x] Continue from the audited D122 state after all 53 D123 legal-root
+  forecasts independently verified. The base indexed request used 5,944 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit. Population rose by 29, residents with food by 54, covered population
+  by 57, and max house level advanced from 2 to 3. Food stocks fell by 100,
+  health by 2, savings by 15, and treasury by 53; favor, fountain access, and
+  farm workers held. This is one notable service/housing outcome, not evidence
+  of selector stability or whole-policy improvement.
+- [x] Continue from the audited D123 state after all 52 D124 legal-root
+  forecasts independently verified. The base indexed request used 5,457 prompt
+  tokens; `add_granary_district_3` passed native delivery, independent replay,
+  and audit. Population rose by 28, residents with food by 23, and covered
+  population by 73. Food stocks fell by 1,400, treasury by 155, favor by 2, and
+  health by 1; savings rose by 8, while fountain access, farm staffing, and max
+  house level held. This is a pronounced service/stock tradeoff over one step.
+- [x] Continue from the audited D124 state after all 52 D125 legal-root
+  forecasts independently verified. The base indexed request used 5,540 prompt
+  tokens; `add_granary_district_3` repeated D124's root and passed native
+  delivery, independent replay, and audit. Population rose by 8, food stocks by
+  700, residents with food by 8, and savings by 8. Covered population fell by
+  47, treasury by 153, health by 2 and farm workers by 3; favor, fountain
+  access, and max house level held. This is mixed repeat-root evidence, not
+  evidence of selector stability or whole-policy improvement.
+- [x] Continue from the audited D125 state after all 53 D126 legal-root
+  forecasts independently verified. The base indexed request used 5,781 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit. Population rose by 4 and farm workers by 1, while residents with food
+  fell by 10, covered population by 14, stocks by 100, savings by 15, treasury
+  by 54, and health by 2. Favor, fountain access, and max house level held.
+  This one-step favor hold does not show whole-policy improvement.
+- [x] Continue from the audited D126 state after all 52 D127 legal-root
+  forecasts independently verified. The base indexed request used 5,852 prompt
+  tokens; `add_granary_district_3` repeated D125's root and passed native
+  delivery, independent replay, and audit. Residents with food held; stocks,
+  savings, health, and farm workers rose slightly. Population fell by 4, covered
+  population by 30, and treasury by 161; favor, fountain access, and max house
+  level held. This repeat root did not establish selector stability or
+  whole-policy improvement.
+- [x] Continue from the audited D127 state after all 53 D128 legal-root
+  forecasts independently verified. The base indexed request used 6,011 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit. Population held; residents with food rose by 14, coverage by 5, health
+  by 1, and farm workers by 1. Food stocks fell by 900, savings by 14, and
+  treasury by 55; favor, fountain access, and max house level held. This is
+  modest service movement with a large stock cost, not a policy-improvement
+  result.
+- [x] Continue from the audited D128 state after all 52 D129 legal-root
+  forecasts independently verified. The base indexed request used 5,738 prompt
+  tokens; `adjust_wages_down` passed native delivery, independent replay, and
+  audit. Covered population rose by 86 and stocks by 300; residents with food,
+  population, health, and fountain access held. Farm workers fell by 3, favor
+  by 5, and treasury by 49; savings rose by 8. This large one-step coverage
+  change merits follow-up but does not establish durable improvement.
+- [x] Continue from the audited D129 state after all 52 D130 legal-root
+  forecasts independently verified. The base indexed request used 5,826 prompt
+  tokens; `adjust_wages_down` passed native delivery, independent replay, and
+  audit. Population rose by 2, residents with food by 2, coverage by 35, and
+  stocks by 200. Savings rose by 8 while treasury fell by 46 and farm workers
+  fell by 2; health, favor, fountain access, and max house level held. Two
+  consecutive coverage/stock increases merit tracking but do not establish
+  durable service improvement.
+- [x] Continue from the audited D130 state after all 53 D131 legal-root
+  forecasts independently verified. The base indexed request used 5,896 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit. Population rose by 2, residents with food by 2, and farm workers by 3.
+  Coverage fell by 12, stocks by 400, savings by 15, and treasury by 47;
+  health, favor, fountain access, and max house level held. The preceding two
+  coverage increases reversed, so durable service improvement is not established.
+- [x] Continue from the audited D131 state after all 52 D132 legal-root
+  forecasts independently verified. The base indexed request used 5,900 prompt
+  tokens; `adjust_wages_down` passed native delivery, independent replay, and
+  audit. Population and food access held; coverage rose by 34, stocks by 500,
+  and savings by 8. Farm workers fell by 3 and treasury by 43; health, favor,
+  fountain access, and max house level held. Coverage and stocks rebounded from
+  D131 while staffing and treasury declined further; no durable improvement is
+  established.
+- [x] Continue from the audited D132 state after all 52 D133 legal-root
+  forecasts independently verified. The base indexed request used 5,600 prompt
+  tokens; `adjust_wages_down` passed native delivery, independent replay, and
+  audit. Population and food access held; coverage fell by 7, stocks by 100 and
+  treasury by 40. Savings rose by 8 while farm workers fell by 1, favor by 3
+  and health by 2; fountain access held. The repeated wage reduction coincided
+  with declines across several service and stability measures; this sequence
+  still does not establish causality or whole-policy improvement.
+- [x] Continue from the audited D133 state after all 53 D134 legal-root
+  forecasts independently verified. The base indexed request used 5,578 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit. Population fell by 4 and coverage by 49; residents with food held.
+  Stocks fell by 200, savings by 15, treasury by 43, and health by 1. Farm
+  workers rose by 3; favor, fountain access, and max house level held. The
+  service and reserve declines continued; no durable improvement is established.
+- [x] Continue from the audited D134 state after all 52 D135 legal-root
+  forecasts independently verified. The base indexed request used 5,819 prompt
+  tokens; `adjust_wages_down` passed native delivery, independent replay, and
+  audit. Population fell by 16 and residents with food by 10; coverage rose by
+  16 and stocks by 100. Savings rose by 8 while treasury fell by 40; farm
+  workers fell by 4 and health rose by 2. Favor, fountain access, and max house
+  level held. These mixed signals do not establish durable service improvement.
+- [x] Continue from the audited D135 state after all 52 D136 legal-root
+  forecasts independently verified. The base indexed request used 7,185 prompt
+  tokens; `adjust_tax_down` passed native delivery, independent replay, and
+  audit within the 7,808-token gate. Population fell by 21 while food access
+  held; coverage rose by 85 and stocks by 500. Savings rose by 8 as treasury
+  fell by 39; health and farm workers rose by 1, favor fell by 2, and fountain
+  access held. The large service-count increase does not offset the population
+  decline or establish durable improvement.
+- [x] Continue from the audited D136 state after all 53 D137 legal-root
+  forecasts independently verified. The base indexed request used 6,730 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit. Population fell by 48 while residents with food and fountain access
+  held. Coverage fell by 12, stocks by 300, savings by 15, and treasury by 33.
+  Farm workers rose by 2 and health by 2; favor and max house level held. These
+  mixed changes do not establish a durable service gain.
+- [x] Continue from the audited D137 state after all 52 D138 legal-root
+  forecasts independently verified. The base indexed request used 7,286 prompt
+  tokens; `adjust_wages_down` passed native delivery, independent replay, and
+  audit within the 7,808-token gate. Population fell by 61, residents with food
+  by 7, fountain access by 9, coverage by 128, stocks by 900, and farm workers
+  by 4. Savings rose by 8, treasury fell by 31, and health rose by 1; favor
+  held. This does not establish a durable policy gain.
+- [x] Continue from the audited D138 state after all 52 D139 legal-root
+  forecasts independently verified. The indexed request used 7,593 prompt
+  tokens; `add_actor_colony_district_2` passed native delivery, independent
+  replay, and audit under the 7,808-token gate. Population fell by 42,
+  coverage by 98, farm workers by 3, health by 2, and treasury by 102; food
+  access, fountain access, food stocks, favor, culture, prosperity, and max
+  house level held. Savings rose by 8. This does not establish durable service
+  or policy improvement.
+- [x] Continue from the audited D139 state after all 53 D140 legal-root
+  forecasts independently verified. The indexed request used 5,336 prompt
+  tokens; `add_doctor_district_1` passed native delivery, independent replay,
+  and audit under the 7,808-token gate. Population fell by 30 and fountain
+  access by 21; food access held. Coverage and stocks rose by 124 and 200,
+  while treasury fell by 56, farm workers by 2, and health by 12. Savings rose
+  by 8. These mixed outcomes do not establish durable service or policy gain.
+- [x] Continue from the audited D140 state after all 53 D141 legal-root
+  forecasts independently verified. The indexed request used 5,321 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population fell by 49, food access by 7,
+  fountain access by 31, and coverage by 138. Stocks rose by 200 while savings
+  fell by 16 and treasury by 25. Health fell by 2; farm workers, favor, culture,
+  prosperity, and max house level held. These outcomes do not establish durable
+  service or policy improvement.
+- [x] Continue from the audited D141 state after all 52 D142 legal-root
+  forecasts independently verified. The indexed request used 5,298 prompt
+  tokens; `adjust_wages_down` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population fell by 49 and food access by 16;
+  fountain access rose by 1, coverage by 3, and stocks by 100. Treasury fell by
+  24 and farm workers by 2, while savings rose by 8 and health by 8. This does
+  not establish durable service or policy improvement.
+- [x] Continue from the audited D142 state after all 53 D143 legal-root
+  forecasts independently verified. The indexed request used 5,262 prompt
+  tokens; `adjust_wages_up` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population rose by 17, while fountain access
+  fell by 9, coverage by 130, treasury by 27, and health by 2. Food access,
+  stocks, farm staffing, favor, culture, prosperity, and max house level held;
+  savings rose by 8. These changes do not establish durable service or policy
+  improvement.
+- [x] Continue from the audited D143 state after all 53 D144 legal-root
+  forecasts independently verified. The indexed request used 5,326 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population rose by 97, food access by 6,
+  fountain access by 6, stocks by 200, and farm workers by 5. Coverage fell by
+  6, treasury by 34, and health by 2; savings fell by 16. This does not establish
+  durable service or policy improvement.
+- [x] Continue from the audited D144 state after all 52 D145 legal-root
+  forecasts independently verified. The indexed request used 5,110 prompt
+  tokens; `adjust_wages_down` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population rose by 18, food access and
+  fountain access held. Stocks fell by 100, coverage by 1, treasury by 36,
+  farm workers by 1, and health by 2; savings rose by 8. This does not establish
+  durable service or policy improvement.
+- [x] Continue from the audited D145 state after all 53 D146 legal-root
+  forecasts independently verified. The indexed request used 5,497 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population fell by 14 and food access by 4;
+  fountain access held. Coverage rose by 55, stocks by 200, farm workers by 2,
+  while savings fell by 15, treasury by 33, and health by 2. This does not
+  establish durable service or policy improvement.
+- [x] Continue from the audited D146 state after all 52 D147 legal-root
+  forecasts independently verified. The indexed request used 5,579 prompt
+  tokens; `adjust_wages_down` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population and food access fell by 20 and
+  18, fountain access rose by 2, coverage by 24, stocks held, and finances
+  weakened: treasury fell by 31 while savings rose by 8. Farm workers fell by
+  3 and health rose by 2. This does not establish durable service or policy
+  improvement.
+- [x] Continue from the audited D147 state after all 52 D148 legal-root
+  forecasts independently verified. The indexed request used 5,750 prompt
+  tokens; `add_doctor_district_3` passed native delivery, independent replay,
+  and audit under the 7,808-token gate. Population and food access fell by 38
+  and 15; fountain access rose by 1. Coverage fell by 45 while stocks rose by
+  100. Savings rose by 8, treasury fell by 60, and farm workers and health
+  rose by 1 and 2; favor fell by 2. This does not establish durable service or
+  policy improvement.
+- [x] Continue from the audited D148 state after all 53 D149 legal-root
+  forecasts independently verified. The indexed request used 5,984 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population fell by 85, culture by 20, food
+  access by 12, coverage by 49, savings by 15, treasury by 23, and farm workers
+  by 3. Fountain access rose by 2, stocks by 100, and health by 2; favor held.
+  This does not establish durable service or policy improvement.
+- [x] Continue from the audited D149 state after all 52 D150 legal-root
+  forecasts independently verified. The indexed request used 5,461 prompt
+  tokens; `add_actor_colony_district_2` passed native delivery, independent
+  replay, and audit under the 7,808-token gate. Population rose by 21, culture
+  by 20, health by 2, coverage by 7, and farm workers and yearly collections
+  by 1. Blocked houses rose by 5; savings rose by 8 while treasury fell by 77
+  and market food units by 16. Food/fountain access, stocks, favor, prosperity
+  and max house level held. This does not establish durable service or policy
+  improvement.
+- [x] Continue from the audited D150 state after all 49 D151 legal-root
+  forecasts independently verified. The indexed request used 5,519 prompt
+  tokens; `add_theater_district_2` passed native delivery, independent replay,
+  and audit under the 7,808-token gate. Population rose by 101; food and fountain
+  access each rose by 5, coverage by 6, stocks by 100, yearly collections by 2,
+  farm workers by 3, health by 2 and savings by 8. Blocked houses rose by 19;
+  treasury fell by 84 and favor by 3. Culture, prosperity, granary/market units
+  and max house level held. This does not establish durable service or policy
+  improvement.
+- [x] Continue from the audited D151 state after all 50 D152 legal-root
+  forecasts independently verified. The indexed request used 6,127 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population rose by 47 and fountain access
+  by 12, while food access fell by 8. Coverage rose by 114, yearly collections
+  by 5, farm workers and health by 2, stocks by 200, and granary units by 200.
+  Savings fell by 15, treasury by 31 to -19, and favor by 5. Blocked houses
+  rose by 10; culture, prosperity, market units and max house level held.
+  This does not establish durable service or policy improvement.
+- [x] Continue from the audited D152 state after all 49 D153 legal-root
+  forecasts independently verified. The indexed request used 6,791 prompt
+  tokens; `establish_water_supply_district_3` passed native delivery, independent
+  replay, and audit under the 7,808-token gate. Food/fountain access held;
+  population fell by 1 and coverage by 34. Stocks rose by 500 and granary units
+  by 100; yearly collections rose by 5, savings by 8, while treasury fell by
+  134. Health fell by 2, blocked houses rose by 2, and farm workers, culture,
+  favor, prosperity, market units and max house level held. This does not
+  establish durable service or policy improvement.
+- [x] Continue from the audited D153 state after all 47 D154 legal-root
+  forecasts independently verified. The indexed request used 6,573 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population fell by 22; food access held and
+  fountain access rose by 9. Coverage rose by 48 and yearly collections by 6.
+  Stocks fell by 200, granary units rose by 200, and market units fell by 88.
+  Savings fell by 14 and treasury by 31; health fell by 2 and farm workers by
+  1. Blocked houses fell by 4; favor, culture, prosperity and max house level
+  held. This does not establish durable service or policy improvement.
+- [x] Continue from the audited D154 state after all 49 D155 legal-root
+  forecasts independently verified. The indexed request used 6,724 prompt
+  tokens; `establish_water_supply_district_3` passed native delivery, independent
+  replay, and audit under the 7,808-token gate. Population fell by 57; food
+  access fell by 14 and fountain access by 3. Coverage fell by 66, while stocks
+  and granary units rose by 100; yearly collections rose by 5. Savings rose by
+  8 and treasury fell by 43. Health rose by 2; farm workers fell by 3 and
+  blocked houses by 14. Culture, favor, prosperity and max house level held.
+  This does not establish durable service or policy improvement.
+- [x] Continue from the audited D155 state after all 48 D156 legal-root
+  forecasts independently verified. The indexed request used 6,991 prompt
+  tokens; `add_school_district_2` passed native delivery, independent replay,
+  and audit under the 7,808-token gate. Population fell by 85; food access fell
+  by 4 and fountain access by 8. Coverage fell by 79; stocks and granary units
+  rose by 200, while market units fell by 604. Yearly collections rose by 1,
+  savings by 8, and treasury fell by 86. Health and farm workers fell by 2 and
+  1; blocked houses fell by 8. Culture, favor, prosperity and max house level
+  held. This does not establish durable service or policy improvement.
+- [x] Continue from the audited D156 state after all 49 D157 legal-root
+  forecasts independently verified. The indexed request used 5,534 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population rose by 17, but food access fell
+  by 9 and fountain access fell by 26 to 0. Coverage rose by 10 and yearly
+  collections by 1; stocks and granary units each fell by 100, while market
+  units rose by 156. Savings fell by 15, treasury by 29 and favor by 5. Health
+  fell by 1; farm workers rose by 2 and blocked houses by 5. This single poor
+  outcome does not establish a general policy effect.
+- [x] Continue from the audited D157 state after all 48 D158 legal-root
+  forecasts independently verified. The indexed request used 5,105 prompt
+  tokens; `adjust_wages_down` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population rose by 111; food access rose by
+  7 and fountain access recovered from 0 to 37. Coverage rose by 65, yearly
+  collections by 3, stocks and granary units by 200, and farm workers by 7.
+  Savings rose by 8, while treasury fell by 33. Blocked houses rose by 16;
+  favor, culture, prosperity and max house level held. The campaign remains
+  un-won and insolvent; this single recovery does not establish durable service
+  or policy improvement.
+- [x] Continue from the audited D158 state after all 48 D159 legal-root
+  forecasts independently verified. The indexed request used 5,914 prompt
+  tokens; `adjust_wages_down` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population rose by 44; food access by 2 and
+  fountain access by 1. Coverage rose by 23, yearly collections by 5, stocks
+  by 400, granary units by 100, savings by 8, health by 2, and farm workers by
+  1. Market units fell by 72 and treasury fell by 33; blocked houses rose by 7.
+  Finances remain insolvent; this does not establish durable service or policy
+  improvement.
+- [x] Continue from the audited D159 state after all 49 D160 legal-root
+  forecasts independently verified. The indexed request used 6,807 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population rose by 6 and food access by 6,
+  but fountain access fell by 38 to 0, yearly collections by 36 to 0, and favor
+  by 5 to 0. Coverage fell by 21; granary units fell by 100 while market units
+  rose by 200. Savings fell by 15 and treasury by 35. Health rose by 2, while
+  farm workers fell by 2 and blocked houses by 4. This single outcome does not
+  establish a general policy effect.
+- [x] Continue from the audited D160 state after all 48 D161 legal-root
+  forecasts independently verified. The indexed request used 6,333 prompt
+  tokens; `add_granary_district_3` passed native delivery, independent replay,
+  and audit under the 7,808-token gate. Population fell by 54 and food access
+  by 5; fountain access and favor remained 0. Coverage rose by 5 and yearly
+  collections by 4, while stocks fell by 2,000 and granary units by 1,500.
+  Market units fell by 44; savings rose by 8 and treasury fell by 138. Health
+  rose by 2, farm workers fell by 2 and blocked houses fell by 14. This is one
+  poor outcome, not evidence of a general policy effect.
+- [x] Continue from the audited D161 state after all 48 D162 legal-root
+  forecasts independently verified. The indexed request used 7,706 prompt
+  tokens; `add_school_district_0` passed native delivery, independent replay,
+  and audit under the 7,808-token gate. Population fell by 85 and food access
+  by 7; fountain access rose by 9. Coverage fell by 79, while yearly collections
+  rose by 3. Stocks rose by 100, granary units by 200, and market units held.
+  Savings rose by 8, treasury fell by 107, health rose by 2, farm workers fell
+  by 3, and blocked houses fell by 6. This is one poor outcome, not evidence of
+  a general policy effect.
+- [x] Continue from the audited D162 state after all 50 D163 legal-root
+  forecasts independently verified. The indexed request used 6,334 prompt
+  tokens; `send_modest_gift` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population rose by 17 and fountain access
+  by 31; food access held. Coverage and yearly collections each rose by 7 and
+  1 respectively. Stocks and granary units rose by 100; market units held.
+  Savings fell by 15 and treasury by 31; health and farm workers rose by 2.
+  Blocked houses rose by 5. This single outcome does not establish a general
+  policy effect.
+- [x] Continue from the audited D163 state after all 49 D164 legal-root
+  forecasts independently verified. The indexed request used 6,706 prompt
+  tokens; `adjust_wages_down` passed native delivery, independent replay, and
+  audit under the 7,808-token gate. Population rose by 37, food access by 5, and
+  fountain access held. Coverage rose by 78 and yearly collections by 3. Stocks
+  and granary units held; market units rose by 156. Savings rose by 8, treasury
+  fell by 31, health fell by 8, and farm staffing held. Blocked houses rose by
+  9. This single outcome does not establish a general policy effect.
+- [x] Continue from the audited D164 state after all 48 D165 legal-root
+  forecasts independently verified. The indexed request used 6,420 prompt
+  tokens; `add_granary_district_3` passed native delivery, independent replay,
+  and audit under the 7,808-token gate. Population fell by 69, culture by 20,
+  food access by 14, and fountain access by 40 to zero. Coverage fell by 34;
+  yearly collections rose by 4. Stocks and granary units fell by 100, market
+  units by 752. Savings rose by 8, treasury fell by 140, health rose by 2, farm
+  workers rose by 2, and blocked houses fell by 16. This is a poor single
+  outcome, not evidence of a general policy effect.
+- [x] Preserve all 34 D166 legal roots and the shared horizons after two market
+  forecasts reached native defeat at tick 4,533. The terminal endpoints and all
+  reached checkpoints passed independent replay. The indexed request stayed
+  within 7,808 tokens; `send_modest_gift` passed native delivery, independent
+  replay, and audit. Population fell by 50 and food access by 52; this poor
+  single result does not establish a general policy effect.
+- [x] Continue from audited D166 at tick 139,200. Keep the terminal-aware
+  forecast contract, explicit terminal outcomes, indexed schema, 7,808-token
+  ceiling, 800-tick delivery, and independent forecast/successor audits. Track
+  population, food and fountain access, treasury, staffing, and native victory
+  state. D167 replayed all 48 roots and delivered `add_school_district_0` under
+  the 5,299-token gate. Population and food access held; health rose by 2. The
+  campaign remains un-won and insolvent; this single result does not establish
+  a general policy effect.
+- [x] Continue from audited D167 at tick 140,000 with the same terminal-aware
+  forecast and independent audit gates. D168 replayed all 51 roots and delivered
+  `adjust_tax_down` under the 4,941-token gate. Population fell by 1, coverage
+  fell by 9, and treasury fell by 28; food access held. This does not establish
+  a general policy effect.
+- [x] Continue from audited D168 at tick 140,800. D169 replayed all 52 roots
+  and delivered `adjust_wages_up` under the 5,064-token gate. Population fell by
+  13, food access by 7, coverage by 36, and treasury by 29; this single result
+  does not establish a general policy effect.
+- [x] Continue from audited D169 at tick 141,600. D170 replayed all 52 roots
+  and delivered `adjust_wages_up` under the 5,075-token gate. Population held
+  while coverage rose by 65; food access held and treasury fell by 29. This
+  single result does not establish a general policy effect.
+- [x] Continue from audited D170 at tick 142,400. D171 replayed all 52 roots
+  and delivered `adjust_wages_up` under the 5,123-token gate. Population and
+  food access held, coverage rose by 94, and yearly collections rose by 5;
+  health fell by 2 and treasury fell by 27. This single result does not
+  establish a general policy effect.
+- [x] Continue from audited D171 at tick 143,200. D172 replayed all 52 roots
+  and delivered `landscape_district_3` under the 5,183-token gate. Population
+  rose by 9, coverage by 2, and health by 1; food access held while collections
+  fell to zero and treasury fell by 75. This single result does not establish
+  a general policy effect.
+- [x] Continue from audited D172 at tick 144,000. D173 replayed all 52 roots
+  and delivered `expand_housing` under the 5,211-token gate. Population and food
+  access held, health rose by 2, but coverage fell by 28 and treasury fell by
+  98. This single result does not establish a general policy effect.
+- [x] Continue from audited D173 at tick 144,800. D174 replayed all 53 roots
+  and delivered `expand_housing` under the 4,903-token gate. Population and food
+  access held, health rose by 2, while coverage fell by 116 and treasury fell
+  by 94. This single result does not establish a general policy effect.
+- [x] Continue from audited D174 at tick 145,600. D175 replayed all 53 roots
+  and delivered `add_temple_district_1` under the 4,893-token gate. Population,
+  food access, and coverage held; health rose by 2 and collections by 1, while
+  treasury fell by 97. This single result does not establish a general policy
+  effect.
+- [x] Continue from audited D175 at tick 146,400. D176 replayed all 53 roots
+  and delivered `protect_farm_40_engineers` under the 4,492-token gate.
+  Population and food access held, but culture fell by 25; coverage and health
+  rose, while treasury fell by 65. This is a poor single outcome, not evidence
+  of a general policy effect.
+- [x] Continue from audited D176 at tick 147,200. D177 replayed all 51 roots
+  and delivered `protect_farm_40_prefecture` under the 4,354-token gate.
+  Population, food, and culture held; collections rose by 2, health by 2, and
+  treasury fell by 65. D176 native diagnostics traced the culture-rating drop
+  to average entertainment falling 6 to 1; it remains low at D177.
+- [x] Continue from audited D177 at tick 148,000. D178 replayed all 51 roots
+  and delivered `protect_farm_40_prefecture` under the 4,371-token gate.
+  Population, food, and culture held; health rose by 2 and collections by 2,
+  while coverage fell by 12 and treasury by 67. Entertainment recovery remains
+  unresolved.
+- [x] Continue from audited D178 at tick 148,800. D179 replayed all 51 roots
+  and delivered `protect_farm_40_prefecture` under the 4,379-token gate.
+  Coverage rose by 83 and collections by 4; population and health fell by 2,
+  while culture held at 15 and treasury fell by 66. Entertainment averaged 1
+  before and after delivery.
+- [x] Continue from audited D179 at tick 149,600. D180 replayed all 51 roots
+  and delivered `protect_farm_40_prefecture` under the 4,854-token gate.
+  Population fell by 5, culture held at 15, and health fell by 2. Coverage fell
+  150 to 120 and treasury fell by 65. Entertainment still averaged 1 with four
+  entertainment buildings; food stocks dropped 2,200 to 200. Independent
+  replay and successor audit passed.
+- [x] Continue from audited D180 at tick 150,400. D181 replayed all 51 roots
+  and again selected `protect_farm_40_prefecture` under the 4,416-token gate.
+  Population and culture held; food stocks recovered 200 to 2,300, while health
+  fell by 2, coverage fell by 4, and treasury fell by 65. Average entertainment
+  remained 1 after delivery. At 4,800 ticks, all 51 forecasts predict the
+  entertainment average falls to 0, including `wait`. Independent replay and
+  successor audit passed.
+- [x] Continue from audited D181 at tick 151,200. D182 used decision-rotated
+  candidate order and selected `add_granary_district_2` under the 4,509-token
+  gate. Population, culture, food access, and stocks held; coverage fell 116 to
+  15, treasury fell by 164, and health fell by 2. This differs from native-order
+  farm-protection selections, but one call cannot establish position bias.
+  Independent replay and successor audit passed.
+- [x] Continue from audited D182 at tick 152,000. D183 used native order and
+  selected `add_library_district_0` under the 4,442-token gate. Population,
+  culture, food access, and coverage held; food stocks fell 2,300 to 400,
+  treasury fell by 117, and health fell by 2. Entertainment averaged 0, and all
+  51 long-horizon forecasts still predict 0. Independent replay and successor
+  audit passed.
+- [x] Continue from audited D183 at tick 152,800. D184 replayed the expanded
+  53-root domain and selected `protect_farm_40_engineers` under the 4,688-token
+  gate. Population rose by 5, coverage by 102, and health by 2; food stocks rose
+  by 100 while treasury fell by 68. Culture held at 15 and entertainment stayed
+  0; all 53 long-horizon forecasts predict 0. Independent replay and successor
+  audit passed.
+- [x] Continue from audited D184 at tick 153,600. D185 selected
+  `landscape_district_0` under the 4,713-token gate. Food stocks recovered 500
+  to 2,500, coverage held at 117, and health rose by 2; treasury fell by 76.
+  Culture held at 15 and entertainment stayed 0 in the actual observation and
+  all 53 long-horizon forecasts. Independent replay and successor audit passed.
+- [x] Continue from audited D185 at tick 154,400. D186 selected
+  `expand_housing` under the 4,630-token gate. Population and coverage held,
+  food stocks rose by 100, health rose by 2, and treasury fell by 103. Fed
+  residents fell by 2; culture stayed 15 and entertainment remained 0 in the
+  actual state and all 52 long-horizon forecasts. Independent replay and
+  successor audit passed.
+- [x] Continue from audited D186 at tick 155,200. D187 selected
+  `add_market_district_3` under the 5,115-token gate. Health rose by 2, while
+  food stocks fell by 2,000, coverage fell by 33, and treasury fell by 82.
+  Fed residents, culture, and fountain access held; entertainment remained 0
+  in the actual state and all 50 long-horizon forecasts. Independent forecast
+  replay, native replay, and successor audit passed.
+- [x] Continue from audited D187 at tick 156,000. D188 selected
+  `protect_farm_40_engineers` under the 5,273-token gate. Food stocks rose by
+  2,100 and health by 2, while coverage fell by 69 and treasury by 74. Fed
+  residents, culture, and fountain access held; entertainment remained 0 in
+  the actual state and all 50 long-horizon forecasts. Independent forecast
+  replay, native replay, and successor audit passed.
+- [x] Continue from audited D188 at tick 156,800. D189 selected `expand_housing`
+  under the 5,326-token gate. Food stocks held, coverage rose by 45, and health
+  rose by 2, while treasury fell by 106. Fed residents, culture, and fountain
+  access held; entertainment remained 0 in the actual state and all 50
+  long-horizon forecasts. Independent forecast replay, native replay, and
+  successor audit passed.
+- [x] Continue from audited D189 at tick 157,600. D190 selected
+  `landscape_district_3` under the 4,211-token gate. Food stocks rose by 100 and
+  coverage by 57, while treasury fell by 96 and health by 2. Fed residents,
+  culture, and fountain access held; entertainment remained 0 in the actual
+  state and all 48 long-horizon forecasts. Independent forecast replay, native
+  replay, and successor audit passed.
+- [x] Continue from audited D190 at tick 158,400. D191 selected
+  `add_library_district_0` under the 4,278-token gate. Food stocks rose by 100,
+  while treasury fell by 122 and health by 2; coverage and fed residents held.
+  Entertainment remained 0 in the actual state and all 49 long-horizon
+  forecasts. A receipt replacement permission error stopped the first attempt
+  before any model call or action; standalone forecast replay then verified all
+  roots, and the prepared case was reused. Native replay and successor audit
+  passed.
+- [x] Continue from audited D191 at tick 159,200. D192 selected
+  `add_granary_district_0` under the 4,532-token gate. Fed residents rose by 25
+  and coverage held, while food stocks fell by 2,000, treasury by 154, and
+  health by 2. Culture and fountain access held; entertainment remained 0 in
+  the actual state and all 53 long-horizon forecasts. Independent forecast
+  replay, native replay, and successor audit passed.
+- [x] Continue from audited D192 at tick 160,000. D193 selected
+  `add_granary_district_0` again under the 4,023-token gate. Food stocks rose
+  by 100, while coverage fell by 102, treasury by 155, and health by 2. Fed
+  residents and culture held; entertainment remained 0 in the actual state and
+  all 53 long-horizon forecasts. Independent forecast replay, native replay,
+  and successor audit passed. Consecutive identical roots are not enough to
+  establish selection stability.
+- [x] Continue from audited D193 at tick 160,800. D194 selected
+  `establish_water_supply_district_1` under the 4,163-token gate. Food stocks
+  and fed residents held; coverage fell by 102, treasury by 157, and health by
+  12. Entertainment remained 0 in the actual state and all 53 long-horizon
+  forecasts. Independent forecast replay, native replay, and successor audit
+  passed.
+- [x] Continue from audited D194 at tick 161,600. D195 selected
+  `expand_housing` under the 4,139-token gate. Food stocks rose by 100,
+  coverage by 102, health by 2, and treasury fell by 68. Fed residents and
+  culture held; entertainment remained 0 in the actual state and all 53
+  long-horizon forecasts. Independent forecast replay, native replay, and
+  successor audit passed.
+- [x] Continue from audited D195 at tick 162,400. D195 selected
+  `expand_housing` under the 4,139-token gate. Food stocks rose by 100,
+  coverage by 102, and health by 2; treasury fell by 68. Fed residents and
+  culture held; entertainment remained 0 in the actual state and all 53
+  long-horizon forecasts. Independent forecast replay, native replay, and
+  successor audit passed.
+- [x] Continue from audited D195 at tick 162,400. D196 selected
+  `send_lavish_gift` under the 2,381-token gate. Population rose by 9 and fed
+  residents by 7; health rose by 2. Food stocks fell by 200, personal savings
+  by 214, and treasury by 48; favor remained 0. Entertainment remained 0 in the
+  actual state and all 10 long-horizon forecasts. Independent forecast replay,
+  native replay, and successor audit passed. This one step does not establish
+  the selected action caused the changes or a general policy improvement.
+- [x] Continue from audited D196 at tick 163,200. After an initial zero-call
+  model-placement failure, D197 selected `send_modest_gift` under the
+  2,272-token gate. Population fell by 5, food stocks rose by 100, favor rose
+  to 1, and health rose by 2; personal savings and treasury fell. Entertainment
+  remained 0 in the actual state and all 8 long-horizon forecasts. Independent
+  forecast replay, native replay, and successor audit passed.
+- [x] Continue from audited D197 at tick 164,000. After a zero-call retry caused
+  by the prior model placement still being loaded, D198 selected
+  `landscape_district_3` under the 2,216-token gate. Coverage fell by 102,
+  treasury by 63, while population and food access held and health rose by 2.
+  Entertainment remained 0 in the actual state and all 7 long-horizon
+  forecasts. Independent forecast replay, native replay, and successor audit
+  passed.
+- [x] Continue from audited D198 at tick 164,800. After one zero-call startup
+  failure during the prior model's unload window, D199 selected `landscape_district_2`
+  under the 2,245-token gate. Health rose by 2 and food stocks by 100;
+  coverage remained 15 and treasury fell by 103. Entertainment remained 0 in
+  the actual state and all 7 long-horizon forecasts. Independent forecast
+  replay, native replay, and successor audit passed.
+- [x] Continue from audited D199 at tick 165,600. D200 selected `adjust_tax_up`
+  under the 2,262-token gate. Coverage recovered by 102, yearly collections
+  doubled from 4 to 8, food stocks rose by 100, and health by 2; treasury fell
+  by 49. Entertainment remained 0 in the actual state and all 7 long-horizon
+  forecasts. Independent forecast replay, native replay, and successor audit
+  passed. One checkpoint does not establish sustainable improvement.
+- [x] Continue from audited D200 at tick 166,400. D201 selected
+  `adjust_tax_up` again under the 2,258-token gate. Coverage held at 117,
+  yearly collections rose by 4, and health by 2; population fell by 5, favor
+  returned to 0, and treasury fell by 49. Entertainment remained 0 in the
+  actual state and all 7 long-horizon forecasts. Independent forecast replay,
+  native replay, and successor audit passed. Consecutive identical roots do
+  not establish stability.
+- [x] Continue from audited D201 at tick 167,200. D202 selected
+  `adjust_tax_up` for a third consecutive checkpoint under the 2,262-token
+  gate. Coverage held at 117, collections rose by 5, and food stocks by 100;
+  health fell by 2 and treasury by 48. Entertainment remained 0 in the actual
+  state and all 7 long-horizon forecasts. Independent forecast replay, native
+  replay, and successor audit passed. Repeated choices do not establish
+  policy stability.
+- [x] Continue from audited D202 at tick 168,000. D203 selected
+  `adjust_tax_up` for a fourth consecutive checkpoint under the 2,271-token
+  gate. Collections rose by 5 and savings by 8, but population fell by 7,
+  food access by 18, coverage by 50, health by 2, and treasury by 48.
+  Entertainment remained 0 in the actual state and all 7 long-horizon
+  forecasts. Independent forecast replay, native replay, and successor audit
+  passed. Repeated roots do not establish stability.
+- [x] Continue from audited D203 at tick 168,800. D204 selected
+  `adjust_tax_up` for a fifth consecutive checkpoint under the 2,276-token
+  gate. Collections held and savings rose by 8, but population fell by 10,
+  food access by 2, coverage by 52, health by 2, and treasury by 54.
+  Entertainment remained 0 in the actual state and all 7 long-horizon
+  forecasts. Independent forecast replay, native replay, and successor audit
+  passed. Repeated selections do not establish stability.
+- [x] Continue from audited D204 at tick 169,600. D205 selected
+  `adjust_tax_down` after five consecutive increases under the 2,191-token
+  gate. Coverage rose by 69 and health by 5, but population fell by 14, food
+  access by 5, and treasury by 51. Entertainment remained 0 in the actual
+  state and all 7 long-horizon forecasts. Independent forecast replay, native
+  replay, and successor audit passed.
+- [x] Continue from audited D205 at tick 170,400. D206 selected
+  `adjust_tax_down` again under the 2,423-token gate. Coverage rose by 26,
+  health held, food stocks by 100, and collections by 4; the deficit widened
+  by 49. Population and food access held. Entertainment remained 0 in the
+  actual state and all 9 long-horizon forecasts. Independent forecast replay,
+  native replay, and successor audit passed.
+- [x] Continue from audited D206 at tick 171,200. D207 selected
+  `adjust_tax_down` again under the 2,434-token gate. Food stocks rose by 100,
+  collections by 4, and savings by 8; coverage, health, population, and food
+  access held, while treasury fell by 49. Entertainment remained 0 in the
+  actual state and all 9 long-horizon forecasts. Independent forecast replay,
+  native replay, and successor audit passed. Consecutive choices do not
+  establish a policy effect.
+- [x] Continue from audited D207 at tick 172,000. D208 selected
+  `adjust_tax_down` for a third consecutive checkpoint under the 2,397-token
+  gate. Population rose by 6, food access by 3, and food stocks by 100;
+  coverage and health held. Treasury fell by 50, and yearly collections were
+  0 at the checkpoint. Entertainment remained 0 in the actual state and all 9
+  long-horizon forecasts. Independent forecast replay, native replay, and
+  successor audit passed.
+- [x] Continue from audited D208 at tick 172,800. D209 selected
+  `adjust_tax_down` for a fourth consecutive checkpoint under the 2,403-token
+  gate. Population, food access, and health held, but coverage fell by 95,
+  food stocks by 100, and collections were 0 again; treasury fell by 54.
+  Entertainment remained 0 in the actual state and all 9 long-horizon
+  forecasts. Independent forecast replay, native replay, and successor audit
+  passed.
+- [x] Continue from audited D209 at tick 173,600. D210 selected
+  `adjust_tax_down` for a fifth consecutive checkpoint under the 2,435-token
+  gate. Population, food access, and health held, but coverage stayed at 15,
+  collections at 0, food stocks rose by 100, and treasury fell by 54.
+  Entertainment was 0 in the actual state and all nine branches; one terminated
+  before tick 4,800. Independent forecast replay, native replay, and successor
+  audit passed.
+- [x] Continue from audited D210 at tick 174,400. D211 selected
+  `adjust_tax_down` for a sixth consecutive checkpoint under the 2,407-token
+  gate. Coverage rose by 83 and collections from 0 to 1, but population fell
+  by 12, food access by 5, and treasury by 53. Entertainment was 0 in the
+  actual and all 9 branch end states. Independent forecast replay, native
+  replay, and successor audit passed.
+- [x] Continue from audited D211 at tick 175,200. D212 selected
+  `adjust_tax_down` for a seventh consecutive checkpoint under the 2,378-token
+  gate. Coverage rose by 83, collections from 1 to 2, and food stocks by 100;
+  health, population, and food access held, while treasury fell by 53.
+  Entertainment was 0 in the actual state and all 9 branch end states.
+  Independent forecast replay, native replay, and successor audit passed.
+- [x] Continue from audited D212 at tick 176,000. D213 selected
+  `adjust_tax_down` for an eighth consecutive checkpoint under the 2,410-token
+  gate. Population, fed residents, coverage, and health held; food stocks fell
+  by 600 and treasury by 55, while collections held at 2. Entertainment was 0
+  in the actual state and all 9 branch end states. Independent forecast replay,
+  native replay, and successor audit passed.
+- [x] Continue from audited D213 at tick 176,800. D214 selected
+  `adjust_tax_down` for a ninth consecutive checkpoint under the 2,393-token
+  gate. Food stocks rose by 700, but coverage fell by 83; population, food
+  access, and health held, and treasury fell by 55. Entertainment was 0 in the
+  actual state and all 9 branch end states. Independent forecast replay,
+  native replay, and successor audit passed.
+- [x] Continue from audited D214 at tick 177,600. D215 selected
+  `adjust_tax_down` for a tenth consecutive checkpoint under the 2,372-token
+  gate. Food stocks rose by 100; population, food access, coverage, and health
+  held. Collections held at 2 and treasury fell by 56. Entertainment was 0 in
+  the actual state and all 9 branch end states. Independent forecast replay,
+  native replay, and successor audit passed.
+- [x] Continue from audited D215 at tick 178,400. D216 selected
+  `adjust_wages_down` under the 2,367-token gate, ending repeated tax-root
+  selections. Coverage rose by 83, but food stocks fell by 700 and treasury by
+  56; population, food access, health, and collections held. Entertainment was
+  0 in the actual state and all 8 branch end states. Independent forecast
+  replay, native replay, and successor audit passed.
+- [x] Continue from audited D216 at tick 179,200. D217 selected
+  `adjust_wages_down` under the 2,385-token gate. Food stocks rose by 800;
+  population, food access, coverage, and health held; collections held at 2
+  and treasury fell by 56. Two pre-inference attempts were blocked by a stale
+  Ollama alias; after clearing it, the decision passed forecast replay, native
+  replay, and independent audit. The short-term improvement in food stocks is
+  not yet sustained evidence.
+- [x] Represent Gym-wrapper bankruptcy as a distinct `bankrupt` forecast
+  outcome, separate from native `won` and `lost`. Require the exact bridge
+  message, replay the terminal tick, and verify treasury below -5,000 in both
+  replay and audit evidence. The first D218 attempt exposed the missing status;
+  the retry retained both bankruptcy branches in the model menu.
+- [x] Continue from audited D217 at tick 180,000. D218 selected
+  `adjust_wages_down` under the 2,424-token gate. Two housing roots forecast
+  bankruptcy at tick 184,642; the selected 800-tick delivery held population,
+  food access, coverage, and health, but stocks fell by 700 and treasury by 55.
+  Independent forecast replay, native replay, and successor audit passed.
+- [x] Continue from audited D218 at tick 180,800. D219 selected
+  `adjust_wages_down` under the 2,470-token gate. All 8 forecast roots ended in
+  bankruptcy at tick 184,642; the delivered 800 ticks held population, food
+  access, and health but coverage fell by 48. Stocks rose by 100 and treasury
+  fell by 55. Forecast replay, native replay, and successor audit passed.
+- [x] Continue from audited D219 at tick 181,600. D220 again selected
+  `adjust_wages_down`; seven other roots forecast bankruptcy at tick 183,842,
+  while this root reached the same stop at tick 184,642. Delivery raised
+  population by 2 and food access by 1, but coverage fell by 35, collections
+  fell to 0, and treasury fell by 55. Stocks rose by 100; replay and audit
+  passed. This extends forecasted survival without demonstrating recovery.
+- [x] Continue from audited D220 at tick 182,400. D221 selected
+  `landscape_district_3` under the 2,583-token gate after five wage reductions.
+  Coverage rose by 83 and max house level reached 3, while treasury fell by
+  106 to 119 above bankruptcy. All 9 roots still forecast bankruptcy; native
+  replay and independent audit passed.
+- [x] Continue from audited D221 at tick 183,200. D222 selected
+  `landscape_district_2` under the 2,476-token gate. Coverage held at 98 and
+  stocks rose by 100, but treasury fell to 14 denarii above bankruptcy. The
+  selected branch forecasts bankruptcy in 1,442 ticks; all 8 branches
+  terminate within 2,242 ticks. Native replay and independent audit passed.
+- [x] Attempt continuation from audited D222 at tick 184,000. D223 selected
+  `adjust_wages_up`; all seven legal roots independently reached the exact Gym
+  bankruptcy stop after 642 ticks. Native replay and the partial-terminal
+  successor audit verified the trace and treasury -5,036. No 800-tick decision
+  completed, so this episode is terminal.
+- [x] Branch from an earlier solvent, audited Tarraco checkpoint. D224
+  continued from tick 146,400 with population 225, culture 40, and treasury
+  -1,474; `expand_housing` raised coverage 36 to 81 over 800 native ticks,
+  while culture fell to 15. All 53 legal-root forecasts were independently
+  replayed; native successor replay and audit passed.
+- [x] Continue from audited D224 at tick 147,200. D225 selected
+  `add_library_district_0`: collections rose 7 to 9 and health 51 to 53, but
+  coverage fell 81 to 79 while culture held at 15. All 49 roots passed forecast
+  replay; native replay and successor audit passed.
+- [x] Continue from audited D225 at tick 148,000. D226 selected
+  `protect_farm_40_prefecture`: health rose 53 to 55 and collections 9 to 11,
+  while coverage fell 79 to 67 and culture stayed at 15. All 51 roots passed
+  forecast replay; native replay and successor audit passed.
+- [x] Continue from audited D226 at tick 148,800. D227 selected
+  `protect_farm_40_prefecture` again: coverage rose 67 to 150 and collections
+  11 to 15, while population fell by two and health by two. All 51 roots passed
+  forecast replay; native replay and successor audit passed.
+- [x] Continue from audited D227 at tick 149,600. D228 selected
+  `protect_farm_40_prefecture` under the 4,841-token schema gate. All 51 roots
+  passed forecast replay; native replay and independent audit passed. Coverage
+  fell 150 to 120 and population 223 to 218; health fell 53 to 51, stocks
+  2,200 to 200, and treasury -1,819 to -1,885. Food access held at 49,
+  collections rose 15 to 19, and culture remained 15. This continues the mixed
+  tradeoffs and makes the sharp stock drawdown a priority to inspect.
+- [x] Continue from audited D228 at tick 150,400. D229 selected
+  `protect_farm_40_prefecture` under the 4,587-token schema gate. All 51 roots
+  passed forecast replay; native replay and independent audit passed. Food
+  stocks recovered 200 to 2,300, population held at 218, and collections rose
+  19 to 22. Coverage slipped 120 to 116, health 51 to 49, and treasury
+  -1,885 to -1,951; food access held at 49 and culture at 15.
+- [x] Continue from audited D229 at tick 151,200. D230 selected
+  `protect_farm_40_prefecture` under the 4,659-token schema gate. All 51 roots
+  passed forecast replay; native replay and independent audit passed. Food
+  stocks held at 2,300 and population at 218, but coverage fell 116 to 15, fed
+  residents 49 to 47, health 49 to 47, and treasury -1,951 to -2,019. Culture
+  remained 15 and yearly collections rose 22 to 23.
+- [x] Continue from audited D230 at tick 152,000. D231 selected
+  `protect_farm_40_prefecture` under the 4,767-token schema gate. All 51 roots
+  passed forecast replay; native replay and independent audit passed. Coverage
+  remained 15, fed residents 47, and population 218; health fell 47 to 45,
+  stocks 2,300 to 400, and treasury -2,019 to -2,089. Culture stayed 15.
+- [x] Continue from audited D231 at tick 152,800. D232 selected
+  `protect_farm_40_prefecture` under the 4,739-token schema gate. All 51 roots
+  passed forecast replay; native replay and independent audit passed. Coverage
+  rebounded 15 to 117 and population 218 to 225; health rose 45 to 47. Food
+  access held at 47 and stocks rose 400 to 500, while treasury fell -2,089 to
+  -2,156 and yearly collections fell 23 to 0.
+- [x] Continue from audited D232 at tick 153,600. D233 selected
+  `protect_farm_40_prefecture` under the 4,790-token schema gate. All 51 roots
+  passed forecast replay; native replay and independent audit passed. Coverage
+  held at 117 and population at 225; health rose 47 to 49, stocks 500 to 2,500,
+  and collections 0 to 3. Treasury fell -2,156 to -2,224; food access stayed
+  47 and culture 15.
+- [x] Continue from audited D233 at tick 154,400. D234 selected
+  `expand_housing` under the 4,411-token schema gate. All 49 roots passed
+  forecast replay; native replay and independent audit passed. Coverage held at
+  117, health rose 49 to 51, stocks 2,500 to 2,600, and collections 3 to 6.
+  Population held at 225 and food access at 47; treasury fell -2,224 to -2,325.
+- [x] Continue from audited D234 at tick 155,200. D235 selected
+  `add_granary_district_3` under the 3,968-token schema gate. All 49 roots
+  passed forecast replay; native replay and independent audit passed. Stocks
+  held at 2,600, food access at 47, health rose 51 to 53, and collections 6 to
+  9. Coverage fell 117 to 84 and treasury -2,325 to -2,473; population held at
+  225 and culture at 15.
+- [ ] Continue from audited D247 at tick 165,600. Inspect the granary action's
+  effect on service coverage, staffing, and treasury while food access holds.
+  Require complete forecast replay, native replay, and independent audit.
+
+## Campaign Completion And Optimization
+
+- [ ] Demonstrate sustained food delivery, useful service coverage, housing
+  evolution, staffing, and solvent finances under native rules.
+- [ ] Demonstrate all native Tarraco win conditions over the required annual
+  updates; short population-growth prefixes are not sufficient.
+- [ ] Once reliable wins exist, compare native time-to-victory across repeated
+  runs with documented seeds/settings, costs, failures, and inference time.
+- [ ] Extend to additional peaceful missions only when the first mission's
+  validity and performance are established. Combat remains out of scope.
+
+## Artifacts And Review
+
+- [ ] Continue creating real native saves, six diagnostics and review notes
+  for every actual campaign run, using the established directory convention.
+- [ ] Render at least one final native save through graphical Julius with
+  the real game assets, and retain `final.png` for manual review.
+- [ ] Establish a repeatable real-asset screenshot workflow if practical;
+  keep manual/pending status explicit until it actually works.
+- [ ] Update this checklist and the results summary at each checkpoint,
+  linking new evidence and preserving historical failed experiments.
+
+## Constraints To Preserve
+
+No population caps, modified victory rules, human-prescribed build order,
+combat, fabricated evidence, or unvalidated future actions. Do not commit
+original game assets, generated runs, environments, or trained models.
+Preserve unrelated staged work. The previous DLL security block was resolved
+by the user; it is not a current blocker and no security-policy changes are
+part of this work.
