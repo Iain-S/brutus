@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-06. D220 bankruptcy forecasts and audit are recorded in
+Updated: 2026-12-06. D221 bankruptcy forecasts and audit are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1227,10 +1227,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   population by 2 and food access by 1, but coverage fell by 35, collections
   fell to 0, and treasury fell by 55. Stocks rose by 100; replay and audit
   passed. This extends forecasted survival without demonstrating recovery.
-- [ ] Continue from audited D220 at tick 182,400 while the native episode is
-  active. Find a legal choice that can restore coverage and collections or
-  extend solvency without losing population, food access, or health. Preserve
-  the exact bankruptcy evidence and all schema, replay, and audit gates.
+- [x] Continue from audited D220 at tick 182,400. D221 selected
+  `landscape_district_3` under the 2,583-token gate after five wage reductions.
+  Coverage rose by 83 and max house level reached 3, while treasury fell by
+  106 to 119 above bankruptcy. All 9 roots still forecast bankruptcy; native
+  replay and independent audit passed.
+- [ ] Continue from audited D221 at tick 183,200 while the native episode is
+  active. Preserve the coverage and housing gain while preventing bankruptcy
+  and restoring collections; protect food access, population, and health.
+  Keep all forecast, schema, replay, and audit gates.
 
 ## Campaign Completion And Optimization
 

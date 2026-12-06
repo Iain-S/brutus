@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest native delivery and model decision: D220.
+Updated: 2026-12-06. Latest native delivery and model decision: D221.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,7 +27,7 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D220 at tick 182,400: population 187, culture 15,
+latest audited native state is D221 at tick 183,200: population 187, culture 15,
 prosperity 0, favor 0, health 50, food access 53, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
@@ -3906,3 +3906,20 @@ loaded; after unload, the retry completed. Run:
 `runs/tarraco/2026-12-06/20261206T011559.113221Z_native-order-successor_b478d50f/`;
 forecast receipt: `runs/tarraco/2026-12-06/20261206T011559.113221Z_native-order-successor_b478d50f/case-00/forecast-replay.json`;
 successor replay: `runs/tarraco/2026-12-06/20261206T012541.803889Z_native-successor-replay_a5b13be7/`.
+
+
+D221 continued from audited D220 at tick 182,400. The indexed menu used 2,583
+prompt tokens and selected `landscape_district_3`, the first root change after
+five consecutive wage reductions. All 9 roots forecast Gym bankruptcy within
+3,842 ticks; the two landscape roots and `adjust_wages_up` ended earlier at
+3,042 ticks. Forecast replay verified each exact endpoint. Native delivery of
+800 ticks, independent replay through tick 183,200, and successor audit passed.
+Population held at 187 and food access rose 53 to 53 (held); coverage rose 15
+to 98, max house level rose to 3, and health held at 50. Stocks held at 1,500,
+personal savings rose 199 to 207, yearly collections stayed at 0, and treasury
+fell -4,775 to -4,881, leaving 119 denarii above the bankruptcy threshold.
+Fountain access and favor remained 0. The coverage rebound is useful, but
+solvency remains critical and the full forecast still ends in bankruptcy. Run:
+`runs/tarraco/2026-12-06/20261206T013050.818963Z_native-order-successor_1f748c1f/`;
+forecast receipt: `runs/tarraco/2026-12-06/20261206T013050.818963Z_native-order-successor_1f748c1f/case-00/forecast-replay.json`;
+successor replay: `runs/tarraco/2026-12-06/20261206T014134.168858Z_native-successor-replay_26f8ba44/`.
