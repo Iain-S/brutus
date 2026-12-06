@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest verified native delivery: D241; latest terminal attempt: D223.
+Updated: 2026-12-06. Latest verified native delivery: D242; latest terminal attempt: D223.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -4165,3 +4165,7 @@ D240 continued from audited D239 at tick 159,200. Its indexed PydanticAI respons
 
 D241 continued from audited D240 at tick 160,000. Its indexed PydanticAI response passed schema validation and selected `landscape_district_3`. All 8 legal roots passed the 4,800-tick forecast and independent replay gates. Native delivery completed all 800 ticks; native replay and independent successor audit verified the model binding, trace, endpoint, diagnostics, maps, and resource identity. At tick 160,800, population held at 225, food access at 47, culture at 15, and favor at 8. Farm workers rose 7 to 10 and food stocks rose 1,300 to 1,400. Coverage fell 117 to 15, health fell 51 to 49, and treasury fell -2,792 to -2,892. Collections remained 18. Native victory remains false. Run:
 `runs/tarraco/2026-12-06/20261206T153038.700996Z_native-order-successor_c232039f/`; forecast replay: `runs/tarraco/2026-12-06/20261206T153134.295213Z_native-order-forecast-replay_498b2363/`; native replay: `runs/tarraco/2026-12-06/20261206T153942.291688Z_native-successor-replay_ea6a7e14/`.
+
+
+D242 continued from audited D241 at tick 160,800. Its indexed PydanticAI response passed schema validation and selected `adjust_tax_up`. All 9 legal roots passed the 4,800-tick forecast and independent replay gates. Native delivery completed all 800 ticks; native replay and independent successor audit verified the model binding, trace, endpoint, diagnostics, maps, and resource identity. At tick 161,600, population held at 225, food access at 47, culture at 15, and favor at 8. Food stocks held at 1,400 and coverage at 15. Health fell 49 to 37 and treasury fell -2,892 to -2,939; farm workers and yearly collections held at 10 and 18. Native victory remains false. Run:
+`runs/tarraco/2026-12-06/20261206T154437.980208Z_native-order-successor_b051a87e/`; forecast replay: `runs/tarraco/2026-12-06/20261206T154534.788954Z_native-order-forecast-replay_c88cab3e/`; native replay: `runs/tarraco/2026-12-06/20261206T155438.735854Z_native-successor-replay_e7dca4e3/`.
