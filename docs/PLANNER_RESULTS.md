@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-06. Latest verified native delivery: D227; latest terminal attempt: D223.
+Updated: 2026-12-06. Latest verified native delivery: D229; latest terminal attempt: D223.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,8 +27,8 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D222 at tick 184,000: population 187, culture 15,
-prosperity 0, favor 0, health 50, food access 53, and fountain access 0.
+latest audited native state is D229 at tick 151,200: population 218, culture 15,
+prosperity 0, favor 0, health 49, food access 49, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -4022,3 +4022,33 @@ victory remains false. Run:
 `runs/tarraco/2026-12-06/20261206T051400.655861Z_native-order-successor_81cfd880/`;
 forecast replay: `runs/tarraco/2026-12-06/20261206T051558.607471Z_native-order-forecast-replay_2f289e07/`;
 native replay: `runs/tarraco/2026-12-06/20261206T055811.068430Z_native-successor-replay_b03078d5/`.
+
+
+D228 continued from audited D227 at tick 149,600. Its indexed PydanticAI
+response passed schema validation (4,841 prompt tokens) and selected
+`protect_farm_40_prefecture`. All 51 legal roots passed the 4,800-tick forecast
+and independent replay gates. Native delivery completed all 800 ticks; native
+replay and independent successor audit verified the model binding, trace,
+endpoint, diagnostics, maps, and resource identity. At tick 150,400, population
+fell 223 to 218, culture held at 15, food access held at 49, and coverage fell
+150 to 120. Collections rose 15 to 19, while health fell 53 to 51, treasury
+fell -1,819 to -1,885, food stocks fell 2,200 to 200, and savings rose 116 to
+124. Native victory remains false. Run:
+`runs/tarraco/2026-12-06/20261206T060305.467286Z_native-order-successor_039c7bcd/`;
+forecast replay: `runs/tarraco/2026-12-06/20261206T060503.085949Z_native-order-forecast-replay_8de4cf2f/`;
+native replay: `runs/tarraco/2026-12-06/20261206T064711.824032Z_native-successor-replay_416ce5b6/`.
+
+
+D229 continued from audited D228 at tick 150,400. Its indexed PydanticAI
+response passed schema validation (4,587 prompt tokens) and selected
+`protect_farm_40_prefecture`. All 51 legal roots passed the 4,800-tick forecast
+and independent replay gates. Native delivery completed all 800 ticks; native
+replay and independent successor audit verified the model binding, trace,
+endpoint, diagnostics, maps, and resource identity. At tick 151,200, population
+held at 218, culture at 15, and food access at 49. Stocks recovered 200 to
+2,300, collections rose 19 to 22, and savings rose 124 to 132. Coverage fell
+120 to 116, health 51 to 49, and treasury -1,885 to -1,951. Native victory
+remains false. Run:
+`runs/tarraco/2026-12-06/20261206T065255.769282Z_native-order-successor_914e1da5/`;
+forecast replay: `runs/tarraco/2026-12-06/20261206T065456.574437Z_native-order-forecast-replay_2b7b9bad/`;
+native replay: `runs/tarraco/2026-12-06/20261206T073711.664347Z_native-successor-replay_cc76013b/`.

@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-06. D223 bankruptcy and the D224-D227 audited continuation are recorded in
+Updated: 2026-12-06. D223 bankruptcy and the D224-D229 audited continuation are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1259,10 +1259,23 @@ general model diagnosis or improved campaign play. See results for the full tabl
   `protect_farm_40_prefecture` again: coverage rose 67 to 150 and collections
   11 to 15, while population fell by two and health by two. All 51 roots passed
   forecast replay; native replay and successor audit passed.
-- [ ] Continue from audited D227 at tick 149,600. Preserve food access and
-  treasury headroom, retain the coverage gain without further population or
-  health loss, and recover culture; require complete forecast replay, native
-  replay, and independent audit for the next bounded decision.
+- [x] Continue from audited D227 at tick 149,600. D228 selected
+  `protect_farm_40_prefecture` under the 4,841-token schema gate. All 51 roots
+  passed forecast replay; native replay and independent audit passed. Coverage
+  fell 150 to 120 and population 223 to 218; health fell 53 to 51, stocks
+  2,200 to 200, and treasury -1,819 to -1,885. Food access held at 49,
+  collections rose 15 to 19, and culture remained 15. This continues the mixed
+  tradeoffs and makes the sharp stock drawdown a priority to inspect.
+- [x] Continue from audited D228 at tick 150,400. D229 selected
+  `protect_farm_40_prefecture` under the 4,587-token schema gate. All 51 roots
+  passed forecast replay; native replay and independent audit passed. Food
+  stocks recovered 200 to 2,300, population held at 218, and collections rose
+  19 to 22. Coverage slipped 120 to 116, health 51 to 49, and treasury
+  -1,885 to -1,951; food access held at 49 and culture at 15.
+- [ ] Continue from audited D229 at tick 151,200. Inspect food production and
+  staffing alongside the selected root's treasury and coverage forecast, then
+  choose one fresh bounded order only after full forecast replay, native replay,
+  and independent audit. No native victory has been demonstrated.
 
 ## Campaign Completion And Optimization
 
