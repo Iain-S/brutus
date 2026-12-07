@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-07. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, and the D83 rebranch through D111 are recorded in
+Updated: 2026-12-07. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, and the D83 rebranch through D112 are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1538,7 +1538,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   `expand_housing`; all 53 roots, native replay, and independent audit passed.
   Population fell by 12, coverage by 93, food access held, health fell by 2,
   treasury fell by 91, and stocks rose by 200. Victory remains false.
-- [ ] Continue the D83 rebranch from audited D111 at tick 95,200. Track native
+- [x] Continue from audited D111 at tick 95,200. D112 selected
+  `expand_housing`; all 53 roots, native replay, and independent audit passed.
+  Population fell by 1, coverage rose by 16, food access held, health fell by 2,
+  treasury fell by 96, stocks rose by 100, prosperity fell to 0, and favor to 17.
+- [ ] Continue the D83 rebranch from audited D112 at tick 96,000. Track native
   victory measures, service access, staffing, food reserves, and remaining
   mission time; retain full root replay, native delivery, and audit gates.
 
