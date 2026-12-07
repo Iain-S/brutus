@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-07. Latest verified native delivery: D85 on the D83 rebranch; latest terminal attempt: D279.
+Updated: 2026-12-07. Latest verified native delivery: D86 on the D83 rebranch; latest terminal attempt: D279.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -4319,3 +4319,6 @@ After the D279 scenario loss, a fresh branch resumed from audited D83 at tick 72
 
 D85 continued the D83 rebranch from audited D84 at tick 73,600. Its indexed PydanticAI response passed schema validation and selected `add_forum_district_1` (candidate index 34). All 54 legal roots passed independent 4,800-tick native forecast replay. Native delivery completed 800 ticks; native replay and independent successor audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 74,400, population fell 309 to 293, culture held at 40, and favor fell 38 to 33. Coverage fell 214 to 130 while residents with food held at 36 and fountain access remained 0. Food stocks held at 2,700; health rose 32 to 34 and farm workers fell 14 to 12. Yearly collections rose 64 to 70. Treasury rose 42 to 5,938; the finance diagnostic records a native 6,000-denarii donation during the interval, so this increase is not attributed to the selected forum action. Native victory remains false. Run:
 `runs/tarraco/2026-12-07/20261207T013012.049229Z_native-order-successor_70c7de98/`; forecast replay: `runs/tarraco/2026-12-07/20261207T013154.539680Z_native-order-forecast-replay_dbe1ff52/`; native replay: `runs/tarraco/2026-12-07/20261207T015523.890847Z_native-successor-replay_41fb0e27/`.
+
+D86 continued the D83 rebranch from audited D85 at tick 74,400. Its indexed PydanticAI response passed schema validation and selected `expand_housing` (candidate index 53). All 54 legal roots passed independent 4,800-tick native forecast replay. Native delivery completed 800 ticks; native replay and independent successor audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 75,200, population rose 293 to 323, culture held at 40, and favor held at 33. Coverage rose 130 to 144; residents with food held at 36 and fountain access at 0. Farm workers rose 12 to 18 and health 34 to 36. Yearly collections rose 70 to 75. Food stocks fell 2,700 to 1,300 and treasury fell 5,938 to 5,844. Native victory remains false. Run:
+`runs/tarraco/2026-12-07/20261207T020035.902613Z_native-order-successor_db491461/`; forecast replay: `runs/tarraco/2026-12-07/20261207T020219.357543Z_native-order-forecast-replay_9b2a990c/`; native replay: `runs/tarraco/2026-12-07/20261207T022611.351718Z_native-successor-replay_8660decd/`.
