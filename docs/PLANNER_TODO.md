@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-07. D223 bankruptcy and the D224-D278 audited continuation are recorded in
+Updated: 2026-12-07. D223 bankruptcy, the D224-D278 audited continuation, and D279 scenario loss are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1417,9 +1417,13 @@ general model diagnosis or improved campaign play. See results for the full tabl
   passed. At tick 190,400 population held at 155 and stocks rose to 1,800,
   but coverage fell from 100 to 10; food access held at 12. Workers fell to 6
   and treasury to -4,967.
-- [ ] Continue from audited D278 at tick 190,400. Track coverage, food access,
-  housing, staffing, health, favor, victory measures and finances separately;
-  require the full forecast, native replay, and independent audit gates.
+- [x] Attempt continuation from audited D278 at tick 190,400. D279 selected
+  `adjust_tax_down`; all seven legal roots replayed to scenario loss at tick
+  87. The selected trace matched native replay exactly, which verified final
+  state, diagnostics, and maps. No 800-tick decision completed. The existing
+  partial-terminal audit only recognizes bankruptcy, so it did not classify
+  this scenario-loss terminal. All roots lose at the same tick; no D280 state
+  is available from this continuation.
 
 ## Campaign Completion And Optimization
 
