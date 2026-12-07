@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-07. Latest verified native delivery: D105 on the D83 rebranch; latest terminal attempt: D279.
+Updated: 2026-12-07. Latest verified native delivery: D106 on the D83 rebranch; latest terminal attempt: D279.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,9 +27,9 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D105 on the D83 rebranch at tick 90,400:
-population 335, culture 40, prosperity 2, favor 21, health 48, treasury 2,676,
-food stocks 3,000, food access 27, and fountain access 0.
+latest audited native state is D106 on the D83 rebranch at tick 91,200:
+population 315, culture 40, prosperity 2, favor 21, health 50, treasury 2,583,
+food stocks 3,200, food access 34, and fountain access 0.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -4380,3 +4380,6 @@ D104 continued the D83 rebranch from audited D103 at tick 88,800. Its indexed Py
 
 D105 continued the D83 rebranch from audited D104 at tick 89,600. Its indexed PydanticAI response passed schema validation and selected `expand_housing` (candidate index 56). All 57 legal roots passed independent 4,800-tick native forecast replay. Native delivery completed 800 ticks; native replay and independent successor audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 90,400, population held at 335, culture at 40, and prosperity at 2, while favor fell 24 to 21. Coverage fell 237 to 235; residents with food held at 27 and fountain access at 0. Farm workers rose 16 to 17, health rose 46 to 48, food stocks fell 3,700 to 3,000, and treasury fell 2,768 to 2,676. Yearly collections rose by 11. Native victory remains false. Run:
 `runs/tarraco/2026-12-07/20261207T124111.030838Z_native-order-successor_451df09d/`; forecast replay: `runs/tarraco/2026-12-07/20261207T124302.907455Z_native-order-forecast-replay_4dfd192e/`; native replay: `runs/tarraco/2026-12-07/20261207T131248.757987Z_native-successor-replay_827b2534/`.
+
+D106 continued the D83 rebranch from audited D105 at tick 90,400. Its indexed PydanticAI response passed schema validation and selected `expand_housing` (candidate index 56). All 57 legal roots passed independent 4,800-tick native forecast replay. Native delivery completed 800 ticks; native replay and independent successor audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 91,200, population fell 335 to 315, culture held at 40, prosperity at 2, and favor at 21. Coverage fell 235 to 150, while residents with food rose 27 to 34 and fountain access remained 0. Farm workers fell 17 to 16, health rose 48 to 50, food stocks rose 3,000 to 3,200, and treasury fell 2,676 to 2,583. Yearly collections rose by 7. Native victory remains false. Run:
+`runs/tarraco/2026-12-07/20261207T131731.488464Z_native-order-successor_0ba5ced8/`; forecast replay: `runs/tarraco/2026-12-07/20261207T131927.656074Z_native-order-forecast-replay_5b1aacf5/`; native replay: `runs/tarraco/2026-12-07/20261207T134928.816819Z_native-successor-replay_5c60eac2/`.
