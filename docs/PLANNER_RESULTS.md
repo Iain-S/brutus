@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-07. Latest verified native delivery: D278; latest terminal attempt: D279.
+Updated: 2026-12-07. Latest verified native delivery: D84 rebranch from D83; latest terminal attempt: D279.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -4311,3 +4311,8 @@ D278 continued from audited D277 at tick 189,600. Its indexed PydanticAI respons
 
 D279 attempted continuation from audited D278 at tick 190,400. Its schema-valid response selected `adjust_tax_down`; all seven legal roots independently replayed to native scenario loss after 87 ticks. The selected branch's 87 actions exactly matched the native trace. At tick 190,487 the game emitted `Defeat - scenario lost`, victory state -1, population 148, and treasury -4,967. Native replay verified with no trace errors and confirmed the final state, six diagnostics, and saved maps; the replay receipt has `source_status: error` because the successor runner stopped at the terminal interval. No 800-tick decision completed. The partial-terminal audit returned `evidence_independently_verified: false`: its partial-stop branch only recognizes bankruptcy and asserts the bankruptcy message, so it does not classify this scenario-loss terminal. This is an audit-tool coverage gap, not a replay mismatch. All available roots lost at the same tick; there is no surviving D279 state to continue. Run:
 `runs/tarraco/2026-12-07/20261207T003912.654721Z_native-order-successor_5b3d8442/`; forecast replay: `runs/tarraco/2026-12-07/20261207T004004.622067Z_native-order-forecast-replay_b1ee5f6e/`; native replay: `runs/tarraco/2026-12-07/20261207T004932.144755Z_native-successor-replay_e4103b94/`.
+
+### Earlier-state rebranch after D279
+
+After the D279 scenario loss, a fresh branch resumed from audited D83 at tick 72,800 (year -263, population 319, culture 40, favor 38, treasury 128). The new D84 indexed PydanticAI response passed schema validation and selected `expand_housing` (candidate index 53). All 54 legal roots passed independent 4,800-tick native forecast replay before delivery. Native delivery completed 800 ticks; native replay and independent successor audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 73,600 population fell to 309; culture held at 40 and favor at 38. Coverage fell 224 to 214, food access held at 36, and fountain access remained 0. Stocks rose 2,500 to 2,700 and yearly collections 53 to 64, while treasury fell 128 to 42. Health rose 30 to 32 and farm workers fell 19 to 14. This is a new branch from D83, not a continuation of the terminal D279 state; native victory remains false. Run:
+`runs/tarraco/2026-12-07/20261207T005936.802493Z_native-order-successor_3e35bf0a/`; forecast replay: `runs/tarraco/2026-12-07/20261207T010119.981941Z_native-order-forecast-replay_c3ca0fe7/`; native replay: `runs/tarraco/2026-12-07/20261207T012522.877101Z_native-successor-replay_d64716ba/`.
