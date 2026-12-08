@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D216 are recorded in
+Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D217 are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1997,7 +1997,29 @@ general model diagnosis or improved campaign play. See results for the full tabl
   replay, and independent audit passed. Collections rose by 10, but treasury
   fell by 78, population by 20, coverage by 69, and health by 2. Food stocks,
   food access, and staffing held; victory remains false.
-- [ ] Continue the D211 rebranch from tick 145,600 with `rotate_one`. Retain
+- [x] Continue the D211 rebranch from tick 145,600 with `rotate_one`. D212
+  selected `adjust_tax_up` for a fifth consecutive step; all 8 roots, native
+  replay, and independent audit passed. Collections rose by 12, but treasury
+  fell by 76, population by 5, coverage by 30, and health by 2.
+- [x] Continue D212 at tick 146,400 with `rotate_one`. D213 again selected
+  `adjust_tax_up`; all 8 roots and audits passed. Health rose by 2, but food
+  access fell by 18, stocks by 1,500, coverage by 55, staffing by 10, and
+  treasury by 74; collections rose by 12.
+- [x] Continue D213 at tick 147,200 with `rotate_one`. D214 selected
+  `adjust_tax_up` for a seventh consecutive step; all gates passed. Coverage
+  rose by 75, stocks by 100, health by 1, and collections by 17; population
+  fell by 6, food access by 2, and treasury by 70.
+- [x] Continue D214 at tick 148,000 with `rotate_one`. D215 selected `wait`;
+  all 8 roots and audits passed. Coverage rose by 48 to match population,
+  stocks by 100, and collections by 19; treasury fell by 68.
+- [x] Continue D215 at tick 148,800 with `rotate_one`. D216 again selected
+  `wait`; all gates passed. Stocks rose by 100 and collections by 18, but
+  coverage fell by 49 and treasury by 70.
+- [x] Continue D216 at tick 149,600 with `rotate_one`. D217 selected
+  `send_modest_gift`; all gates passed. Favor rose to 3, stocks by 100, and
+  collections by 15, but population fell by 5, coverage by 83, health by 1,
+  and treasury by 73.
+- [ ] Continue the D217 rebranch from tick 150,400 with `rotate_one`. Retain
   full forecast, replay, and audit gates; track solvency, coverage, culture,
   food access, and whether collections improve net finances. The later D198
   state remains terminal across all roots.
