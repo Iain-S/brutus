@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, and the D83 rebranch through D152 are recorded in
+Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, and the D83 rebranch through D153 are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1687,39 +1687,41 @@ general model diagnosis or improved campaign play. See results for the full tabl
   Population rose by 26, coverage by 46, health by 2, and stocks by 200; food
   access fell by 14 and treasury by 100. Culture and fountain access held.
   Victory remains false.
-- [x] Continue from audited D146 at tick 126,400. D147 selected
+- [x] Continue from audited D146 at tick 123,200. D147 selected
   `adjust_wages_up`; all 9 roots, native replay, and independent audit passed.
   Population fell by 6, coverage by 88, food access rose by 23, health rose by
   2, food stocks fell by 2,000, and treasury fell by 103. Victory remains false.
-- [x] Continue from audited D147 at tick 127,200. D148 selected
+- [x] Continue from audited D147 at tick 124,000. D148 selected
   `landscape_district_3`; all 9 roots, native replay, and independent audit
   passed. Population and coverage held, food access rose by 6, health by 2,
   favor fell by 2, treasury by 253, stocks rose by 200, and collections fell to
   zero. Victory remains false.
-- [x] Continue from audited D148 at tick 128,000. D149 selected
+- [x] Continue from audited D148 at tick 124,800. D149 selected
   `landscape_district_0`; all 8 roots, native replay, and independent audit
   passed. Coverage reached population parity and food access rose by 2, but
   health fell by 8, treasury by 153 to 23, and collections remained zero.
   Victory remains false.
-- [x] Continue from audited D149 at tick 128,800. D150 selected
+- [x] Continue from audited D149 at tick 125,600. D150 selected
   `adjust_wages_up`; all 8 roots, native replay, and independent audit passed.
   Population and service access mostly held, health rose by 2, but favor fell
   by 5 and treasury crossed from 23 to -83; collections remained zero. Victory
   remains false.
-- [x] Continue from audited D150 at tick 129,600. D151 selected
+- [x] Continue from audited D150 at tick 126,400. D151 selected
   `adjust_wages_up`; all 8 roots, native replay, and independent audit passed.
   Population and food access held, coverage fell by 36, health rose by 2,
   favor fell by 3, treasury declined from -83 to -193, and collections remained
   zero. Victory remains false.
-- [ ] Continue the D83 rebranch from audited D151 at tick 130,400. Track native
-  victory measures, service access, staffing, food reserves, and remaining
-  mission time; retain full root replay, native delivery, and audit gates.
-- [x] Continue from audited D151 at tick 130,400. D152 selected
+- [x] Continue from audited D151 at tick 127,200. D152 selected
   `adjust_wages_up`; all 8 roots, native replay, and independent audit passed.
   Population and coverage each fell by 10, health rose by 2 and stocks by 200,
   while treasury declined from -193 to -307 and collections stayed zero.
   Victory remains false.
-- [ ] Continue the D83 rebranch from audited D152 at tick 131,200. Track native
+- [x] Continue from audited D152 at tick 128,000. D153 selected
+  `adjust_wages_up`; all 8 roots, native replay, and independent audit passed.
+  Population held, coverage fell by 50, health rose by 2 and stocks by 100,
+  while treasury declined from -307 to -425 and collections stayed zero.
+  Victory remains false.
+- [ ] Continue the D83 rebranch from audited D153 at tick 128,800. Track native
   victory measures, service access, staffing, food reserves, and remaining
   mission time; retain full root replay, native delivery, and audit gates.
 
