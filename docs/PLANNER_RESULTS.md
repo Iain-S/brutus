@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-08. Latest verified native delivery: D203 on a D194 rebranch at tick 162,400; furthest endpoint: D198 at tick 164,800; D199-D202 are audited bankruptcy branches from D198.
+Updated: 2026-12-08. Latest verified native delivery: D204 on the D194 rebranch at tick 163,200; furthest endpoint: D198 at tick 164,800; D199-D202 are audited bankruptcy branches from D198.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -30,8 +30,8 @@ DNN reinforcement-learning policy. The model is
 furthest D83 rebranch endpoint remains D198 at tick 164,800: population 329,
 culture 15, prosperity 0, favor 0, health 94, treasury -4,928, food stocks 0,
 food access 22, and fountain access 0. D199-D202 all bankrupted 642 ticks
-later from that state. A later rebranch from D194 delivered D203 to tick
-162,400, matching the earlier D195 state.
+later from that state. A later rebranch from D194 delivered through D204 to
+tick 163,200, matching the earlier D196 state.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -4677,3 +4677,7 @@ D202 rebranched from audited D198 with `rotate_half` indexed presentation order.
 
 D203 rebranched from audited D194 at tick 161,600 with `rotate_half` indexed presentation order. All 5 legal-root forecasts and rollback checks passed. The schema-valid response selected `send_modest_gift`; native delivery completed 800 ticks, and native replay plus independent audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 162,400, population was 327, culture 15, prosperity 0, favor 6, health 90, treasury -4,700, food stocks 0, food access 22, coverage 283, and farm workers 0. The state exactly matches D195, so the rotated rebranch confirms reproducibility of that one-step continuation but does not demonstrate improvement or a position effect. Native victory remains false. Run:
 `runs/tarraco/2026-12-08/20261208T131247.175918Z_native-order-successor_8c0e4ae5/`; forecast replay: `runs/tarraco/2026-12-08/20261208T131247.175918Z_native-order-successor_8c0e4ae5/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-08/20261208T131846.608857Z_native-successor-replay_9cd4c762/`.
+
+D204 continued the D203 rebranch from tick 162,400 with `rotate_half` indexed presentation order. All 4 legal-root forecasts and rollback checks passed. The schema-valid response selected `adjust_wages_down`; native delivery completed 800 ticks, and native replay plus independent audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 163,200, population rose from 327 to 329, culture held at 15, prosperity remained 0, and favor fell from 6 to 0. Coverage rose from 283 to 329; residents with food held at 22 and fountain access remained 0. Farm workers rose from 0 to 10, health rose from 90 to 92, food stocks remained at 0, and treasury fell from -4,700 to -4,776. Yearly collections reset from 3 to 0 denarii; native cached prosperity cap held at 5 and maximum house level at 1. This matches the earlier D196 endpoint; the one-step changes do not establish selection stability or causality. Native victory remains false. Run:
+`runs/tarraco/2026-12-08/20261208T132342.912410Z_native-order-successor_58d5c098/`; forecast replay: `runs/tarraco/2026-12-08/20261208T132342.912410Z_native-order-successor_58d5c098/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-08/20261208T132847.082105Z_native-successor-replay_c3b23dc2/`. Zero-call startup attempt:
+`runs/tarraco/2026-12-08/20261208T132149.593569Z_native-order-successor_517fea9e/`.

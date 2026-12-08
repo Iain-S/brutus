@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, and the D194 rebranch through D203 are recorded in
+Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, and the D194 rebranch through D204 are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1959,7 +1959,12 @@ general model diagnosis or improved campaign play. See results for the full tabl
   native replay, and independent audit passed; `send_modest_gift` reproduced
   the D195 endpoint at tick 162,400. This is a validated rebranch, not a policy
   improvement.
-- [ ] Continue the D203 rebranch from tick 162,400 with `rotate_half`. Retain
+- [x] Continue the D203 rebranch from tick 162,400 with `rotate_half`. D204
+  selected `adjust_wages_down`; all 4 roots, replay, and independent audit
+  passed. It reproduced D196 at tick 163,200: population rose by 2, coverage by
+  46, farm workers returned to 10, health rose by 2, and treasury fell by 76.
+  Food stocks and access held; victory remains false.
+- [ ] Continue the D204 rebranch from tick 163,200 with `rotate_half`. Retain
   full legal-root replay, native delivery, and audit gates; monitor whether any
   branch avoids the D198 bankruptcy horizon. If the same five-root menu again
   predicts bankruptcy before delivery, revisit the action domain or an earlier
