@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-08. Latest verified native delivery: D206 on the D194 rebranch at tick 164,800; D199-D202 are audited bankruptcy branches from that endpoint.
+Updated: 2026-12-08. Latest verified native delivery: D207 on a D170 rebranch at tick 143,200; furthest endpoint: D206 at tick 164,800. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,11 +27,12 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-The latest audited endpoint is D206 on the D194 rebranch at tick 164,800:
-population 329, culture 15, prosperity 0, favor 0, health 94, treasury -4,928,
-food stocks 0, food access 22, and fountain access 0. It matches the earlier
-D198 state. All five legal-root futures terminate from there: four bankrupt
-after 642 ticks and the fifth reaches mission loss after 1,383 ticks.
+The furthest audited endpoint is D206 at tick 164,800: population 329, culture
+15, prosperity 0, favor 0, health 94, treasury -4,928, food stocks 0, food
+access 22, and fountain access 0. It matches D198; all five legal-root futures
+from that state terminate within 1,383 ticks. A newer D170 rebranch delivered
+D207 to tick 143,200 with population 571, food stocks 2,300, and treasury
+-2,626, matching D171.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -4689,3 +4690,6 @@ D205 continued from audited D204 at tick 163,200 with `rotate_half` indexed pres
 D206 continued from audited D205 at tick 164,000 with `rotate_half` indexed presentation order. After a zero-call startup retry for the previous Ollama placement still being loaded, all 5 legal-root forecasts and rollback checks passed. The schema-valid response selected `adjust_wages_down`; native delivery completed 800 ticks, and native replay plus independent audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 164,800, population was 329, culture 15, prosperity 0, favor 0, health 94, treasury -4,928, food stocks 0, food access 22, coverage 283, and farm workers 0—the exact D198 endpoint. All 5 forecast futures terminate from the D205 base: `adjust_tax_up`, `adjust_wages_down`, `send_modest_gift`, and `wait` reach bankruptcy after 1,442 total ticks from that base (global tick 165,442); `adjust_wages_up` reaches mission loss after 2,183 total ticks (global tick 166,183). No root forecasts a surviving continuation. Native victory remains false. Run:
 `runs/tarraco/2026-12-08/20261208T134442.448789Z_native-order-successor_a6681708/`; forecast replay: `runs/tarraco/2026-12-08/20261208T134442.448789Z_native-order-successor_a6681708/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-08/20261208T135026.727168Z_native-successor-replay_dfa3b9cb/`. Zero-call startup attempt:
 `runs/tarraco/2026-12-08/20261208T134305.411942Z_native-order-successor_9f63f105/`.
+
+D207 rebranched from audited D170 at tick 142,400 with `rotate_half` indexed presentation order. All 7 legal-root forecasts and rollback checks passed. The schema-valid response selected `landscape_district_3`; native delivery completed 800 ticks, and native replay plus independent audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 143,200, population was 571, culture 6, prosperity 0, favor 3, health 64, treasury -2,626, food stocks 2,300, residents with food 71, coverage 459, and farm workers 20. This exactly reproduces D171; selection stability and improvement remain unestablished. Native victory remains false. Run:
+`runs/tarraco/2026-12-08/20261208T135604.180394Z_native-order-successor_7c7acd67/`; forecast replay: `runs/tarraco/2026-12-08/20261208T135604.180394Z_native-order-successor_7c7acd67/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-08/20261208T140314.136162Z_native-successor-replay_25729730/`.
