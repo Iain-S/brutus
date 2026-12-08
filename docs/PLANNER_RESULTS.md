@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-08. Latest verified native delivery: D205 on the D194 rebranch at tick 164,000; furthest endpoint: D198 at tick 164,800; D199-D202 are audited bankruptcy branches from D198.
+Updated: 2026-12-08. Latest verified native delivery: D206 on the D194 rebranch at tick 164,800; D199-D202 are audited bankruptcy branches from that endpoint.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,11 +27,11 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-furthest D83 rebranch endpoint remains D198 at tick 164,800: population 329,
-culture 15, prosperity 0, favor 0, health 94, treasury -4,928, food stocks 0,
-food access 22, and fountain access 0. D199-D202 all bankrupted 642 ticks
-later from that state. A later rebranch from D194 delivered through D205 to
-tick 164,000, matching the earlier D197 state.
+The latest audited endpoint is D206 on the D194 rebranch at tick 164,800:
+population 329, culture 15, prosperity 0, favor 0, health 94, treasury -4,928,
+food stocks 0, food access 22, and fountain access 0. It matches the earlier
+D198 state. All five legal-root futures terminate from there: four bankrupt
+after 642 ticks and the fifth reaches mission loss after 1,383 ticks.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -4685,3 +4685,7 @@ D204 continued the D203 rebranch from tick 162,400 with `rotate_half` indexed pr
 D205 continued from audited D204 at tick 163,200 with `rotate_half` indexed presentation order. All 5 legal-root forecasts, rollback checks, native replay, and independent audit passed. The schema-valid response selected `adjust_wages_down` and completed 800 native ticks. At tick 164,000, population held at 329, culture at 15, prosperity at 0, favor at 0, health rose from 92 to 94, treasury fell from -4,776 to -4,853, food stocks remained 0, food access held at 22, coverage fell from 329 to 307, and farm workers held at 10. The endpoint matches the earlier D197 state; this repeated continuation does not establish policy improvement. Native victory remains false. Run:
 `runs/tarraco/2026-12-08/20261208T133351.718379Z_native-order-successor_064517bc/`; forecast replay: `runs/tarraco/2026-12-08/20261208T133351.718379Z_native-order-successor_064517bc/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-08/20261208T133937.966694Z_native-successor-replay_878c9209/`. Zero-call startup attempt:
 `runs/tarraco/2026-12-08/20261208T133211.414769Z_native-order-successor_b35c31be/`.
+
+D206 continued from audited D205 at tick 164,000 with `rotate_half` indexed presentation order. After a zero-call startup retry for the previous Ollama placement still being loaded, all 5 legal-root forecasts and rollback checks passed. The schema-valid response selected `adjust_wages_down`; native delivery completed 800 ticks, and native replay plus independent audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 164,800, population was 329, culture 15, prosperity 0, favor 0, health 94, treasury -4,928, food stocks 0, food access 22, coverage 283, and farm workers 0—the exact D198 endpoint. All 5 forecast futures terminate from the D205 base: `adjust_tax_up`, `adjust_wages_down`, `send_modest_gift`, and `wait` reach bankruptcy after 1,442 total ticks from that base (global tick 165,442); `adjust_wages_up` reaches mission loss after 2,183 total ticks (global tick 166,183). No root forecasts a surviving continuation. Native victory remains false. Run:
+`runs/tarraco/2026-12-08/20261208T134442.448789Z_native-order-successor_a6681708/`; forecast replay: `runs/tarraco/2026-12-08/20261208T134442.448789Z_native-order-successor_a6681708/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-08/20261208T135026.727168Z_native-successor-replay_dfa3b9cb/`. Zero-call startup attempt:
+`runs/tarraco/2026-12-08/20261208T134305.411942Z_native-order-successor_9f63f105/`.

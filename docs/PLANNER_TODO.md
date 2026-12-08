@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, and the D194 rebranch through D205 are recorded in
+Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, and the D194 rebranch through D206 are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1969,11 +1969,16 @@ general model diagnosis or improved campaign play. See results for the full tabl
   passed. It reproduced D197 at tick 164,000: population held at 329, health
   rose by 2, coverage fell by 22, and treasury fell by 77. Food access, stocks,
   and staffing held; victory remains false.
-- [ ] Continue the D205 rebranch from tick 164,000 with `rotate_half`. Retain
-  full legal-root replay, native delivery, and audit gates; monitor whether any
-  branch avoids the D198 bankruptcy horizon. If the same five-root menu again
-  predicts bankruptcy before delivery, revisit the action domain or an earlier
-  source without prescribing a human build sequence.
+- [x] Continue the D205 rebranch from tick 164,000 with `rotate_half`. D206
+  selected `adjust_wages_down`; all 5 roots, native replay, and independent audit
+  passed. It reproduced D198 at tick 164,800. Four root futures bankrupt at
+  tick 165,442; the remaining root forecasts mission loss at tick 166,183.
+- [ ] Rework the D83 continuation from an earlier state or revise the legal
+  action domain to address these forecasted terminal losses without prescribing
+  a human build sequence. From the D206 endpoint every current legal root ends
+  in bankruptcy or mission loss, so do not repeat a same-state decision. Resume
+  native campaign decisions only after the revised source/menu has a forecasted
+  nonterminal continuation, retaining legality, replay, and audit gates.
 
 ## Campaign Completion And Optimization
 
