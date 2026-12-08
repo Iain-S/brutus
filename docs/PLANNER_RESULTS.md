@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-08. Latest verified native delivery: D198 on the D83 rebranch; latest terminal attempts: D199-D200 bankruptcy repeats from the D198 checkpoint.
+Updated: 2026-12-08. Latest verified native delivery: D198 on the D83 rebranch; D199-D201 are audited bankruptcy branches from the D198 checkpoint.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -4666,3 +4666,6 @@ D199 branched from audited D198 at tick 164,800. Its indexed PydanticAI response
 
 D200 rebranched from the same audited D198 checkpoint at tick 164,800 after the D199 bankruptcy. It again selected `adjust_wages_down` from 5 legal roots; all 5 forecasts and rollback checks passed. As in D199, native gameplay ended after 642 ticks at tick 165,442 with `Bankruptcy - treasury too low`. Native replay and independent successor audit verified terminal trace, model evidence, resource identity, and forecasts. The terminal state exactly matched D199: population 322, culture 15, prosperity 0, favor 0, health 96, treasury -5,002, food stocks 0, residents with food 22, coverage 192, and farm workers 0. This repeated deterministic outcome is not a new campaign result or evidence of policy diversity. The next probe changes the indexed presentation order and starts again from audited D198. Run:
 `runs/tarraco/2026-12-08/20261208T123911.626376Z_native-order-successor_c22d515a/`; forecast replay: `runs/tarraco/2026-12-08/20261208T123911.626376Z_native-order-successor_c22d515a/case-00/forecast-replay.json`; terminal native replay: `runs/tarraco/2026-12-08/20261208T124519.698693Z_native-successor-replay_13e97438/`.
+
+D201 rebranched from audited D198 with `rotate_decision` indexed presentation order. The schema-valid response still selected `adjust_wages_down` from 5 legal roots; all forecasts and rollback checks passed. The native run again ended after 642 ticks at tick 165,442 with bankruptcy. Native replay and independent audit verified the terminal trace, model evidence, resource identity, and forecasts. The terminal state matched D199-D200 exactly. This order perturbation did not change the selected candidate or the terminal result. Run:
+`runs/tarraco/2026-12-08/20261208T125006.622876Z_native-order-successor_b7beb645/`; forecast replay: `runs/tarraco/2026-12-08/20261208T125006.622876Z_native-order-successor_b7beb645/case-00/forecast-replay.json`; terminal native replay: `runs/tarraco/2026-12-08/20261208T125617.908286Z_native-successor-replay_b0eafcac/`.
