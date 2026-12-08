@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, and D199 bankruptcy are recorded in
+Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, and D199-D200 bankruptcy repeats are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1941,10 +1941,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   `adjust_wages_down`; all 5 forecasts and independent terminal replay/audit
   passed. Native bankruptcy ended the run after 642 ticks at tick 165,442 with
   treasury -5,002, population 322, and coverage 192. Victory remains false.
-- [ ] Rebranch from audited D198 at tick 164,800 as D200 after the D199
-  bankruptcy. Track native victory measures, service access, staffing, food
-  reserves, and remaining mission time; retain full root replay, native
-  delivery, and audit gates.
+- [x] Rebranch from audited D198 at tick 164,800 as D200 after the D199
+  bankruptcy. It selected the same root and reproduced the same bankruptcy at
+  tick 165,442 after 642 ticks; forecasts, terminal replay, and independent
+  audit passed. This is a deterministic repeat, not a new campaign outcome.
+- [ ] Rebranch from audited D198 as D201 with `rotate_decision` indexed
+  presentation order. Track native victory measures, service access, staffing,
+  food reserves, and remaining mission time; retain full root replay, native
+  delivery, and audit gates. Treat this as an order-sensitivity probe, not an
+  independent policy replicate.
 
 ## Campaign Completion And Optimization
 

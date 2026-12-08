@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-08. Latest verified native delivery: D198 on the D83 rebranch; latest terminal attempt: D199 bankruptcy on the D83 rebranch.
+Updated: 2026-12-08. Latest verified native delivery: D198 on the D83 rebranch; latest terminal attempts: D199-D200 bankruptcy repeats from the D198 checkpoint.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -30,7 +30,7 @@ DNN reinforcement-learning policy. The model is
 latest successful audited native delivery is D198 on the D83 rebranch at tick
 164,800: population 329, culture 15, prosperity 0, favor 0, health 94,
 treasury -4,928, food stocks 0, food access 22, and fountain access 0. The
-subsequent terminal D199 attempt reached tick 165,442 before bankruptcy.
+subsequent D199 and D200 branches both reached tick 165,442 before bankruptcy.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -4663,3 +4663,6 @@ D198 continued the D83 rebranch from audited D197 at tick 164,000. Its indexed P
 
 D199 branched from audited D198 at tick 164,800. Its indexed PydanticAI response passed schema validation and selected `adjust_wages_down` from the 5 legal roots; all 5 passed independent 4,800-tick native forecast replay. The actual native run ended after 642 of 800 planned ticks at global tick 165,442 with the terminal message `Bankruptcy - treasury too low`; native victory remained false. Native replay and independent successor audit verified the terminal trace, model evidence, resource identity, and forecast evidence. At termination, population was 322, culture 15, prosperity 0, favor 0, health 96, treasury -5,002, food stocks 0, residents with food 22, coverage 192, and farm workers 0. This bankruptcy ends the D199 branch, so the next decision rebranches from the last nonterminal audited checkpoint D198. The selected action and the combined 642-tick changes do not establish single-action causality. Run:
 `runs/tarraco/2026-12-08/20261208T122515.994496Z_native-order-successor_62bdaad2/`; forecast replay: `runs/tarraco/2026-12-08/20261208T122515.994496Z_native-order-successor_62bdaad2/case-00/forecast-replay.json`; terminal native replay: `runs/tarraco/2026-12-08/20261208T123606.661120Z_native-successor-replay_361459af/`.
+
+D200 rebranched from the same audited D198 checkpoint at tick 164,800 after the D199 bankruptcy. It again selected `adjust_wages_down` from 5 legal roots; all 5 forecasts and rollback checks passed. As in D199, native gameplay ended after 642 ticks at tick 165,442 with `Bankruptcy - treasury too low`. Native replay and independent successor audit verified terminal trace, model evidence, resource identity, and forecasts. The terminal state exactly matched D199: population 322, culture 15, prosperity 0, favor 0, health 96, treasury -5,002, food stocks 0, residents with food 22, coverage 192, and farm workers 0. This repeated deterministic outcome is not a new campaign result or evidence of policy diversity. The next probe changes the indexed presentation order and starts again from audited D198. Run:
+`runs/tarraco/2026-12-08/20261208T123911.626376Z_native-order-successor_c22d515a/`; forecast replay: `runs/tarraco/2026-12-08/20261208T123911.626376Z_native-order-successor_c22d515a/case-00/forecast-replay.json`; terminal native replay: `runs/tarraco/2026-12-08/20261208T124519.698693Z_native-successor-replay_13e97438/`.
