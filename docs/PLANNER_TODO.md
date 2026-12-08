@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D233 are recorded in
+Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D234 are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2084,9 +2084,13 @@ general model diagnosis or improved campaign play. See results for the full tabl
   `adjust_tax_up`; all 8 roots, native replay, and independent audit passed.
   Population held, coverage rebounded by 128, health rose by 2, stocks stayed
   at 0, food access at 22, collections reset to 0, and treasury fell by 76.
-- [ ] Probe D233 at tick 163,200 with `rotate_one`, retaining forecast, replay,
-  and audit gates. Check whether food deprivation and negative treasury lead to
-  terminal bankruptcy; D198's later branch is terminal.
+- [x] Probe D233 at tick 163,200 with `rotate_one`. D234 selected
+  `adjust_tax_up`; all 8 roots, native replay, and independent audit passed.
+  Population fell by 17, coverage by 20, and treasury by 76; stocks remained 0,
+  food access 22, and health rose by 2. No terminal state yet.
+- [ ] Probe D234 at tick 164,000 with `rotate_one`, retaining forecast, replay,
+  and audit gates. Check whether the city reaches terminal bankruptcy near the
+  D198 failure range.
 
 ## Campaign Completion And Optimization
 
