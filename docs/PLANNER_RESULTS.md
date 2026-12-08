@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-08. Latest verified native delivery: D140 on the D83 rebranch; latest terminal attempt: D279.
+Updated: 2026-12-08. Latest verified native delivery: D141 on the D83 rebranch; latest terminal attempt: D279.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -27,9 +27,9 @@ DNN reinforcement-learning policy. The model is
 `qwen3:4b-instruct-2507-q4_K_M`, served locally through Ollama.
 
 **No campaign win or demonstrated fast-win strategy has been achieved.** The
-latest audited native state is D140 on the D83 rebranch at tick 120,800:
-population 513, culture 40, prosperity 0, favor 16, health 49, treasury 1,037,
-food stocks 6,500, food access 59, and fountain access 17.
+latest audited native state is D141 on the D83 rebranch at tick 121,600:
+population 609, culture 22, prosperity 0, favor 16, health 49, treasury 977,
+food stocks 6,600, food access 78, and fountain access 25.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -4485,3 +4485,6 @@ D139 continued the D83 rebranch from audited D138 at tick 119,200. Its indexed P
 
 D140 continued the D83 rebranch from audited D139 at tick 120,000. Its indexed PydanticAI response passed schema validation and selected `adjust_tax_down` from the 9 legal roots. All 9 roots passed independent 4,800-tick native forecast replay. Native delivery completed 800 ticks; native replay and independent successor audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 120,800, population rose 467 to 513, culture held at 40, prosperity at 0, and favor at 16. Coverage rose 257 to 259; residents with food rose 45 to 59 and fountain access rose 11 to 17. Farm workers fell 20 to 18, health rose 48 to 49, food stocks rose 5,500 to 6,500, and treasury fell 1,087 to 1,037. Yearly collections rose from 8 to 9. Both food and fountain access continued to expand, but native victory remains false. Run:
 `runs/tarraco/2026-12-07/20261207T235518.088646Z_native-order-successor_657a3b66/`; forecast replay: `runs/tarraco/2026-12-07/20261207T235518.088646Z_native-order-successor_657a3b66/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-08/20261208T000258.657718Z_native-successor-replay_398e5846/`.
+
+D141 continued the D83 rebranch from audited D140 at tick 120,800. Its indexed PydanticAI response passed schema validation and selected `adjust_tax_down` from the 9 legal roots. All 9 roots passed independent 4,800-tick native forecast replay. Native delivery completed 800 ticks; native replay and independent successor audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 121,600, population rose 513 to 609, culture fell 40 to 22, prosperity remained 0, and favor remained 16. Coverage rose 259 to 284; residents with food rose 59 to 78 and fountain access rose 17 to 25. Farm workers rose 18 to 20, health held at 49, food stocks rose 6,500 to 6,600, and treasury fell 1,037 to 977. Yearly collections held at 9. The service and population gains came with a sharp culture loss; native victory remains false. Run:
+`runs/tarraco/2026-12-08/20261208T000805.159744Z_native-order-successor_30e430f8/`; forecast replay: `runs/tarraco/2026-12-08/20261208T000805.159744Z_native-order-successor_30e430f8/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-08/20261208T001559.608747Z_native-successor-replay_ad6ad871/`.
