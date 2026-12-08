@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-08. Latest verified native delivery: D210 on the D170 rebranch at tick 144,800; furthest endpoint: D206 at tick 164,800. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
+Updated: 2026-12-08. Latest verified native delivery: D211 on the D170 rebranch at tick 145,600; furthest endpoint: D206 at tick 164,800. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -33,8 +33,8 @@ access 22, and fountain access 0. It matches D198; all five legal-root futures
 from that state terminate within 1,383 ticks. Newer D170 rebranches D207-D208
 both delivered to tick 143,200 with population 571, coverage 459, and food
 stocks 2,300; the selected roots differed and D208 had 50 more denarii. D209-D210
-reached tick 144,800 with population and coverage 577, food stocks 2,400, and
-treasury -2,737; no campaign win has been achieved.
+reached tick 145,600 with population 557, coverage 508, food stocks 2,400, and
+treasury -2,815; no campaign win has been achieved.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -4704,3 +4704,7 @@ D209 continued from audited D208 at tick 143,200 with `rotate_one` indexed prese
 
 D210 continued from audited D209 at tick 144,000 with `rotate_one` indexed presentation order. All 8 legal-root forecasts and rollback checks passed. The schema-valid response again selected `adjust_tax_up`; native delivery completed 800 ticks, and native replay plus independent audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 144,800, population held at 577, culture fell from 6 to 4, prosperity and favor remained 0, and coverage rose from 460 to 577, matching population. Residents with food held at 77, fountain access remained 0, and farm workers held at 20. Health held at 66, food stocks at 2,400, and treasury fell from -2,658 to -2,737. Yearly collections rose from 0 to 8 denarii; native cached prosperity cap held at 5 and maximum house level at 2. Service coverage and collections improved while culture and finances worsened; food access and stocks did not change. Native victory remains false. Run:
 `runs/tarraco/2026-12-08/20261208T143116.527027Z_native-order-successor_135f06e5/`; forecast replay: `runs/tarraco/2026-12-08/20261208T143116.527027Z_native-order-successor_135f06e5/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-08/20261208T143906.421652Z_native-successor-replay_2a18b685/`.
+
+D211 continued from audited D210 at tick 144,800 with `rotate_one` indexed presentation order. All 8 legal-root forecasts and rollback checks passed. The schema-valid response again selected `adjust_tax_up`; native delivery completed 800 ticks, and native replay plus independent audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 145,600, population fell from 577 to 557, culture rose from 4 to 6, prosperity and favor remained 0, and coverage fell from 577 to 508. Residents with food held at 77, fountain access remained 0, and farm workers held at 20. Health fell from 66 to 64, food stocks held at 2,400, treasury fell from -2,737 to -2,815, and yearly collections rose from 8 to 18 denarii. Native cached prosperity cap held at 5 and maximum house level at 2. Collections rose while population, coverage, health, and finances declined; food access and stocks did not change. Native victory remains false. Three consecutive selections do not establish a stable policy effect. Run:
+`runs/tarraco/2026-12-08/20261208T144342.345562Z_native-order-successor_99f8131d/`; forecast replay: `runs/tarraco/2026-12-08/20261208T144342.345562Z_native-order-successor_99f8131d/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-08/20261208T145137.335588Z_native-successor-replay_cddd1b91/`. Zero-call startup attempt:
+`runs/tarraco/2026-12-08/20261208T144237.183027Z_native-order-successor_441b259e/`.
