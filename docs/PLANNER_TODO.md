@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D222 are recorded in
+Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D223 are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2040,7 +2040,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   `send_modest_gift`; all 7 roots, native replay, and independent audit passed.
   Stocks recovered by 100 from 100, but coverage fell by 145, population by 5,
   and treasury by 78; food access, health, and staffing held.
-- [ ] Continue the D222 rebranch from tick 154,400 with `rotate_one`. Retain
+- [x] Continue D222 at tick 154,400 with `rotate_one`. D223 selected
+  `landscape_district_3`; all 6 roots, native replay, and independent audit
+  passed. Coverage rose by 84, stocks by 100, and collections by 16, but
+  population fell by 10, health by 1, and treasury by 124.
+- [ ] Continue the D223 rebranch from tick 155,200 with `rotate_one`. Retain
   full forecast, replay, and audit gates; track solvency, coverage, culture,
   food access, and whether collections improve net finances. The later D198
   state remains terminal across all roots.
