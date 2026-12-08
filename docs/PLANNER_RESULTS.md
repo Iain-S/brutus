@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-08. Latest verified native delivery: D208 on a D170 rebranch at tick 143,200; furthest endpoint: D206 at tick 164,800. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
+Updated: 2026-12-08. Latest verified native delivery: D209 on the D170 rebranch at tick 144,000; furthest endpoint: D206 at tick 164,800. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -32,7 +32,9 @@ The furthest audited endpoint is D206 at tick 164,800: population 329, culture
 access 22, and fountain access 0. It matches D198; all five legal-root futures
 from that state terminate within 1,383 ticks. Newer D170 rebranches D207-D208
 both delivered to tick 143,200 with population 571, coverage 459, and food
-stocks 2,300; the selected roots differed and D208 had 50 more denarii.
+stocks 2,300; the selected roots differed and D208 had 50 more denarii. D209
+then reached tick 144,000 with population 577, food stocks 2,400, and treasury
+-2,658; no campaign win has been achieved.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -4696,3 +4698,6 @@ D207 rebranched from audited D170 at tick 142,400 with `rotate_half` indexed pre
 
 D208 rebranched from the same audited D170 state using `rotate_one` indexed presentation order. All 7 legal-root forecasts and rollback checks passed. The schema-valid response selected `adjust_tax_up`, whereas D207's `rotate_half` call selected `landscape_district_3`. Native delivery completed 800 ticks; native replay and independent audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 143,200, population was 571, culture 6, prosperity 0, favor 3, health 64, treasury -2,576, food stocks 2,300, residents with food 71, coverage 459, and farm workers 20. Compared with D207's endpoint, treasury was 50 denarii higher and yearly collections were 2 rather than 0; the other city measures listed here matched. Relative to D170, population fell by 15, coverage by 113, and food access by 5 while stocks rose by 200 and health by 4. This paired result is consistent with presentation-order sensitivity, but two calls do not establish a stable position effect or policy improvement. Native victory remains false. Run:
 `runs/tarraco/2026-12-08/20261208T140700.454590Z_native-order-successor_b62efeaf/`; forecast replay: `runs/tarraco/2026-12-08/20261208T140700.454590Z_native-order-successor_b62efeaf/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-08/20261208T141509.670908Z_native-successor-replay_c9a83eb1/`.
+
+D209 continued from audited D208 at tick 143,200 with `rotate_one` indexed presentation order. All 8 legal-root forecasts and rollback checks passed. The schema-valid response again selected `adjust_tax_up`; native delivery completed 800 ticks, and native replay plus independent audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 144,000, population rose from 571 to 577, culture held at 6, prosperity at 0, and favor fell from 3 to 0. Coverage rose from 459 to 460; residents with food rose from 71 to 77, fountain access remained 0, and farm workers held at 20. Health rose from 64 to 66, food stocks from 2,300 to 2,400, and treasury fell from -2,576 to -2,658. Yearly collections reset from 2 to 0 denarii; native cached prosperity cap held at 5 and maximum house level at 2. Population, food access, stocks, health, and coverage improved modestly; finances worsened and victory remains false. The two consecutive tax-up selections and two deliveries do not establish a stable policy effect. Run:
+`runs/tarraco/2026-12-08/20261208T141913.246598Z_native-order-successor_f83ddaaf/`; forecast replay: `runs/tarraco/2026-12-08/20261208T141913.246598Z_native-order-successor_f83ddaaf/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-08/20261208T142721.134124Z_native-successor-replay_dfe438ca/`.

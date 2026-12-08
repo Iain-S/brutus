@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D208 are recorded in
+Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D209 are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1982,9 +1982,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   `landscape_district_3`; the endpoint matched D171 on population, service,
   health, and food, with treasury 50 higher and 2 yearly collections. This is
   consistent with order sensitivity but does not establish a stable effect.
-- [ ] Continue D208 from tick 143,200 with `rotate_one`. Retain full forecast,
-  replay, and audit gates; track whether this different root yields durable
-  improvements. The later D198 state remains terminal across all roots.
+- [x] Continue D208 from tick 143,200 with `rotate_one`. D209 again selected
+  `adjust_tax_up`; all 8 roots, native replay, and independent audit passed.
+  Population rose by 6, fed residents by 6, health by 2, and food stocks by 100;
+  treasury fell by 82 and yearly collections reset to 0. Two steps do not
+  establish a stable policy effect.
+- [ ] Continue the D209 rebranch from tick 144,000 with `rotate_one`. Retain
+  full forecast, replay, and audit gates; track solvency, food delivery, and
+  whether the coverage and population changes persist. The later D198 state
+  remains terminal across all roots.
 
 ## Campaign Completion And Optimization
 
