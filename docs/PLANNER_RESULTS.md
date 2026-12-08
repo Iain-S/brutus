@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-08. Latest verified native delivery: D198 on the D83 rebranch; D199-D201 are audited bankruptcy branches from the D198 checkpoint.
+Updated: 2026-12-08. Latest verified native delivery: D198 on the D83 rebranch; D199-D202 are audited bankruptcy branches from the D198 checkpoint.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -30,7 +30,7 @@ DNN reinforcement-learning policy. The model is
 latest successful audited native delivery is D198 on the D83 rebranch at tick
 164,800: population 329, culture 15, prosperity 0, favor 0, health 94,
 treasury -4,928, food stocks 0, food access 22, and fountain access 0. The
-subsequent D199 and D200 branches both reached tick 165,442 before bankruptcy.
+subsequent D199-D202 branches reached tick 165,442 before bankruptcy.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -4669,3 +4669,7 @@ D200 rebranched from the same audited D198 checkpoint at tick 164,800 after the 
 
 D201 rebranched from audited D198 with `rotate_decision` indexed presentation order. The schema-valid response still selected `adjust_wages_down` from 5 legal roots; all forecasts and rollback checks passed. The native run again ended after 642 ticks at tick 165,442 with bankruptcy. Native replay and independent audit verified the terminal trace, model evidence, resource identity, and forecasts. The terminal state matched D199-D200 exactly. This order perturbation did not change the selected candidate or the terminal result. Run:
 `runs/tarraco/2026-12-08/20261208T125006.622876Z_native-order-successor_b7beb645/`; forecast replay: `runs/tarraco/2026-12-08/20261208T125006.622876Z_native-order-successor_b7beb645/case-00/forecast-replay.json`; terminal native replay: `runs/tarraco/2026-12-08/20261208T125617.908286Z_native-successor-replay_b0eafcac/`.
+
+D202 rebranched from audited D198 with `rotate_half` indexed presentation order. An initial startup attempt stopped before any model call because the previous Ollama placement had not unloaded; after confirming it unloaded, the retry completed all 5 root forecasts and rollback checks. Every legal-root forecast ended bankrupt at tick 642, with no later checkpoint. The schema-valid response again selected `adjust_wages_down`, and actual native gameplay ended after 642 ticks at tick 165,442 with bankruptcy. Native replay and independent audit verified terminal trace, model evidence, resource identity, and forecasts. Thus, the full five-root menu contains no candidate forecast that survives the next 642 ticks from this source, and neither tested order rotation changed the selected root. The D83 D198 checkpoint cannot make another 800-tick delivery under this menu; progress requires revisiting the action domain or branching from an earlier state. Run:
+`runs/tarraco/2026-12-08/20261208T130058.945857Z_native-order-successor_047b93ea/`; forecast replay: `runs/tarraco/2026-12-08/20261208T130058.945857Z_native-order-successor_047b93ea/case-00/forecast-replay.json`; terminal native replay: `runs/tarraco/2026-12-08/20261208T130701.970757Z_native-successor-replay_0219f947/`. Zero-call startup attempt:
+`runs/tarraco/2026-12-08/20261208T125904.075676Z_native-order-successor_aedada43/`.
