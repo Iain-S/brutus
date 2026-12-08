@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-08. Latest verified native delivery: D211 on the D170 rebranch at tick 145,600; furthest endpoint: D206 at tick 164,800. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
+Updated: 2026-12-08. Latest verified native delivery: D212 on the D170 rebranch at tick 146,400; furthest endpoint: D206 at tick 164,800. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -30,11 +30,11 @@ DNN reinforcement-learning policy. The model is
 The furthest audited endpoint is D206 at tick 164,800: population 329, culture
 15, prosperity 0, favor 0, health 94, treasury -4,928, food stocks 0, food
 access 22, and fountain access 0. It matches D198; all five legal-root futures
-from that state terminate within 1,383 ticks. Newer D170 rebranches D207-D208
-both delivered to tick 143,200 with population 571, coverage 459, and food
-stocks 2,300; the selected roots differed and D208 had 50 more denarii. D209-D210
-reached tick 145,600 with population 557, coverage 508, food stocks 2,400, and
-treasury -2,815; no campaign win has been achieved.
+from that state terminate within 1,383 ticks. The D170 rebranch reached tick 146,400 at D212 with population 552, culture 6,
+health 62, treasury -2,891, food stocks 2,400, food access 77, and coverage
+478. Five consecutive indexed calls selected `adjust_tax_up`; collections
+increased while population, coverage, health, and treasury declined overall.
+No campaign win has been achieved.
 See [remaining work](PLANNER_TODO.md) for the next checkpoint.
 
 ## Current Experiments: Grounded Comparisons And Native JSON
@@ -4708,3 +4708,7 @@ D210 continued from audited D209 at tick 144,000 with `rotate_one` indexed prese
 D211 continued from audited D210 at tick 144,800 with `rotate_one` indexed presentation order. All 8 legal-root forecasts and rollback checks passed. The schema-valid response again selected `adjust_tax_up`; native delivery completed 800 ticks, and native replay plus independent audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 145,600, population fell from 577 to 557, culture rose from 4 to 6, prosperity and favor remained 0, and coverage fell from 577 to 508. Residents with food held at 77, fountain access remained 0, and farm workers held at 20. Health fell from 66 to 64, food stocks held at 2,400, treasury fell from -2,737 to -2,815, and yearly collections rose from 8 to 18 denarii. Native cached prosperity cap held at 5 and maximum house level at 2. Collections rose while population, coverage, health, and finances declined; food access and stocks did not change. Native victory remains false. Three consecutive selections do not establish a stable policy effect. Run:
 `runs/tarraco/2026-12-08/20261208T144342.345562Z_native-order-successor_99f8131d/`; forecast replay: `runs/tarraco/2026-12-08/20261208T144342.345562Z_native-order-successor_99f8131d/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-08/20261208T145137.335588Z_native-successor-replay_cddd1b91/`. Zero-call startup attempt:
 `runs/tarraco/2026-12-08/20261208T144237.183027Z_native-order-successor_441b259e/`.
+
+
+D212 continued from audited D211 at tick 145,600 with `rotate_one` indexed presentation order. The first launch stopped before a model call because the prior Ollama placement had not unloaded; retrying after unload completed normally. All 8 legal-root forecasts and rollback checks passed. The schema-valid response again selected `adjust_tax_up`; native delivery completed 800 ticks, and native replay plus independent audit verified model evidence, trace, endpoint, diagnostics, maps, and resource identity. At tick 146,400, population fell from 557 to 552, culture rose from 6 to 6 (held), prosperity and favor remained 0, and coverage fell from 508 to 478. Residents with food held at 77, fountain access remained 0, and farm workers held at 20. Health fell from 64 to 62, food stocks held at 2,400, treasury fell from -2,815 to -2,891, and yearly collections rose from 18 to 30 denarii. Native cached prosperity cap held at 5 and maximum house level at 2. Collections rose while population, coverage, health, and finances declined; food access and stocks did not change. Native victory remains false. Five consecutive tax-up selections do not establish a stable policy effect. Run:
+`runs/tarraco/2026-12-08/20261208T145625.152177Z_native-order-successor_99ca92ff/`; forecast replay: `runs/tarraco/2026-12-08/20261208T145625.152177Z_native-order-successor_99ca92ff/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-08/20261208T150427.374832Z_native-successor-replay_51d0fcc3/`. Zero-call startup attempt: `runs/tarraco/2026-12-08/20261208T145516.903441Z_native-order-successor_d953d63a/`.
