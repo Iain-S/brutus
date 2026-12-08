@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, and D199-D202 audited bankruptcy branches are recorded in
+Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, and the D194 rebranch through D203 are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -1955,10 +1955,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   forecast ended bankrupt at tick 642; the actual run repeated bankruptcy at
   tick 165,442 after 642 ticks. Neither tested rotation changed the selected
   root. The current D198 menu cannot complete another delivery.
-- [ ] Revisit the D83 continuation from an earlier solvent state or revise the
-  legal action domain so forecasted terminal loss can be addressed without a
-  human-prescribed build sequence. Preserve all native legality, forecast,
-  replay, and audit gates before resuming campaign decisions.
+- [x] Rebranch from audited D194 as D203 with `rotate_half`. All 5 roots,
+  native replay, and independent audit passed; `send_modest_gift` reproduced
+  the D195 endpoint at tick 162,400. This is a validated rebranch, not a policy
+  improvement.
+- [ ] Continue the D203 rebranch from tick 162,400 with `rotate_half`. Retain
+  full legal-root replay, native delivery, and audit gates; monitor whether any
+  branch avoids the D198 bankruptcy horizon. If the same five-root menu again
+  predicts bankruptcy before delivery, revisit the action domain or an earlier
+  source without prescribing a human build sequence.
 
 ## Campaign Completion And Optimization
 
