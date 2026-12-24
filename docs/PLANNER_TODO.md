@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-08. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D235 are recorded in
+Updated: 2026-12-24. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D236 (terminal defeat) are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2092,9 +2092,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   `adjust_tax_up`; all 8 roots, native replay, and independent audit passed.
   Population fell by 27, coverage by 150, and farm workers from 10 to 0; stocks
   stayed empty and treasury fell by 79 to -4,860. No terminal message yet.
-- [ ] Probe D235 at tick 164,800 with `rotate_one`, retaining forecast, replay,
-  and audit gates. Check for terminal bankruptcy near the D198 treasury and
-  population threshold.
+- [x] Probe D235 at tick 164,800 with `rotate_one`, retaining forecast and
+  replay gates. All eight roots forecasted; native replay verified terminal
+  defeat at tick 165,133 after 333 of 800 planned ticks. The successor wrapper
+  marked early terminal delivery as an error.
+- [ ] Rebranch from audited D234 (tick 164,000) with a fresh decision ID and
+  inspect whether another legal candidate can avoid the near-term terminal
+  outcome. Preserve the native replay and audit gates. D237 tried this branch
+  but stopped before a model call because Ollama was unresponsive; retry once
+  the existing service responds.
 
 ## Campaign Completion And Optimization
 
