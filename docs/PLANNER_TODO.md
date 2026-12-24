@@ -2196,8 +2196,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   `send_modest_gift` held population at 329, raised health to 94, but coverage
   fell to 307 and treasury to -4,993; food access remained 22, farms 10, stocks
   0. Favor stayed 0 and victory is false.
-- [ ] Continue D266 from tick 164,000 with D267 after the prior Ollama alias
-  unloads; retain forecast, native replay, and independent audit gates.
+- [x] Continue D266 from tick 164,000 with D267 after the prior Ollama alias
+  unloads. All six roots forecast bankruptcy at tick 164,642; the schema-valid
+  `send_modest_gift` delivery reached that same terminal outcome after 642
+  ticks. Independent forecast replay, native replay, and successor audit
+  passed. D266's seven roots likewise forecast bankruptcy (one at 163,842,
+  six at 164,642). No tested root from these two late checkpoints survives.
+- [ ] Rebranch from an earlier audited nonterminal checkpoint and establish a
+  viable prospective root menu before another native delivery. Do not treat
+  D267's terminal state as a continuation source.
 
 ## Campaign Completion And Optimization
 
