@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-24. Latest verified native endpoint: terminal defeat at tick 165,133 during D236; latest complete rebranch delivery: D246 at tick 148,000; furthest nonterminal endpoint: D237 at tick 164,800 on the D234 rebranch. D236 separately replayed defeat at tick 165,133 from D235. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
+Updated: 2026-12-24. Latest verified native endpoint: terminal defeat at tick 165,133 during D236; latest complete rebranch delivery: D247 at tick 148,800; furthest nonterminal endpoint: D237 at tick 164,800 on the D234 rebranch. D236 separately replayed defeat at tick 165,133 from D235. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -4834,3 +4834,6 @@ D245 continued from audited D244 at tick 146,400 with `rotate_one`. All five leg
 
 
 D246 continued from audited D245 at tick 147,200 with `rotate_one`. Four legal-root forecasts and rollback checks passed. The schema-valid response selected `wait`; native delivery completed 800 ticks, and replay plus independent audit verified the trace, endpoint, diagnostics, maps, model evidence, and resource identity. At tick 148,000, population fell from 506 to 485, culture held at 4, favor at 0, health rose from 62 to 64, treasury fell from -3,101 to -3,186, food stocks remained at 0, residents with food fell from 98 to 96, coverage rose from 377 to 427, and farm workers held at 10. Native victory remains false. Run: `runs/tarraco/2026-12-24/20261224T173647.815844Z_native-order-successor_a7b3baba/`; forecast replay: `runs/tarraco/2026-12-24/20261224T173647.815844Z_native-order-successor_a7b3baba/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-24/20261224T174134.548990Z_native-successor-replay_363e1631/`.
+
+
+D247 continued from audited D246 at tick 148,000 with `rotate_one`. All five legal-root forecasts and rollback checks passed. The schema-valid response selected `wait`; native delivery completed 800 ticks, and replay plus independent audit verified the trace, endpoint, diagnostics, maps, model evidence, and resource identity. At tick 148,800, population held at 485, culture at 4, favor at 0, health rose from 64 to 66, treasury fell from -3,186 to -3,269, stocks remained at 0, residents with food held at 96, coverage rose from 427 to 439, and farm workers held at 10. Native victory remains false. Run: `runs/tarraco/2026-12-24/20261224T174632.409255Z_native-order-successor_f5b8d44f/`; forecast replay: `runs/tarraco/2026-12-24/20261224T174632.409255Z_native-order-successor_f5b8d44f/case-00/forecast-replay.json`; native replay: `runs/tarraco/2026-12-24/20261224T175202.429021Z_native-successor-replay_1cedc5a4/`. Initial no-call attempt: `runs/tarraco/2026-12-24/20261224T174510.503343Z_native-order-successor_3d503d8e/`.
