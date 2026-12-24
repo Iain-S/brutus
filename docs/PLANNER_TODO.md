@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-24. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D236 (terminal defeat) are recorded in
+Updated: 2026-12-24. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D241, D236 terminal defeat, and D237-D238 late-branch audits are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2092,15 +2092,25 @@ general model diagnosis or improved campaign play. See results for the full tabl
   `adjust_tax_up`; all 8 roots, native replay, and independent audit passed.
   Population fell by 27, coverage by 150, and farm workers from 10 to 0; stocks
   stayed empty and treasury fell by 79 to -4,860. No terminal message yet.
-- [x] Probe D235 at tick 164,800 with `rotate_one`, retaining forecast and
-  replay gates. All eight roots forecasted; native replay verified terminal
-  defeat at tick 165,133 after 333 of 800 planned ticks. The successor wrapper
-  marked early terminal delivery as an error.
-- [ ] Rebranch from audited D234 (tick 164,000) with a fresh decision ID and
-  inspect whether another legal candidate can avoid the near-term terminal
-  outcome. Preserve the native replay and audit gates. D237 tried this branch
-  but stopped before a model call because Ollama was unresponsive; retry once
-  the existing service responds.
+- [x] Probe D235 at tick 164,800. All eight roots forecast the same defeat at
+  tick 165,133; D236 selected `adjust_tax_up` and native replay verified that
+  terminal defeat after 333 of 800 planned ticks.
+- [x] Rebranch from audited D234 at tick 164,000. D237 selected
+  `adjust_tax_up`, completed 800 ticks, and independently audited; it exactly
+  reproduced D235. All eight roots forecast defeat at tick 165,133.
+- [x] Rebranch from D230's tick-160,800 endpoint using `rotate_half`. D238
+  selected `landscape_district_3`; all seven roots forecast defeat at tick
+  165,133. Native replay and independent audit passed through tick 161,600.
+- [x] Rebranch from audited D170 at tick 142,400 using `rotate_decision`.
+  D240 selected `landscape_district_3` and independently audited; it exactly
+  reproduced D207 at tick 143,200.
+- [x] Continue D240 from tick 143,200 with D241. After a zero-call
+  model-placement guard, retrying after unload passed replay and independent
+  audit. It selected `landscape_district_3` and reached tick 144,000:
+  population 593, health 66, treasury -2,751, stocks 2,400, food access 81,
+  and coverage 466. Victory remains false.
+- [ ] Continue D241 from tick 144,000 with D242 after the prior Ollama alias
+  unloads; retain forecast, native replay, and independent audit gates.
 
 ## Campaign Completion And Optimization
 
