@@ -2181,7 +2181,12 @@ general model diagnosis or improved campaign play. See results for the full tabl
   `landscape_district_3` held population at 327, raised health to 88, but
   coverage fell to 187 and treasury to -4,733; food access held at 22, stocks
   at 0, farms at 10. Favor remains 0 and victory is false.
-- [ ] Continue D263 from tick 161,600 with D264 after the prior Ollama alias
+- [x] Continue D263 from tick 161,600 with D264. Seven roots, independent
+  forecast replay, native replay, and independent audit passed. `wait` held
+  population at 327, raised coverage to 283 and health to 90, but farm workers
+  fell to 0 and treasury to -4,820; food access stayed 22, stocks 0. Favor
+  remains 0 and victory is false.
+- [ ] Continue D264 from tick 162,400 with D265 after the prior Ollama alias
   unloads; retain forecast, native replay, and independent audit gates.
 
 ## Campaign Completion And Optimization
