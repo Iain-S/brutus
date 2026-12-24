@@ -2191,7 +2191,12 @@ general model diagnosis or improved campaign play. See results for the full tabl
   `send_modest_gift` ended at population 329, health 92, food access 22,
   coverage 329, farms 10, and treasury -4,905. Favor stayed 0, stocks stayed 0,
   and victory is false.
-- [ ] Continue D265 from tick 163,200 with D266 after the prior Ollama alias
+- [x] Continue D265 from tick 163,200 with D266. Seven roots, independent
+  forecast replay, native replay, and independent audit passed.
+  `send_modest_gift` held population at 329, raised health to 94, but coverage
+  fell to 307 and treasury to -4,993; food access remained 22, farms 10, stocks
+  0. Favor stayed 0 and victory is false.
+- [ ] Continue D266 from tick 164,000 with D267 after the prior Ollama alias
   unloads; retain forecast, native replay, and independent audit gates.
 
 ## Campaign Completion And Optimization
