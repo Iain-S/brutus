@@ -2135,7 +2135,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   forecast replay, native replay, and independent audit passed. `adjust_tax_up`
   ended at population 356, health 68, food access 22, coverage 332, stocks 0,
   farms 10, and treasury -3,754. Victory remains false.
-- [ ] Continue D253 from tick 153,600 with D254 after the prior Ollama alias
+- [x] Continue D253 from tick 153,600 with D254. Eight roots, independent
+  forecast replay, native replay, and independent audit passed. `wait` ended
+  at population 344, health 70, food access 22, coverage 197, stocks 0, farms
+  10, and treasury -3,836. Victory remains false.
+- [ ] Continue D254 from tick 154,400 with D255 after the prior Ollama alias
   unloads; retain forecast, native replay, and independent audit gates.
 
 ## Campaign Completion And Optimization
