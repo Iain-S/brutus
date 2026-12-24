@@ -2186,7 +2186,12 @@ general model diagnosis or improved campaign play. See results for the full tabl
   population at 327, raised coverage to 283 and health to 90, but farm workers
   fell to 0 and treasury to -4,820; food access stayed 22, stocks 0. Favor
   remains 0 and victory is false.
-- [ ] Continue D264 from tick 162,400 with D265 after the prior Ollama alias
+- [x] Continue D264 from tick 162,400 with D265. Seven roots, independent
+  forecast replay, native replay, and independent audit passed.
+  `send_modest_gift` ended at population 329, health 92, food access 22,
+  coverage 329, farms 10, and treasury -4,905. Favor stayed 0, stocks stayed 0,
+  and victory is false.
+- [ ] Continue D265 from tick 163,200 with D266 after the prior Ollama alias
   unloads; retain forecast, native replay, and independent audit gates.
 
 ## Campaign Completion And Optimization
