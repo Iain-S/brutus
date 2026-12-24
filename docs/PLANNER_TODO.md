@@ -2121,7 +2121,12 @@ general model diagnosis or improved campaign play. See results for the full tabl
   and independent audit passed. `wait` held population at 361 and culture at 15;
   health fell to 62, stocks stayed at 0, food access held at 22, coverage rose
   to 300, farms stayed at 10, and treasury fell to -3,513. Victory remains false.
-- [ ] Continue D250 from tick 151,200 with D251 after the prior Ollama alias
+- [x] Continue D250 from tick 151,200 with D251. Six roots, independent
+  forecast replay, native replay, and independent audit passed. `wait` held
+  population at 361, raised coverage to 349, and health to 64; food access held
+  at 22, stocks stayed at 0, farms at 10, and treasury fell to -3,594. Victory
+  remains false.
+- [ ] Continue D251 from tick 152,000 with D252 after the prior Ollama alias
   unloads; retain forecast, native replay, and independent audit gates.
 
 ## Campaign Completion And Optimization
