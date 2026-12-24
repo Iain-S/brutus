@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-24. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D243, D236 terminal defeat, and D237-D238 late-branch audits are recorded in
+Updated: 2026-12-24. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D244, D236 terminal defeat, and D237-D238 late-branch audits are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2109,15 +2109,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   audit. It selected `landscape_district_3` and reached tick 144,000:
   population 593, health 66, treasury -2,751, stocks 2,400, food access 81,
   and coverage 466. Victory remains false.
-- [x] Continue D241 from tick 143,200 with D242. Six roots, native replay,
-  and independent audit passed. `send_modest_gift` held population at 593,
-  stocks at 2,400, and food access at 81; coverage rose to 593 while health
-  fell to 64 and treasury to -2,839. Victory remains false.
 - [x] Continue D242 from tick 144,000 with D243. Six roots, native replay,
   and independent audit passed. `send_modest_gift` held stocks at 2,400 and
   food access at 81, but population fell to 573, coverage to 524, health to
   62, and treasury to -2,928. Victory remains false.
-- [ ] Continue D243 from tick 145,600 with D244 after the prior Ollama alias
+- [x] Continue D243 from tick 145,600 with D244. Five roots, native replay,
+  and independent audit passed. `send_modest_gift` raised food access to 123,
+  while population fell to 543, culture to 4, favor to 0, health to 60, stocks
+  to 2,200, coverage to 469, and treasury to -3,017. Victory remains false.
+- [ ] Continue D244 from tick 146,400 with D245 after the prior Ollama alias
   unloads; retain forecast, native replay, and independent audit gates.
 
 ## Campaign Completion And Optimization
