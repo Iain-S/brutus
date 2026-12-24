@@ -2202,9 +2202,18 @@ general model diagnosis or improved campaign play. See results for the full tabl
   ticks. Independent forecast replay, native replay, and successor audit
   passed. D266's seven roots likewise forecast bankruptcy (one at 163,842,
   six at 164,642). No tested root from these two late checkpoints survives.
-- [ ] Rebranch from an earlier audited nonterminal checkpoint and establish a
-  viable prospective root menu before another native delivery. Do not treat
-  D267's terminal state as a continuation source.
+- [x] Rebranch from audited D252 at tick 152,800 after the D266-D269 late
+  branches showed no forecast-surviving roots. D270-D275 each had eight legal
+  roots with complete, independently replayed 4,800-tick nonterminal forecasts;
+  all six schema-valid model deliveries, native replays, and successor audits
+  passed. The model selected `adjust_tax_up` six times. At D275, population was
+  334, coverage 194, health 78, treasury -4,142, food access 22, stocks 0,
+  farm workers 10, and victory false. These menus establish short-horizon
+  survival on this fork, not policy quality or a campaign win.
+- [ ] Continue the D252 rebranch from D275 at tick 157,600 with D276. Preserve
+  all-root forecasting and independent replay, the indexed response schema,
+  native delivery, and independent successor audit. Track the separate native
+  goals, food, service, housing, staffing, and financial outcomes.
 
 ## Campaign Completion And Optimization
 
