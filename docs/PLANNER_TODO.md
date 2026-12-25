@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D342 continuation and terminal experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D343 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2499,7 +2499,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   D310, D331, and D336-D341. D342 selected `adjust_tax_up`, matching D331's
   `rotate_half` choice; D310's native order selected landscaping. All eight
   roots passed full-horizon replay, and D342 passed native replay and audit.
-- [ ] Continue D342 with forecast, schema, replay, and audit gates under
+- [x] Continue D342 as D343 with `rotate_one`. Eight roots passed full-horizon
+  replay; `adjust_tax_up` delivered 800 ticks and passed native replay and
+  audit to 159,200. The final state exactly matched parallel D332 from D331
+  under `rotate_half`.
+- [ ] Continue D343 with forecast, schema, replay, and audit gates under
   `rotate_one` order.
   its subsequent native horizon with D310-D319 and history-omitted D320-D330.
 - [ ] Rebranch from an earlier audited checkpoint with enough treasury to
