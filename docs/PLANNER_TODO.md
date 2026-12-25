@@ -2216,7 +2216,13 @@ general model diagnosis or improved campaign play. See results for the full tabl
   independent audit passed. At tick 158,400, population was 327, coverage 283,
   health 80, treasury -4,220, food access 22, stocks 0, and farms 10. Victory
   remains false.
-- [ ] Continue the D252 rebranch from D276 at tick 158,400 with D277. Preserve
+- [x] Continue the D252 rebranch from D276 at tick 158,400 with D277. All eight
+  roots independently forecast a complete nonterminal horizon; schema-valid
+  `send_modest_gift` delivery and both native replay and independent audit
+  passed. At tick 159,200, population was 327, coverage 322, health 82,
+  treasury -4,295, food access 22, stocks 0, farms 10, favor 3. Victory remains
+  false.
+- [ ] Continue the D252 rebranch from D277 at tick 159,200 with D278. Preserve
   all-root forecasting and independent replay, the indexed response schema,
   native delivery, and independent successor audit. Track the separate native
   goals, food, service, housing, staffing, and financial outcomes.
