@@ -2725,7 +2725,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   replay; `send_modest_gift` delivered 800 ticks and passed native replay and
   audit to 158,400. Favor held at 6; savings fell to 9, health rose to 80,
   and coverage rebounded to 283. Victory remains false.
-- [ ] Continue D385 under native order with forecast, schema, replay, and audit
+- [x] Continue D385 as D386 under native order. Five roots passed forecast
+  replay; `landscape_district_3` delivered 800 ticks and passed native replay
+  and audit to 159,200. Health rose to 82, coverage to 322, and savings to
+  17; population held at 327. Victory remains false.
+- [ ] Continue D386 under native order with forecast, schema, replay, and audit
   gates. Preserve terminal-aware checks and do not continue from terminal
   checkpoints.
 
