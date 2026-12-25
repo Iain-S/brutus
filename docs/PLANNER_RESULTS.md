@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-25. Furthest verified forecast terminal tick: 166,183 (all roots at D281-D283 predict native campaign defeat); latest complete rebranch delivery: D283 at tick 164,000 on the D252 rebranch; latest terminal bankruptcy delivery: D267 at tick 164,642; furthest delivered nonterminal endpoint: D237 at tick 164,800 on the D234 rebranch. D236 separately replayed an actual defeat at tick 165,133 from D235. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
+Updated: 2026-12-25. Furthest verified forecast terminal tick: 166,183 (campaign defeat predicted by D281-D284 roots); latest complete rebranch delivery: D284 at tick 164,800 on the D252 rebranch; latest terminal bankruptcy delivery: D267 at tick 164,642; furthest delivered nonterminal endpoint: D284 at tick 164,800. D236 separately replayed an actual defeat at tick 165,133 from D235. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -4945,3 +4945,6 @@ D282 continued from D281 at tick 162,400. All seven legal roots forecast native 
 
 
 D283 continued from D282 at tick 163,200. All six legal roots forecast native campaign defeat after 2,983 ticks, again at global tick 166,183; independent forecast replay verified all terminal branches. The schema-valid response selected `landscape_district_3`; native replay and independent successor audit verified 800 delivered ticks to tick 164,000. Population was 329, culture 15, health 94, treasury -4,816, stocks 0, food access 22, coverage 307, and farms 10. Victory remains false. Run: `runs/tarraco/2026-12-25/20261225T012030.300987Z_native-order-successor_3c63e95d/`; forecast replay: `runs/tarraco/2026-12-25/20261225T012114.774919Z_native-order-forecast-replay_01e21762/`; native replay: `runs/tarraco/2026-12-25/20261225T012644.150004Z_native-successor-replay_10f201c6/`.
+
+
+D284 continued from D283 at tick 164,000. Its six legal roots split across terminal outcomes: `landscape_district_3` forecast bankruptcy after 1,442 ticks at global tick 165,442, while the other five forecast native campaign defeat after 2,183 ticks at tick 166,183. Independent forecast replay verified the distinction. The indexed response selected `landscape_district_3`; native replay and independent successor audit verified delivery to tick 164,800. Population was 329, culture 15, health 94, treasury -4,943, stocks 0, food access 22, coverage 283, and farms 0. Victory remains false. Run: `runs/tarraco/2026-12-25/20261225T013150.295939Z_native-order-successor_986d617d/`; forecast replay: `runs/tarraco/2026-12-25/20261225T013233.929651Z_native-order-forecast-replay_dfecb014/`; native replay: `runs/tarraco/2026-12-25/20261225T013800.968589Z_native-successor-replay_620bfb56/`.
