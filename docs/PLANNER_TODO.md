@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D382 continuation and terminal experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D383 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2713,7 +2713,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   audit to 156,000. Population held at 344, health rose to 74, coverage rose
   to 344, treasury fell to -4,053, savings rose to 107, collections were 2,
   and farm workers held at 10. Victory remains false.
-- [ ] Continue D382 under native order with forecast, schema, replay, and audit
+- [x] Continue D382 as D383 under native order. Seven roots passed forecast
+  replay; `send_generous_gift` delivered 800 ticks and passed native replay and
+  audit to 156,800. Favor rose to 5 while savings fell from 107 to 39;
+  population fell to 339 and coverage to 329. Victory remains false.
+- [x] Continue D383 as D384 under native order. Six roots passed forecast
+  replay; `send_modest_gift` delivered 800 ticks and passed native replay and
+  audit to 157,600. Favor rose to 6 while savings fell to 23; coverage fell
+  to 194 and population to 334. Victory remains false.
+- [ ] Continue D384 under native order with forecast, schema, replay, and audit
   gates. Preserve terminal-aware checks and do not continue from terminal
   checkpoints.
 
