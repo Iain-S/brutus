@@ -2252,7 +2252,13 @@ general model diagnosis or improved campaign play. See results for the full tabl
   passed. At tick 163,200, population was 329, coverage 329, health 92,
   treasury -4,688, food access 22, stocks 0, farms 10, favor 0. Victory remains
   false.
-- [ ] Continue from D282 at tick 163,200 with D283 under terminal-aware
+- [x] Continue from D282 at tick 163,200 with D283 under terminal-aware
+  forecasting and independent replay. All six roots predicted defeat at the
+  same global tick 166,183. Schema-valid `landscape_district_3` delivery and
+  native replay and independent audit passed. At tick 164,000, population was
+  329, coverage 307, health 94, treasury -4,816, food access 22, stocks 0,
+  farms 10. Victory remains false.
+- [ ] Continue from D283 at tick 164,000 with D284 under terminal-aware
   forecasting and independent replay. Keep schema, native delivery, and
   successor-audit gates; track separate campaign goals and city outcomes.
 
