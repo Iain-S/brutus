@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D337 continuation and terminal experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D338 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2475,7 +2475,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   800 ticks, passed native replay and audit, and reached tick 163,200. Health
   rose to 92 and coverage reached 329 while treasury fell to -4,703. Victory
   is false.
-- [ ] Continue D337 with forecast, schema, replay, and audit gates. The
+- [x] Continue D337 as D338 with native order. All eight roots again
+  independently forecast defeat at tick 166,183; `adjust_tax_down` was chosen
+  again, and 800 ticks passed native replay and audit to 164,000. Health rose
+  to 94 while coverage fell to 307 and treasury to -4,778. Victory is false.
+- [ ] Continue D338 with forecast, schema, replay, and audit gates. The
   current forecast says every legal root reaches defeat at tick 166,183.
   its subsequent native horizon with D310-D319 and history-omitted D320-D330.
 - [ ] Rebranch from an earlier audited checkpoint with enough treasury to
