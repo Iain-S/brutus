@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D291 continuation experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D292 continuation experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2299,9 +2299,14 @@ general model diagnosis or improved campaign play. See results for the full tabl
   consecutive decision. Native replay and successor audit passed at tick
   157,600. Collections rose to 34 while treasury fell to -4,142; culture stayed
   at 15 and population fell to 334.
-- [ ] Rebranch from a verified earlier checkpoint and test a distinct
-  presentation or selector intervention against the repeated-tax behavior,
-  retaining the same schema, forecast, replay, and audit gates.
+- [x] Rebranch from D252 as D292 with `rotate_decision`. All eight roots and
+  independent forecast replay passed 4,800 ticks; the schema-valid response
+  selected `adjust_tax_up`, matching D270 (`rotate_one`) and D286
+  (`rotate_half`). Native replay and successor audit passed to tick 153,600.
+  Three order variants on this one source state did not change the selection.
+- [ ] Rebranch from D252 with `--omit-recent-history` to test whether removing
+  the recent-history hint changes the selected root. Keep the full forecast,
+  schema, native replay, and audit gates.
 - [ ] Rebranch from an earlier audited checkpoint with enough treasury to
   test a menu that survives beyond tick 165,442. Keep terminal-aware forecasts,
   schema validation, and independent replay/audit gates. Do not use D285's
