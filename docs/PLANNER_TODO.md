@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D351 continuation and terminal experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D352 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2540,7 +2540,13 @@ general model diagnosis or improved campaign play. See results for the full tabl
   94; coverage fell to 283, treasury to -4,787, savings to 99, and favor rose
   to 5. This comparison shows the shorter prompt completed where D350 timed
   out, without establishing a general improvement.
-- [ ] Continue D351 with forecast, schema, replay, and audit gates under
+- [x] Continue D351 as D352 with recent history retained. Eight roots forecast
+  the tick-166,183 loss; `send_generous_gift` delivered 800 ticks and passed
+  native replay and audit to 165,600. Population fell to 322 and coverage to
+  216 while health rose to 96, treasury fell to -4,863, savings to 33, and
+  favor rose to 8. The recent-history request completed in 15 seconds, so the
+  D350 timeout does not support a prompt-length explanation.
+- [ ] Continue D352 with forecast, schema, replay, and audit gates under
   `rotate_one` order.
   its subsequent native horizon with D310-D319 and history-omitted D320-D330.
 - [ ] Rebranch from an earlier audited checkpoint with enough treasury to
