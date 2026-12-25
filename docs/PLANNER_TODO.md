@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D369 continuation and terminal experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D370 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2642,9 +2642,15 @@ general model diagnosis or improved campaign play. See results for the full tabl
   delivery ended before a policy decision executed. Independent native replay
   verified the terminal trace; the standard audit correctly declined to
   certify an 800-tick delivery. Victory remains false.
-- [ ] Rebranch from an earlier audited, nonterminal checkpoint and test a
-  different presentation order under forecast, schema, replay, and audit
-  gates. Do not continue from D369's terminal endpoint.
+- [x] Rebranch from audited D365 and compare native presentation order (D370)
+  with `rotate_half` (D366). Both passed eight-root forecast replay, native
+  replay, and audit. Native order chose `landscape_district_3`; rotated order
+  chose `adjust_tax_up`. At tick 164,000, population 329, health 94, coverage
+  307, and savings 187 match; treasury differs by 50 denarii. This is a
+  one-state presentation contrast, not selection stability or policy evidence.
+- [ ] Continue D370 with native order under forecast, schema, replay, and audit
+  gates. Keep terminal-aware forecasts and do not continue from D369's terminal
+  endpoint.
 
 ## Campaign Completion And Optimization
 
