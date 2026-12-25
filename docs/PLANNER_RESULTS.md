@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-25. Furthest verified native terminal tick remains 165,133 (D236); latest complete rebranch delivery: D280 at tick 161,600 on the D252 rebranch; latest terminal bankruptcy delivery: D267 at tick 164,642; furthest nonterminal endpoint: D237 at tick 164,800 on the D234 rebranch. D236 separately replayed defeat at tick 165,133 from D235. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
+Updated: 2026-12-25. Furthest verified forecast terminal tick: 166,183 (all seven D281 roots predict native campaign defeat); latest complete rebranch delivery: D281 at tick 162,400 on the D252 rebranch; latest terminal bankruptcy delivery: D267 at tick 164,642; furthest delivered nonterminal endpoint: D237 at tick 164,800 on the D234 rebranch. D236 separately replayed an actual defeat at tick 165,133 from D235. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -4936,3 +4936,6 @@ D279 continued from D278 at tick 160,000. All eight roots independently replayed
 
 
 D280 continued from D279 at tick 160,800. All seven legal roots completed and independently replayed the 4,800-tick forecast without terminal outcomes. The indexed response selected `send_modest_gift`; native replay and independent successor audit verified the 800-tick delivery to tick 161,600. Population held at 327, culture at 15, health rose to 88, treasury fell to -4,530, food stocks stayed at 0, residents with food at 22, coverage fell to 187, farm workers stayed at 10, and favor held at 4. Native victory remains false. Run: `runs/tarraco/2026-12-25/20261225T004408.747392Z_native-order-successor_68085fa2/`; forecast replay: `runs/tarraco/2026-12-25/20261225T004455.946353Z_native-order-forecast-replay_c4092460/`; native replay: `runs/tarraco/2026-12-25/20261225T005113.330495Z_native-successor-replay_4432e368/`.
+
+
+D281 continued from D280 at tick 161,600. All seven legal roots forecast native campaign defeat after 4,583 ticks, at global tick 166,183; independent forecast replay verified all terminal branches. The indexed response selected `send_modest_gift`, and native replay plus independent successor audit verified delivery of 800 ticks to tick 162,400. Population held at 327, culture at 15, health rose to 90, treasury fell to -4,612, stocks stayed at 0, food access remained 22, coverage rose to 283, farm workers fell to 0, and favor held at 4. Victory remains false. This is a native mission-loss forecast, distinct from the bankruptcy branches at tick 164,642 in D266-D269. Run: `runs/tarraco/2026-12-25/20261225T005616.441139Z_native-order-successor_61f0807b/`; forecast replay: `runs/tarraco/2026-12-25/20261225T005704.158384Z_native-order-forecast-replay_b741e836/`; native replay: `runs/tarraco/2026-12-25/20261225T010328.862532Z_native-successor-replay_b8a854bf/`.
