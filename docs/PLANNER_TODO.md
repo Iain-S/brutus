@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D348 continuation and terminal experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D349 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2526,7 +2526,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   tick-166,183 loss; `adjust_tax_up` delivered 800 ticks and passed native
   replay and audit to 163,200. Population rose to 329, coverage to 329, and
   health to 92 while treasury fell to -4,651. Victory remains false.
-- [ ] Continue D348 with forecast, schema, replay, and audit gates under
+- [x] Continue D348 as D349 under `rotate_one`. Eight roots forecast the
+  tick-166,183 loss; `adjust_tax_up` delivered 800 ticks and passed native
+  replay and audit to 164,000. Population stayed at 329 and health rose to 94,
+  while coverage fell to 307 and treasury to -4,719. Victory remains false.
+- [ ] Continue D349 with forecast, schema, replay, and audit gates under
   `rotate_one` order.
   its subsequent native horizon with D310-D319 and history-omitted D320-D330.
 - [ ] Rebranch from an earlier audited checkpoint with enough treasury to
