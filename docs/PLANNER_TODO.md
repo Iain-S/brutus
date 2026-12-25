@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D289 continuation experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D290 continuation experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2289,9 +2289,13 @@ general model diagnosis or improved campaign play. See results for the full tabl
   ticks; the model selected `adjust_tax_up` for a fourth consecutive decision.
   Native replay and successor audit passed to tick 156,000. Yearly collections
   rose from 8 to 16 while treasury fell to -3,989; culture stayed at 15.
-- [ ] Continue from D289 with the established evidence gates and watch for
-  forecasted bankruptcy or mission deadline while reassessing the repeated
-  tax choice against native goal metrics.
+- [x] Continue from D289 as D290. All eight roots and independent forecast
+  replay passed 4,800 ticks; `adjust_tax_up` was selected for a fifth
+  consecutive decision. Native replay and successor audit passed at tick
+  156,800. Collections rose to 25 while treasury fell to -4,065 and population
+  to 339. Victory remains false.
+- [ ] Continue from D290 with the established evidence gates; watch for a
+  terminal forecast and reassess whether the repeated tax choice changes.
 - [ ] Rebranch from an earlier audited checkpoint with enough treasury to
   test a menu that survives beyond tick 165,442. Keep terminal-aware forecasts,
   schema validation, and independent replay/audit gates. Do not use D285's
