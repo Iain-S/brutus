@@ -2733,7 +2733,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   replay; `landscape_district_3` delivered 800 ticks and passed native replay
   and audit to 160,000. Health rose to 84, savings to 25, coverage fell to
   307, and population held at 327. Victory remains false.
-- [ ] Continue D387 under native order with forecast, schema, replay, and audit
+- [x] Continue D387 as D388 under native order. Six roots passed forecast
+  replay; `adjust_tax_up` delivered 800 ticks and passed native replay and
+  audit to 160,800. Health rose to 86, coverage to 315, savings to 33, and
+  yearly collections to 3; population held at 327. Victory remains false.
+- [ ] Continue D388 under native order with forecast, schema, replay, and audit
   gates. Preserve terminal-aware checks and do not continue from terminal
   checkpoints.
 
