@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D341 continuation and terminal experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D342 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2493,10 +2493,14 @@ general model diagnosis or improved campaign play. See results for the full tabl
   166,183. Native replay reproduced the defeat, but the runner marked the
   interval as an error because it ended before 800 ticks, so no completed
   delivery or successful successor audit is claimed.
-- [ ] Rebranch from audited D291 at tick 157,600 with recent history retained
+- [x] Rebranch from audited D291 at tick 157,600 with recent history retained
   and `rotate_one` presentation order. Keep the full forecast, schema,
   independent replay, and audit gates; compare its choice and horizon with
-  D310, D331, and D336-D341.
+  D310, D331, and D336-D341. D342 selected `adjust_tax_up`, matching D331's
+  `rotate_half` choice; D310's native order selected landscaping. All eight
+  roots passed full-horizon replay, and D342 passed native replay and audit.
+- [ ] Continue D342 with forecast, schema, replay, and audit gates under
+  `rotate_one` order.
   its subsequent native horizon with D310-D319 and history-omitted D320-D330.
 - [ ] Rebranch from an earlier audited checkpoint with enough treasury to
   test a menu that survives beyond tick 165,442. Keep terminal-aware forecasts,
