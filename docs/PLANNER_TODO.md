@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D319 continuation and terminal experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D320 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2404,9 +2404,12 @@ general model diagnosis or improved campaign play. See results for the full tabl
 - [x] Continue D318 as D319. Seven roots forecast bankruptcy at tick 165,442;
   the schema-valid `adjust_wages_down` delivery reached the same terminal in
   642 ticks, confirmed by native replay and successor evidence audit.
-- [ ] Rebranch from audited D291 at tick 157,600 with recent history omitted.
-  Compare its schema-valid choice and native terminal horizon to D310-D319
-  while retaining forecast, replay, and audit gates.
+- [x] Rebranch from audited D291 as D320 with recent history omitted. Eight
+  roots passed independent 4,800-tick replay; `send_generous_gift` delivered
+  800 ticks and passed native replay and audit at tick 158,400. The paired
+  history-retained D310 choice was `landscape_district_3`.
+- [ ] Continue D320 with forecast, schema, replay, and audit gates; compare
+  its subsequent native horizon with the history-retained D310-D319 branch.
 - [ ] Rebranch from an earlier audited checkpoint with enough treasury to
   test a menu that survives beyond tick 165,442. Keep terminal-aware forecasts,
   schema validation, and independent replay/audit gates. Do not use D285's
