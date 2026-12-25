@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D300 continuation experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D301 continuation experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2337,8 +2337,12 @@ general model diagnosis or improved campaign play. See results for the full tabl
   independent 4,800-tick forecast replay passed; the model again selected
   `adjust_wages_down`. Native replay and audit passed to tick 159,200.
   Population was 327, culture 15, treasury -4,321, and savings 26.
-- [ ] Continue D300 under the same evidence gates and watch for terminal
-  forecasts; if all roots remain nonterminal, compare another selector variant.
+- [x] Continue D300 as D301. Seven roots and independent 4,800-tick forecast
+  replay passed; the model selected `send_modest_gift` after two wage cuts.
+  Native replay and audit passed at tick 160,000. Population was 327, culture
+  15, treasury -4,400, and savings 11.
+- [ ] Continue D301 with the same forecast, schema, replay, and audit gates;
+  monitor whether repeated gifts or wage cuts lead to terminal forecasts.
 - [ ] Rebranch from an earlier audited checkpoint with enough treasury to
   test a menu that survives beyond tick 165,442. Keep terminal-aware forecasts,
   schema validation, and independent replay/audit gates. Do not use D285's
