@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-25. Furthest verified forecast terminal tick: 166,183 (campaign defeat predicted by D281-D284 roots); furthest verified delivered terminal endpoint: D285 bankruptcy at tick 165,442; latest rebranch delivery: D287; furthest delivered nonterminal endpoint: D287 at tick 154,400 on the D252 rebranch. D236 separately replayed an actual defeat at tick 165,133 from D235. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
+Updated: 2026-12-25. Furthest verified forecast terminal tick: 166,183 (campaign defeat predicted by D281-D284 roots); furthest verified delivered terminal endpoint: D285 bankruptcy at tick 165,442; latest rebranch delivery: D288; furthest delivered nonterminal endpoint: D288 at tick 155,200 on the D252 rebranch. D236 separately replayed an actual defeat at tick 165,133 from D235. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -4957,3 +4957,6 @@ D286 rebranched from audited D252 at tick 152,800, changing the candidate presen
 
 
 D287 continued from D286 at tick 153,600. All eight roots forecast and independently replayed the full 4,800-tick nonterminal horizon. The schema-valid response selected `adjust_tax_up` again; native replay and independent successor audit verified delivery to tick 154,400. Population fell from 356 to 344, culture held at 15, health rose from 68 to 70, treasury fell from -3,754 to -3,835, stocks stayed at 0, food access remained 22, coverage fell to 197, and farms stayed at 10. Victory remains false. This continues the repeated action pattern without improving the tracked campaign objectives. Run: `runs/tarraco/2026-12-25/20261225T020733.261554Z_native-order-successor_e87753d1/`; forecast replay: `runs/tarraco/2026-12-25/20261225T020822.323621Z_native-order-forecast-replay_3226b3d9/`; native replay: `runs/tarraco/2026-12-25/20261225T021524.670953Z_native-successor-replay_31fdcf9d/`.
+
+
+D288 continued from D287 at tick 154,400. All eight roots forecast and independently replayed 4,800 nonterminal ticks. The schema-valid response selected `adjust_tax_up` for a third consecutive decision; native replay and independent successor audit verified delivery to tick 155,200. Population held at 344, culture at 15, health rose to 72, treasury fell to -3,913, stocks stayed at 0, food access stayed at 22, coverage rose to 327, and farms stayed at 10. Victory remains false. The repeated choice is observed selector behavior on this branch; it does not establish policy quality. Run: `runs/tarraco/2026-12-25/20261225T022016.813967Z_native-order-successor_e7f44ff9/`; forecast replay: `runs/tarraco/2026-12-25/20261225T022103.841083Z_native-order-forecast-replay_1ba6ef4c/`; native replay: `runs/tarraco/2026-12-25/20261225T022759.495591Z_native-successor-replay_7b5623a1/`.
