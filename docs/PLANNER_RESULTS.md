@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-25. Furthest verified forecast terminal tick: 166,183 (campaign defeat predicted by D281-D284 roots); furthest verified delivered terminal endpoint: D285 bankruptcy at tick 165,442; latest rebranch delivery: D307; furthest delivered nonterminal endpoint: D307 at tick 164,800 on the D252 rebranch. D236 separately replayed an actual defeat at tick 165,133 from D235. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
+Updated: 2026-12-25. Furthest verified forecast terminal tick: 166,183 (campaign defeat predicted by D281-D284 roots); furthest verified delivered terminal endpoint: D285 bankruptcy at tick 165,442; latest rebranch delivery: D308; furthest delivered nonterminal endpoint: D308 at tick 165,600 on the D252 rebranch. D236 separately replayed an actual defeat at tick 165,133 from D235. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -5017,3 +5017,6 @@ D306 continued from D305 with recent history omitted. Five legal roots and indep
 
 
 D307 continued from D306 with recent history omitted. Six legal roots and independent forecast replay passed the full 4,800-tick horizon. The schema-valid response selected `send_modest_gift`; native replay and independent successor audit verified delivery to tick 164,800. Population stayed at 329, culture at 15, health rose to 94, treasury fell to -4,890, stocks stayed at 0, food access stayed at 22, coverage fell to 283, farms fell to 0, and personal savings was 13. Victory remains false. Run: `runs/tarraco/2026-12-25/20261225T055819.636591Z_native-order-successor_24e853da/`; forecast replay: `runs/tarraco/2026-12-25/20261225T055902.434076Z_native-order-forecast-replay_d5c22411/`; native replay: `runs/tarraco/2026-12-25/20261225T060425.185092Z_native-successor-replay_852468b7/`.
+
+
+D308 continued from D307 with recent history omitted. Five legal roots and independent forecast replay passed the full 4,800-tick horizon. The schema-valid response selected `adjust_wages_up` again; native replay and independent successor audit verified delivery to tick 165,600. Population fell to 322, culture stayed at 15, health rose to 96, treasury fell to -4,977, stocks stayed at 0, food access stayed at 22, coverage fell to 216, farms stayed at 0, and personal savings was 21. Victory remains false. Run: `runs/tarraco/2026-12-25/20261225T060909.120570Z_native-order-successor_160a4781/`; forecast replay: `runs/tarraco/2026-12-25/20261225T060951.282017Z_native-order-forecast-replay_79f0a82b/`; native replay: `runs/tarraco/2026-12-25/20261225T061431.129404Z_native-successor-replay_edf23180/`.
