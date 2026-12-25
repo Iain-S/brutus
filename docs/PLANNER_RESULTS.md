@@ -1,6 +1,6 @@
 # Campaign Planner Results
 
-Updated: 2026-12-25. Furthest verified native terminal tick remains 165,133 (D236); latest complete rebranch delivery: D277 at tick 159,200 on the D252 rebranch; latest terminal bankruptcy delivery: D267 at tick 164,642; furthest nonterminal endpoint: D237 at tick 164,800 on the D234 rebranch. D236 separately replayed defeat at tick 165,133 from D235. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
+Updated: 2026-12-25. Furthest verified native terminal tick remains 165,133 (D236); latest complete rebranch delivery: D278 at tick 160,000 on the D252 rebranch; latest terminal bankruptcy delivery: D267 at tick 164,642; furthest nonterminal endpoint: D237 at tick 164,800 on the D234 rebranch. D236 separately replayed defeat at tick 165,133 from D235. D199-D202 are audited bankruptcy branches from the D198/D206 endpoint.
 Enum-free mechanism protocol: `a4b6d236`;
 Temperature-profile protocol: `b5100ee5`;
 Row/enum diagnostic protocol: `36251323`;
@@ -4927,3 +4927,6 @@ D276 continued the D252 rebranch from tick 157,600. All eight legal roots comple
 
 
 D277 continued from D276 at tick 158,400. All eight legal roots completed and independently replayed the full 4,800-tick forecast without terminal outcomes. The indexed model selected `send_modest_gift`; native replay and independent successor audit verified 800 ticks to tick 159,200. Population held at 327, culture at 15, health rose to 82, treasury fell to -4,295, food stocks stayed at 0, residents with food at 22, coverage rose to 322, farm workers stayed at 10, and favor rose to 3. Native victory remains false. Run: `runs/tarraco/2026-12-25/20261225T000509.925345Z_native-order-successor_50641e6f/`; forecast replay: `runs/tarraco/2026-12-25/20261225T000558.130263Z_native-order-forecast-replay_77ff781b/`; native replay: `runs/tarraco/2026-12-25/20261225T001310.569092Z_native-successor-replay_2d3fc6b8/`.
+
+
+D278 continued from D277 at tick 159,200. All eight legal roots completed and independently replayed 4,800 forecast ticks without terminal outcomes. The indexed response selected `send_modest_gift`; native replay and independent successor audit verified delivery to tick 160,000. Population held at 327, culture at 15, health rose to 84, treasury fell to -4,372, stocks stayed at 0, food access at 22, coverage fell to 307, farm workers stayed at 10, and favor rose to 4. Native victory remains false. Run: `runs/tarraco/2026-12-25/20261225T001813.530815Z_native-order-successor_7326c33d/`; forecast replay: `runs/tarraco/2026-12-25/20261225T001901.880701Z_native-order-forecast-replay_c0d50cdc/`; native replay: `runs/tarraco/2026-12-25/20261225T002602.341685Z_native-successor-replay_2048c749/`.
