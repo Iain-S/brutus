@@ -2210,7 +2210,13 @@ general model diagnosis or improved campaign play. See results for the full tabl
   334, coverage 194, health 78, treasury -4,142, food access 22, stocks 0,
   farm workers 10, and victory false. These menus establish short-horizon
   survival on this fork, not policy quality or a campaign win.
-- [ ] Continue the D252 rebranch from D275 at tick 157,600 with D276. Preserve
+- [x] Continue the D252 rebranch from D275 at tick 157,600 with D276. All eight
+  roots had independently replayed 4,800-tick nonterminal forecasts; the
+  schema-valid `wait` delivery completed 800 ticks and native replay and
+  independent audit passed. At tick 158,400, population was 327, coverage 283,
+  health 80, treasury -4,220, food access 22, stocks 0, and farms 10. Victory
+  remains false.
+- [ ] Continue the D252 rebranch from D276 at tick 158,400 with D277. Preserve
   all-root forecasting and independent replay, the indexed response schema,
   native delivery, and independent successor audit. Track the separate native
   goals, food, service, housing, staffing, and financial outcomes.
