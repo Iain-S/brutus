@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D377 continuation and terminal experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D378 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2685,8 +2685,13 @@ general model diagnosis or improved campaign play. See results for the full tabl
   replay; `adjust_tax_up` delivered 800 ticks and passed native replay and audit
   to 164,800. The endpoint exactly matches D367's second tax-up under
   `rotate_half`; both rotated orders selected tax-up twice from D365.
-- [ ] Continue D377 with `rotate_one` under forecast, schema, native replay,
-  and audit gates. Do not continue from D375's terminal endpoint.
+- [x] Continue D377 as D378 with `rotate_one`. Eight roots passed forecast
+  replay; `wait` delivered 800 ticks and passed native replay and audit to
+  165,600. Compared with D368's `adjust_tax_up` from the same base, reported
+  endpoints match except for one denarius of treasury and yearly collections.
+  This is one matched pair, not general action-equivalence evidence.
+- [ ] Continue D378 with `rotate_one` under forecast, schema, native replay,
+  and audit gates. Do not continue from a terminal endpoint.
 
 ## Campaign Completion And Optimization
 
