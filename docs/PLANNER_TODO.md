@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D308 continuation experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D309 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2369,8 +2369,13 @@ general model diagnosis or improved campaign play. See results for the full tabl
   independent 4,800-tick forecast replay passed; the model selected
   `adjust_wages_up` again. Native replay and audit passed at tick 165,600.
   Population was 322, culture 15, treasury -4,977, and savings 21.
-- [ ] Continue D308 with forecast, schema, replay, and audit gates; monitor
-  for bankruptcy and campaign defeat as the late deadline approaches.
+- [x] Continue D308 as D309 with recent history omitted. Four legal roots
+  forecast and independently replayed campaign defeat at tick 166,183. The
+  schema-valid `adjust_wages_down` response reached that terminal in 583 ticks;
+  native replay verified it, while the successor audit correctly declined to
+  certify an incomplete 800-tick delivery.
+- [ ] Continue from the earlier audited D291 branch with forecast, schema,
+  replay, and audit gates; compare its remaining horizon with D309's terminal.
 - [ ] Rebranch from an earlier audited checkpoint with enough treasury to
   test a menu that survives beyond tick 165,442. Keep terminal-aware forecasts,
   schema validation, and independent replay/audit gates. Do not use D285's
