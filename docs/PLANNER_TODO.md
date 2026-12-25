@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D372 continuation and terminal experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D373 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2660,9 +2660,14 @@ general model diagnosis or improved campaign play. See results for the full tabl
   treasury to -4,959, savings rose to 203, collections were 53, and farm
   workers remained at 0. The selector changed after two landscape choices;
   no stability or action-causality claim follows.
-- [ ] Continue D372 with native order under forecast, schema, replay, and audit
-  gates. Keep terminal-aware forecasts and do not continue from D369's terminal
-  endpoint.
+- [x] Continue D372 as D373 under native order. All eight roots replayed
+  terminal defeat at tick 166,183, 583 ticks after the base; rollback checks
+  passed. The model returned a response but no policy decision executed.
+  Independent native replay verified the terminal trace; the standard audit
+  declined to certify an 800-tick delivery. Victory remains false.
+- [ ] Rebranch from D370 at tick 164,000 with `rotate_half`, under forecast,
+  schema, replay, and audit gates. Keep the terminal-aware checks and do not
+  continue from D373's terminal endpoint.
 
 ## Campaign Completion And Optimization
 
