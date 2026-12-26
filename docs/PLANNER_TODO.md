@@ -2753,7 +2753,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   after 642 ticks; native replay and audit verified the terminal, with zero
   completed decisions. The model response selected `adjust_tax_up`, but no
   action executed before bankruptcy. Do not count this as an 800 tick delivery.
-- [ ] Rebranch from D390 with `rotate_one` order for D393. Forecast every legal
+- [x] Rebranch from D390 with `rotate_one` order for D393. Seven roots passed
+  forecast replay; `landscape_district_3` delivered 800 ticks and passed native
+  replay and audit to 163,200. From the same base, D391 native order chose
+  `adjust_tax_up`; both endpoints matched except treasury (-4,943 vs -4,929).
+- [ ] Rebranch from D390 with `rotate_half` order for D394. Forecast every legal
   root and preserve terminal-aware checks; do not continue from D392.
 
 ## Campaign Completion And Optimization
