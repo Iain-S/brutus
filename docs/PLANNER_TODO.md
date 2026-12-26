@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D394 continuation and terminal experiments are recorded in
+Updated: 2026-12-25. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D395 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2757,7 +2757,10 @@ general model diagnosis or improved campaign play. See results for the full tabl
   forecast replay; `adjust_tax_up` delivered 800 ticks and exactly matched
   D391 native order. Across three D390 orders, `rotate_one` alone changed
   candidate selection, with treasury 14 denarii lower.
-- [ ] Rebranch from D389 with `rotate_half` order for D395. Forecast every legal
+- [x] Rebranch from D389 with `rotate_half` order for D395. Seven roots passed
+  forecast replay; `adjust_tax_up` delivered 800 ticks and exactly matched
+  D390 native order from the same base at tick 162,400.
+- [ ] Rebranch from D389 with `rotate_one` order for D396. Forecast every legal
   root and preserve terminal-aware checks; do not continue from D392.
 
 ## Campaign Completion And Optimization
