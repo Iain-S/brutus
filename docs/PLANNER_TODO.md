@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-26. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D429 continuation and terminal experiments are recorded in
+Updated: 2026-12-26. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D430 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2892,7 +2892,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   Native replay and independent audit passed. D428/D429 selected tax-down and
   match exactly; D420/D424 native-order calls selected tax-up and also match.
   The four calls form two distinct repeat pairs; the source of the split is unknown.
-- [ ] Repeat D419 with `rotate_half` as D430 under the same forecast, legality,
+- [x] Repeat D419 with `rotate_half` as D430. Six roots forecast bankruptcy
+  after 642 ticks; `adjust_tax_down` did not complete a decision. Native replay
+  and independent audit passed. D421/D425/D430 now repeat the same choice under
+  `rotate_half`; all seven rotated presentations select tax-down and match.
+- [ ] Repeat D419 with `rotate_one` as D431 under the same forecast, legality,
   source and native terminal-audit gates.
 
 ## Campaign Completion And Optimization
