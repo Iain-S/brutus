@@ -2745,7 +2745,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   replay; `adjust_tax_up` delivered 800 ticks and passed native replay and
   audit to 162,400. Coverage rebounded to 283, health rose to 90, and
   collections to 7; farm workers fell to 0. Victory remains false.
-- [ ] Continue D390 under native order with forecast, schema, replay, and audit
+- [x] Continue D390 as D391 under native order. Seven roots passed forecast
+  replay; `adjust_tax_up` delivered 800 ticks and passed native replay and
+  audit to 163,200. Health rose to 92, coverage to 329, and savings to 57,
+  while favor and collections fell to 0. Victory remains false.
+- [ ] Continue D391 under native order with forecast, schema, replay, and audit
   gates. Preserve terminal-aware checks and do not continue from terminal
   checkpoints.
 
