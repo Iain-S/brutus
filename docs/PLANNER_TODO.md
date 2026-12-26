@@ -2749,9 +2749,12 @@ general model diagnosis or improved campaign play. See results for the full tabl
   replay; `adjust_tax_up` delivered 800 ticks and passed native replay and
   audit to 163,200. Health rose to 92, coverage to 329, and savings to 57,
   while favor and collections fell to 0. Victory remains false.
-- [ ] Continue D391 under native order with forecast, schema, replay, and audit
-  gates. Preserve terminal-aware checks and do not continue from terminal
-  checkpoints.
+- [x] Continue D391 as D392 under native order. Seven roots forecast bankruptcy
+  after 642 ticks; native replay and audit verified the terminal, with zero
+  completed decisions. The model response selected `adjust_tax_up`, but no
+  action executed before bankruptcy. Do not count this as an 800 tick delivery.
+- [ ] Rebranch from D390 with `rotate_one` order for D393. Forecast every legal
+  root and preserve terminal-aware checks; do not continue from D392.
 
 ## Campaign Completion And Optimization
 
