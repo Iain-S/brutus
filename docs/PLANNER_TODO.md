@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-26. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D419 continuation and terminal experiments are recorded in
+Updated: 2026-12-26. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D420 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2843,8 +2843,11 @@ general model diagnosis or improved campaign play. See results for the full tabl
   bankruptcy after 1,442 ticks; `adjust_tax_down` delivered 800 ticks and passed
   native replay and audit to 163,200. The endpoint matches D410/D413 except
   treasury is three denarii lower.
-- [ ] Continue D419 with native candidate order as D420. Forecast every legal
-  root and preserve terminal-aware checks.
+- [x] Continue D419 with native candidate order as D420. All six roots forecast
+  bankruptcy after 642 ticks; `adjust_tax_up` did not complete a decision.
+  Native replay and audit verified bankruptcy at tick 163,842 after 642 ticks.
+- [ ] Rebranch from D419 with `rotate_half` as D421. Preserve complete forecast,
+  legality, source and native terminal-audit gates.
 
 ## Campaign Completion And Optimization
 
