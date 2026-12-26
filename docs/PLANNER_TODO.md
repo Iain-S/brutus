@@ -1,6 +1,6 @@
 # Campaign Planner Remaining Work
 
-Updated: 2026-12-26. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D416 continuation and terminal experiments are recorded in
+Updated: 2026-12-26. D223 bankruptcy, the D224-D278 audited continuation, D279 scenario loss, the D83 rebranch through D198, D199-D202 bankruptcy, the D194 rebranch through D206, and the D170 rebranch through D249, D236 terminal defeat, D237-D238 late-branch audits, and D281-D418 continuation and terminal experiments are recorded in
 [results](PLANNER_RESULTS.md#crowded-map-housing-recovery-and-campaign-continuation-2026-12-0102).
 Enum-free mechanism protocol: `a4b6d236`;
 temperature-profile protocol: `b5100ee5`;
@@ -2830,7 +2830,16 @@ general model diagnosis or improved campaign play. See results for the full tabl
 - [x] Continue D415 as D416. Six roots forecast bankruptcy after 1,442 ticks;
   `wait` delivered 800 ticks and passed native replay and audit to 163,200.
   Treasury finished four denarii below D410 with other listed values matching.
-- [ ] Continue D416 with native candidate order as D417. Forecast every legal
+- [x] Continue D416 with native candidate order as D417. All six roots forecast
+  bankruptcy after 642 ticks; the `wait` response did not complete a decision.
+  Native replay and audit verified bankruptcy at tick 163,842 after 642 ticks.
+- [x] Rebranch from D408 with `rotate_decision` as D418. Six roots passed
+  forecast replay; `adjust_tax_up` delivered 800 ticks and passed native replay
+  and audit to 162,400, exactly matching D409 and D412. Across four same-state
+  presentations, `rotate_one` selected `wait` and slightly reduced treasury and
+  yearly collections; the other three selected `adjust_tax_up`. This remains
+  one-state order-sensitivity evidence.
+- [ ] Continue D418 with native candidate order as D419. Forecast every legal
   root and preserve terminal-aware checks.
 
 ## Campaign Completion And Optimization
